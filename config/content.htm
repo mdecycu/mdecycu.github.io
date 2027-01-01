@@ -933,7 +933,7 @@ Spring.scprt
 <p>官方說明：<a href="https://github.com/tangency-labs/solidcraft/blob/main/docs/step-import.md?utm_source=chatgpt.com">SolidCraft – STEP Import</a>。</p>
 <h4><strong>十二、在 Solidcraft 中，如何決定應該使用 Body 還是 Component？</strong></h4>
 <p>這是實際設計中最重要的判斷。</p>
-<p>我建議採用以下原則：</p>
+<p>建議採用以下原則：</p>
 <p><strong>判斷一個幾何物件應該屬於哪一種物件</strong></p>
 <p><strong>問題 1：它是否為獨立的實體幾何？</strong></p>
 <p>是 → 建立 Body。</p>
@@ -1212,8 +1212,8 @@ Spring.scprt
 <p>前者不應直接等同於後者。</p>
 <p>尤其當 Component 被重複放置時，移動共享的 Component 定義與移動其中一個 Occurrence，結果可能完全不同。</p>
 <p>另外，Solidcraft 官方文件目前對自動產生並重建包含 Components 或 Joints 的 CLI Script 有額外限制。因此，不應假設原本能處理 Body 的簡單 JSON 腳本，可以直接完整處理組立。實際指令支援仍應以使用的 0.71.0 版本為準。</p>
-<h4><strong>十六、最後整理：我建議採用的 Solidcraft 設計方法</strong></h4>
-<p>如果是一般機械零件、微波爐開門機構、旋轉機構或多零件機械組立，我建議採用以下架構：</p>
+<h4><strong>十六、最後整理：建議採用的 Solidcraft 設計方法</strong></h4>
+<p>如果是一般機械零件、微波爐開門機構、旋轉機構或多零件機械組立，建議採用以下架構：</p>
 <h4><strong>推薦的專案資料架構</strong></h4>
 <p><strong>Mechanical_Project/</strong></p>
 <p><strong>Main_Assembly.scasm</strong></p>
@@ -1259,7 +1259,7 @@ Spring.scprt
 <p><strong>4. Glossary</strong></p>
 <p>Solidcraft 專有術語及與其他 MCAD 軟體的名詞對照。</p>
 <p><a href="https://github.com/tangency-labs/solidcraft/blob/main/docs/book/src/reference/glossary.md?utm_source=chatgpt.com">開啟 Glossary</a></p>
-<p>我認為，真正掌握 Solidcraft 的關鍵不是學會如何畫出 Body，而是建立正確的 <strong>Body → Component → Occurrence → Joint → Assembly</strong> 思考模式。理解這個階層之後，就能比較自然地從單一零件建模，進一步發展到多零件機構設計、子組立、重複零件管理，以及 CLI 自動化。</p>
+<p>真正掌握 Solidcraft 的關鍵不是學會如何畫出 Body，而是建立正確的 <strong>Body → Component → Occurrence → Joint → Assembly</strong> 思考模式。理解這個階層之後，就能比較自然地從單一零件建模，進一步發展到多零件機構設計、子組立、重複零件管理，以及 CLI 自動化。</p>
 <hr>
 <h4>SolidCraft 教學：Body、Component 與零件／組立工作流程</h4>
 <h4>1. 先建立觀念</h4>
