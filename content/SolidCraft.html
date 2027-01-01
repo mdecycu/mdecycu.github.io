@@ -1,0 +1,2036 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>SolidCraft</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+h1[id] {
+    scroll-margin-top: 5em;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>Modern Design &amp; Engineering Studio</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li><a href="About.html">About</a></li>
+<li><a href="SolidCraft.html">SolidCraft</a></li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="About.html">Previous: About</a></div>
+<div class="next"></div>
+</nav>
+<h1 id="h000037">SolidCraft <button type="button" class="copy-short-url" style="font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer" onclick="copyShortUrl('h000037', this)">複製短網址</button></h1>
+
+<p>Docs: <a href="https://docs.solidcraft.io/">https://docs.solidcraft.io/</a> </p>
+<p>Features: <a href="https://docs.solidcraft.io/dev/features.html">https://docs.solidcraft.io/dev/features.html</a>  </p>
+<p>Roadmap: <a href="https://github.com/tangency-labs/solidcraft/blob/main/ROADMAP.md">https://github.com/tangency-labs/solidcraft/blob/main/ROADMAP.md</a> </p>
+<p>Command Reference: <a href="https://docs.solidcraft.io/reference/commands.html">https://docs.solidcraft.io/reference/commands.html</a> </p>
+<p>Reference Tests: <a href="https://docs.solidcraft.io/dev/oracle.html">https://docs.solidcraft.io/dev/oracle.html</a> </p>
+<p>Tutorial: </p>
+<p style="padding-left: 30px;"><a href="https://www.youtube.com/@SolidCraftTutorial/videos">https://www.youtube.com/@SolidCraftTutorial/videos</a></p>
+<p style="padding-left: 30px;"><a href="https://www.youtube.com/@solidcraftt/videos">https://www.youtube.com/@solidcraftt/videos</a> </p>
+<p style="padding-left: 30px;"><a href="https://solidcraft.pro/tutorial/">https://solidcraft.pro/tutorial/</a> </p>
+<p>四種運行模式:</p>
+<ol>
+<li>a desktop app for Windows and Linux (egui + wgpu);</li>
+<li>a web app in the browser (wasm, WebGPU or WebGL2), try it <a href="https://docs.solidcraft.io/app/">here</a>;</li>
+<li>a headless CLI, solidcraft-cli, that runs command scripts, measures and exports;</li>
+<li>an MCP server that AI agents model with, headless or driving the running app.</li>
+</ol>
+<hr>
+<h4><strong>Solidcraft 與傳統商用 MCAD 的 Body、Component、Part 與 Assembly 操作觀念完整 Tutorial</strong></h4>
+<h4><strong>一、首先理解兩種 MCAD 的設計哲學</strong></h4>
+<p>在使用 Solidcraft 時，最容易產生的困惑，就是將 Solidworks、Autodesk Inventor、Fusion 360、FreeCAD 等傳統 MCAD 軟體的操作習慣直接套用到 Solidcraft。</p>
+<p>這兩種設計方式雖然最終都能建立三維零件、組合機構、設定零件位置與旋轉關係，但是在<strong>模型的組織方式、零件建立順序、Body 與 Component 的角色，以及組立的形成方式</strong>上，存在值得注意的差異。</p>
+<p>最重要的是：</p>
+<ul>
+<li>傳統 MCAD 通常以 Part（零件文件）與 Assembly（組立文件）作為主要的檔案及設計管理架構。</li>
+<li>Solidcraft 的操作需要特別理解 Body 與 Component 在同一個設計環境中的角色，以及幾何建模與組立階層之間的關係。</li>
+<li>不應將一個 Body、一個 Component、一個 Part 和一個 Assembly 當成相同的物件。</li>
+</ul>
+<p>以下會從設計哲學、物件階層、實際建模、機構組立、參數化修改，以及 JSON／CLI 工作流程逐步說明。</p>
+<h4><strong>二、先建立正確的物件對照表</strong></h4>
+<p>這是學習 Solidcraft 最重要的一張表。</p>
+<table border="1">
+<thead>
+<tr>
+<th>Solidcraft 名稱</th>
+<th>傳統 MCAD 對應概念</th>
+<th>實際用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Design</td>
+<td>文件、模型</td>
+<td>整個設計工作環境</td>
+</tr>
+<tr>
+<td>Body</td>
+<td>Solid Body、實體幾何</td>
+<td>真正構成零件的幾何形狀</td>
+</tr>
+<tr>
+<td>Component</td>
+<td>Part、Subassembly</td>
+<td>管理零件、草圖、Body 及其他 Component</td>
+</tr>
+<tr>
+<td>Occurrence</td>
+<td>Component Instance</td>
+<td>Component 在組立中的一次放置</td>
+</tr>
+<tr>
+<td>Joint</td>
+<td>Assembly Constraint</td>
+<td>定義兩個 Component 之間的運動或固定關係</td>
+</tr>
+<tr>
+<td>Timeline</td>
+<td>Feature History</td>
+<td>記錄建模操作</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td>Model Tree</td>
+<td>顯示 Body、Component 及設計階層</td>
+</tr>
+</tbody>
+</table>
+<p>這裡有三個特別重要的觀念。</p>
+<h4><strong>1. Body 不等於 Component</strong></h4>
+<p>Body 是幾何實體。</p>
+<p>例如，你畫出一個長方體：</p>
+<ul>
+<li>長度：100 mm</li>
+<li>寬度：50 mm</li>
+<li>高度：20 mm</li>
+</ul>
+<p>這個長方體是一個 Body。</p>
+<p>如果再建立一個圓柱體，並將它加入同一個 Component，這時就會有兩個 Body，但仍然只有一個 Component。</p>
+<p>因此：</p>
+<pre><code class="language-plaintext">Design
+└── Component A
+    ├── Body 1
+    └── Body 2
+</code></pre>
+<p>這代表兩個幾何實體被放在同一個 Component 裡。</p>
+<p>它們在幾何上是兩個 Body，但在組立管理上，仍然屬於同一個 Component。</p>
+<p><strong>注意：兩個 Body 不代表一定是兩個獨立零件。</strong></p>
+<h4><strong>2. Component 不只是零件的外觀容器</strong></h4>
+<p>Solidcraft 的 Component 是一個具有階層結構的設計容器。</p>
+<p>它可以包含：</p>
+<ul>
+<li>一個或多個 Body。</li>
+<li>Sketches（草圖）。</li>
+<li>Construction Geometry（建構幾何）。</li>
+<li>其他 Components。</li>
+<li>零件資訊，例如 Part Number、Description、Revision。</li>
+<li>在適當的組立架構中，還可以有其他子組立。</li>
+</ul>
+<p>例如：</p>
+<pre><code class="language-plaintext">Design
+└── Microwave Door Assembly
+    ├── Door Frame
+    │   ├── Frame Body
+    │   └── Glass Body
+    ├── Door Lever
+    │   └── Lever Body
+    └── Door Hinge
+        └── Hinge Body
+</code></pre>
+<p>這個結構的重點是：</p>
+<p>Door Frame、Door Lever、Door Hinge 都是 Component，而不是單純的 Body。</p>
+<h4><strong>3. Occurrence 是 Component 的實際放置實例</strong></h4>
+<p>這是理解 Solidcraft 組立系統的另一個關鍵。</p>
+<p>假設一個螺絲 Component 已經設計完成。</p>
+<p>現在需要在機構中使用四顆相同的螺絲。</p>
+<p>傳統 MCAD 可能會在組立環境中插入同一個 Part 四次。</p>
+<p>Solidcraft 則以 Component Definition 與 Occurrence 的概念處理。</p>
+<pre><code class="language-plaintext">Design
+└── Assembly
+    ├── Screw-1  ─┐
+    ├── Screw-2  ─┼── 同一個 Screw Component
+    ├── Screw-3  ─┤
+    └── Screw-4  ─┘
+</code></pre>
+<p>這四個 Occurrence 可以有不同的位置，但共享同一個 Component 定義。</p>
+<p>因此：</p>
+<ul>
+<li>修改螺絲的幾何形狀，可以反映在所有相同定義的實例。</li>
+<li>每個 Occurrence 可以有不同的放置位置。</li>
+<li>不必為了四顆螺絲建立四個獨立的零件定義。</li>
+</ul>
+<p>這與傳統 MCAD 的零件重複使用概念相同，但 Solidcraft 使用 Component 與 Occurrence 作為統一的物件架構。</p>
+<p>以上定義可以在官方文件的 <a href="https://github.com/tangency-labs/solidcraft/blob/main/docs/book/src/reference/glossary.md?utm_source=chatgpt.com">SolidCraft Glossary</a> 找到。</p>
+<h4><strong>三、傳統 MCAD 與 Solidcraft 的工作流程差異</strong></h4>
+<h4><strong>3.1 傳統 SolidWorks / Inventor 的典型操作</strong></h4>
+<p>以傳統零件與組立架構來說，通常分成兩個階段。</p>
+<p><strong>第一階段：建立零件</strong></p>
+<p>例如微波爐開門機構需要：</p>
+<ol>
+<li>Button（按鈕）。</li>
+<li>Lever（頂桿）。</li>
+<li>Spring（彈簧）。</li>
+<li>Door Hook（門鉤）。</li>
+<li>Door Hinge（門鉸鏈）。</li>
+</ol>
+<p>每一個零件各自建立 Part 文件。</p>
+<pre><code class="language-plaintext">Project
+├── Button.sldprt
+├── Lever.sldprt
+├── Spring.sldprt
+├── Door_Hook.sldprt
+└── Door_Hinge.sldprt
+</code></pre>
+<p><strong>第二階段：建立組立</strong></p>
+<p>新增 Assembly 文件，再將前面建立的零件逐一插入。</p>
+<pre><code class="language-plaintext">Microwave_Door.sldasm
+│
+├── Button.sldprt
+├── Lever.sldprt
+├── Spring.sldprt
+├── Door_Hook.sldprt
+└── Door_Hinge.sldprt
+</code></pre>
+<p>接著使用：</p>
+<ul>
+<li>Coincident Mate。</li>
+<li>Concentric Mate。</li>
+<li>Distance Mate。</li>
+<li>Angle Mate。</li>
+<li>Slider Constraint。</li>
+<li>Revolute Joint。</li>
+</ul>
+<p>建立各零件之間的相對位置與運動關係。</p>
+<p>這種方式的基本精神是：</p>
+<p><strong>零件先獨立完成，組立時再將零件引入組立文件。</strong></p>
+<h4><strong>3.2 Solidcraft 的典型操作</strong></h4>
+<p>Solidcraft 的基本概念則不同。</p>
+<p>它不要求你一定要先建立一個獨立的 Part 文件，再建立另一個 Assembly 文件。</p>
+<p>預設情況下，所有設計可以先放在同一個 Design 中。</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">Microwave_Door.sc
+│
+└── Design
+    │
+    ├── Button Component
+    │   └── Button Body
+    │
+    ├── Lever Component
+    │   └── Lever Body
+    │
+    ├── Spring Component
+    │   └── Spring Body
+    │
+    ├── Door_Hook Component
+    │   └── Hook Body
+    │
+    └── Door_Hinge Component
+        └── Hinge Body
+</code></pre>
+<p>在這種設計方式下：</p>
+<ol>
+<li><strong>先建立幾何 Body</strong>。</li>
+<li>將需要<strong>獨立管理的 Body 轉換成 Component</strong>。</li>
+<li>在同一個 Design 中<strong>建立多個 Component</strong>。</li>
+<li>利用 Joint 建立 Component 之間的運動關係。</li>
+<li>必要時再將各 Component 儲存成獨立的 <code>.scprt</code>。</li>
+<li>也可以將整個設計轉成 Linked Design，使用 <code>.scasm</code> 管理組立。</li>
+</ol>
+<p>這就是 Solidcraft 與傳統 MCAD 最大的操作差異之一。</p>
+<p>它的設計理念比較接近將零件建模與組立放在同一個工作環境中，而不是強制使用兩種文件類型分離工作。</p>
+<p>不過，這不代表 Solidcraft 沒有 Part 與 Assembly 的檔案概念。它有，只是採取不同的管理方式。</p>
+<h4><strong>四、Solidcraft 最重要的操作：從 Body 建立 Component</strong></h4>
+<p>這是初次使用 Solidcraft 時最容易忽略的地方。</p>
+<p>假設你已經完成三個幾何零件：</p>
+<ul>
+<li>A：底座。</li>
+<li>B：旋轉臂。</li>
+<li>C：固定座。</li>
+</ul>
+<p>現在在 Browser 中看到：</p>
+<pre><code class="language-plaintext">Design
+└── Bodies
+    ├── Base
+    ├── Arm
+    └── Holder
+</code></pre>
+<p>這三個雖然是三個獨立的 Body，但它們仍然可能都<strong>屬於 Design 的根 Component</strong>。</p>
+<p>這時如果直接執行 Joint，可能會發現不能按照預期將三個 Body 當成三個獨立組立零件來管理。</p>
+<p>原因是：</p>
+<p><strong>Joint 的主要組立對象是 Component，而不是任意兩個 Body。</strong></p>
+<h4><strong>4.1 將 Body 轉換為 Component</strong></h4>
+<p>操作步驟：</p>
+<ol>
+<li>在 Browser 中找到 <code>Bodies</code> 資料夾。</li>
+<li>選取需要獨立管理的 Body。</li>
+<li>使用 <code>Assemble → Components → Create Components from Bodies</code>。</li>
+<li>確認每個 Body 被建立為自己的 Component。</li>
+<li>檢查 Browser 的階層。</li>
+</ol>
+<p>原來：</p>
+<pre><code class="language-plaintext">Design
+└── Bodies
+    ├── Base
+    ├── Arm
+    └── Holder
+</code></pre>
+<p>轉換後的概念：</p>
+<pre><code class="language-plaintext">Design
+├── Base Component
+│   └── Base Body
+│
+├── Arm Component
+│   └── Arm Body
+│
+└── Holder Component
+    └── Holder Body</code></pre>
+<p>現在就可以分別管理三個 Component，並建立它們之間的 Joint。</p>
+<p>這個操作對應到傳統 MCAD 中，將已經建立的幾何零件納入組立管理的概念。</p>
+<h4><strong>4.2 為什麼不能直接將所有 Body 當成 Component？</strong></h4>
+<p>因為 Body 與 Component 的責任不同。</p>
+<table border="1">
+<thead>
+<tr>
+<th>項目</th>
+<th>Body</th>
+<th>Component</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>儲存幾何形狀</td>
+<td>是</td>
+<td>可包含 Body</td>
+</tr>
+<tr>
+<td>獨立管理零件</td>
+<td>不適合作為組立單位</td>
+<td>是</td>
+</tr>
+<tr>
+<td>建立 Joint</td>
+<td>不是主要對象</td>
+<td>是</td>
+</tr>
+<tr>
+<td>重複放置</td>
+<td>不具備完整實例管理</td>
+<td>支援 Occurrence</td>
+</tr>
+<tr>
+<td>建立子組立</td>
+<td>否</td>
+<td>是</td>
+</tr>
+<tr>
+<td>零件編號</td>
+<td>非主要管理位置</td>
+<td>支援</td>
+</tr>
+<tr>
+<td>BOM</td>
+<td>不是主要統計單位</td>
+<td>是</td>
+</tr>
+</tbody>
+</table>
+<p>這個觀念一旦建立，後面使用 Solidcraft 就會容易很多。</p>
+<h4><strong>五、Solidcraft 有兩種建立零件的方式</strong></h4>
+<p>這是實際操作時非常重要的技巧。</p>
+<h4><strong>方式 A：先建立 Body，再轉換成 Component</strong></h4>
+<p>這是從傳統 MCAD 遷移到 Solidcraft 時，最容易理解的方式。</p>
+<p>適合：</p>
+<ul>
+<li>已經有現成的 STL、STEP 零件。</li>
+<li>先完成幾何設計，再決定哪些幾何應該成為獨立零件。</li>
+<li>需要將原本單一 Design 裡面的多個 Body 拆成不同組立零件。</li>
+</ul>
+<p>操作流程：</p>
+<ol>
+<li>
+<p><strong>建立第一個零件</strong></p>
+<p>在 Design 中建立 Sketch，然後 Extrude，得到 Base Body。</p>
+</li>
+<li>
+<p><strong>建立第二個零件</strong></p>
+<p>再建立另一個 Sketch，完成 Arm Body。</p>
+</li>
+<li>
+<p><strong>建立第三個零件</strong></p>
+<p>建立 Holder Body。</p>
+</li>
+<li>
+<p><strong>轉換成 Components</strong></p>
+<p>在 Browser 的 Bodies 資料夾選擇 Create Components from Bodies。</p>
+</li>
+<li>
+<p><strong>建立組立</strong></p>
+<p>分別選擇不同 Component 的幾何參考面，建立 Joint。</p>
+</li>
+</ol>
+<p>這個方式有一個重要細節：</p>
+<p><strong>預設情況下，Create Components from Bodies 只移動 Body，原本用來建立 Body 的 Sketch 與 Feature History 不一定跟著移動。</strong></p>
+<p><strong>如果希望保留每個零件的建模歷史，應使用該功能的 <code>Move history along</code>（<code>history</code>）選項</strong>。</p>
+<p>某些 Sketch 或 Feature 因為仍被其他幾何使用，可能無法移動；Solidcraft 會保留這些項目並提示原因。</p>
+<p>這點在管理複雜零件時非常重要。</p>
+<h4><strong>方式 B：先建立 Component，再直接在 Component 裡建模</strong></h4>
+<p>這種方式更適合從一開始就知道設計需要哪些獨立零件的情況。</p>
+<p>例如製作一個簡單的旋轉機構。</p>
+<p>操作順序：</p>
+<ol>
+<li>建立新 Design。</li>
+<li><strong>選擇 <code>Assemble → Components → New Component</code></strong>。</li>
+<li><strong>命名為 <code>Base</code></strong>。</li>
+<li><strong>啟用 Base Component</strong>。</li>
+<li>在 Base Component 中建立 Sketch。</li>
+<li>Extrude 建立 Base Body。</li>
+<li>再建立 New Component，命名為 <code>Arm</code>。</li>
+<li>啟用 Arm Component。</li>
+<li>建立 Arm 的 Sketch 與 Body。</li>
+<li>再建立 <code>Pin</code> Component。</li>
+<li>完成 Pin 的幾何。</li>
+</ol>
+<p>最後的 Browser 概念如下：</p>
+<pre><code class="language-plaintext">Design
+│
+├── Base
+│   ├── Sketch 001
+│   └── Base Body
+│
+├── Arm
+│   ├── Sketch 002
+│   └── Arm Body
+│
+└── Pin
+    ├── Sketch 003
+    └── Pin Body
+</code></pre>
+<p>這個方式與傳統 MCAD 先建立 Part 的操作比較接近，但有一項差異：</p>
+<p>在 Solidcraft 中，<strong>這些 Component 可以直接存在同一個 Design 裡，不必先儲存三個獨立檔案</strong>。</p>
+<h4><strong>5.1 為什麼需要 Activate Component？</strong></h4>
+<p>這是 Solidcraft 非常重要的操作。</p>
+<p>當一個 Design 裡面有多個 Component 時，必須指定目前正在編輯哪一個 Component。</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">Design
+├── Base
+├── Arm
+└── Pin
+</code></pre>
+<p><strong>當你啟用 Base</strong>：</p>
+<ul>
+<li>新 Sketch 會加入 Base。</li>
+<li>新 Feature 會加入 Base 的 Timeline。</li>
+<li>其他 Component 會以淡化方式顯示。</li>
+<li>不會因為目前正在編輯 Base，就自動改變其他 Component 的定義。</li>
+</ul>
+<p>當你切換到 Arm：</p>
+<ul>
+<li>新 Sketch 歸屬 Arm。</li>
+<li>新 Extrude 歸屬 Arm。</li>
+<li>新建立的 Body 歸屬 Arm。</li>
+</ul>
+<p>可以把 Activate Component 理解成：</p>
+<p><strong>指定目前的建模工作應該歸屬哪一個零件或子組立。</strong></p>
+<p>這與傳統 SolidWorks 開啟某一個 Part 進行編輯的概念有些相似，但 Solidcraft 不需要離開整個組立 Design。</p>
+<p>另外要注意，Solidcraft 的命令座標有其特殊規則：命令中輸入的點與方向通常使用世界座標，而 XY、XZ、YZ 等平面名稱則是目前啟用 Component 的自身平面。因此，<strong>當 Component 已經旋轉或移動時，不應直接假設命令座標就是該 Component 的局部座標</strong>。</p>
+<h4><strong>六、Component 與 Body 的實際關係：用微波爐開門機構舉例</strong></h4>
+<p>這個例子很適合理解兩者的差異。</p>
+<p>以微波爐門的開門機構為例，假設有以下零件：</p>
+<ol>
+<li>Button：按鈕。</li>
+<li>Lever：開門頂桿。</li>
+<li>Spring：回位彈簧。</li>
+<li>Hook：門鉤。</li>
+<li>Door Frame：門框。</li>
+<li>Hinge：門鉸鏈。</li>
+</ol>
+<h4><strong>6.1 先決定零件與 Body 的關係</strong></h4>
+<p>不是每一個 Body 都需要成為一個 Component。</p>
+<p>例如 Door Frame：</p>
+<p>假設門框由以下幾何構成：</p>
+<ul>
+<li>外框。</li>
+<li>內部加強肋。</li>
+<li>固定凸台。</li>
+<li>螺絲孔周圍的幾何。</li>
+</ul>
+<p>如果這些幾何都是同一個實體零件的不同部分，並且最後需要形成單一連接實體，那麼它們可以透過建模操作合併成一個 Body。</p>
+<p>但是，如果玻璃、金屬框架與塑膠裝飾框是實際不同的零件，就應該分別建立 Body，再分配到不同 Component。</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">Door Assembly
+│
+├── Door Frame Component
+│   └── Frame Body
+│
+├── Door Glass Component
+│   └── Glass Body
+│
+├── Door Lever Component
+│   └── Lever Body
+│
+├── Door Hook Component
+│   └── Hook Body
+│
+├── Spring Component
+│   └── Spring Body
+│
+└── Door Hinge Component
+    └── Hinge Body
+</code></pre>
+<p>這裡最重要的判斷原則是：</p>
+<p><strong>Body 表示幾何實體；Component 表示設計、零件及組立管理上的獨立單位。</strong></p>
+<p>如果一個零件本身由多個不連接的實體構成，也可以讓同一個 Component 包含多個 Body。</p>
+<p>例如一個特殊的支架 Component，可能包含兩個彼此分離但同屬一個製造零件的幾何部分。</p>
+<h4><strong>6.2 哪些零件應該獨立成為 Component？</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>零件</th>
+<th>建議</th>
+<th>理由</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Door Frame</td>
+<td>Component</td>
+<td>固定結構</td>
+</tr>
+<tr>
+<td>Lever</td>
+<td>Component</td>
+<td>需要旋轉</td>
+</tr>
+<tr>
+<td>Spring</td>
+<td>Component</td>
+<td>獨立零件</td>
+</tr>
+<tr>
+<td>Hook</td>
+<td>Component</td>
+<td>有獨立運動</td>
+</tr>
+<tr>
+<td>Hinge</td>
+<td>Component</td>
+<td>旋轉機構</td>
+</tr>
+<tr>
+<td>螺絲</td>
+<td>Component</td>
+<td>需要 BOM 與重複使用</td>
+</tr>
+<tr>
+<td>同一支架上的加強肋</td>
+<td>通常不必</td>
+<td>屬於同一個零件</td>
+</tr>
+</tbody>
+</table>
+<p>這樣建立的階層會比把每一個幾何形狀都轉成 Component 更合理。</p>
+<h4><strong>七、Component 的重複使用：Paste 與 Paste New</strong></h4>
+<p>這是 Solidcraft 相當重要的功能。</p>
+<p>假設你已經建立一個標準螺絲：</p>
+<pre><code class="language-plaintext">Screw Component
+└── Screw Body
+</code></pre>
+<p>現在需要在機構中安裝四顆相同的螺絲。</p>
+<p>Solidcraft 有兩種不同的複製觀念。</p>
+<h4><strong>7.1 Paste：建立相同 Component 的另一個實例</strong></h4>
+<p>Paste 會建立另一個 Occurrence，沿用原來的 Component Definition。</p>
+<pre><code class="language-plaintext">Assembly
+│
+├── Screw Occurrence 1
+├── Screw Occurrence 2
+├── Screw Occurrence 3
+└── Screw Occurrence 4
+</code></pre>
+<p>四個實例可以放在不同位置。</p>
+<p>如果修改 Screw Component 的幾何，四個實例都會反映相同的修改。</p>
+<h4><strong>7.2 Paste New：建立獨立的 Component 複本</strong></h4>
+<p><strong>Paste New 則是複製 Component 定義，建立一個新的獨立設計</strong>。</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">Assembly
+│
+├── Screw M6
+│   └── Screw Body
+│
+└── Screw M8
+    └── Screw Body
+</code></pre>
+<p>此時修改 Screw M6，不會自動修改 Screw M8。</p>
+<p>因此：</p>
+<table border="1">
+<thead>
+<tr>
+<th>操作</th>
+<th>Paste</th>
+<th>Paste New</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>建立新放置實例</td>
+<td>是</td>
+<td>是</td>
+</tr>
+<tr>
+<td>共用原 Component 定義</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td>修改原零件會影響新實例</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td>適合重複螺絲</td>
+<td>是</td>
+<td>視需求</td>
+</tr>
+<tr>
+<td>適合建立不同規格零件</td>
+<td>否</td>
+<td>是</td>
+</tr>
+</tbody>
+</table>
+<p>另外，<strong>Ground 是作用在 Occurrence 上的</strong>：固定一個實例，不代表所有相同 Component 的實例都會固定。</p>
+<p>這個設計對建立標準零件庫、重複支架、齒輪及螺絲非常有用。</p>
+<h4><strong>八、Solidcraft 的組立不是只有移動零件，而是建立 Joint</strong></h4>
+<p>在傳統 MCAD 裡，常見的組立操作是：</p>
+<ul>
+<li>將兩個面設定為 Coincident。</li>
+<li>將兩個圓柱面設定為 Concentric。</li>
+<li>設定 Distance。</li>
+<li>設定 Angle。</li>
+</ul>
+<p><strong>Solidcraft 則使用 Joint 的觀念</strong>。</p>
+<p><strong>Joint 不只是將兩個零件擺放在一起，而是定義兩個 Component 之間的運動自由度</strong>。</p>
+<h4><strong>8.1 常見 Joint 類型</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>Solidcraft Joint</th>
+<th>傳統 MCAD 相近概念</th>
+<th>保留的自由度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rigid</td>
+<td>Fixed Mate</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Revolute</td>
+<td>Revolute Mate</td>
+<td>1 個旋轉</td>
+</tr>
+<tr>
+<td>Slider</td>
+<td>Slider Mate</td>
+<td>1 個直線移動</td>
+</tr>
+<tr>
+<td>Cylindrical</td>
+<td>Cylindrical Mate</td>
+<td>1 個旋轉＋1 個直線移動</td>
+</tr>
+<tr>
+<td>Pin-Slot</td>
+<td>Pin-Slot Mate</td>
+<td>沿槽運動及相關旋轉</td>
+</tr>
+<tr>
+<td>Planar</td>
+<td>Planar Mate</td>
+<td>平面內兩個平移＋一個旋轉</td>
+</tr>
+<tr>
+<td>Ball</td>
+<td>Ball Joint</td>
+<td>3 個旋轉</td>
+</tr>
+</tbody>
+</table>
+<p>例如：</p>
+<ul>
+<li>螺絲鎖在底座：Rigid。</li>
+<li>門鉸鏈：Revolute。</li>
+<li>按鈕按下：Slider。</li>
+<li>可旋轉又可軸向移動的軸：Cylindrical。</li>
+</ul>
+<h4><strong>8.2 如何建立一個旋轉 Joint？</strong></h4>
+<p>以 Base 與 Arm 為例。</p>
+<pre><code class="language-plaintext">Base Component
+└── Base Body
+
+Arm Component
+└── Arm Body
+</code></pre>
+<p>操作：</p>
+<ol>
+<li>確認 Base 與 Arm 已經是不同 Component。</li>
+<li>選擇 Assemble → Joint。</li>
+<li>點選 Arm 的圓柱孔端面或適當的圓形幾何參考。</li>
+<li>再點選 Base 對應的圓孔。</li>
+<li>在 Joint 類型中選擇 Revolute。</li>
+<li>檢查 Flip 是否需要反轉。</li>
+<li>按 Done。</li>
+</ol>
+<p>建立後，Arm 會依照 Joint 的幾何參考移動，使兩者的旋轉軸對齊。</p>
+<p>接著使用 Drive Joints：</p>
+<ol>
+<li>選擇已建立的 Revolute Joint。</li>
+<li>設定角度，例如 0°。</li>
+<li>改成 30°。</li>
+<li>再改成 60°。</li>
+<li>檢查機構旋轉情形。</li>
+</ol>
+<p>這時 Arm 會沿著設定的旋轉軸轉動，而 Base 保持固定。</p>
+<h4><strong>8.3 Ground 的重要性</strong></h4>
+<p><strong>組立時必須有合理的固定參考</strong>。</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">Assembly
+│
+├── Base Component  [Grounded]
+│
+└── Arm Component
+    └── Revolute Joint
+</code></pre>
+<p>Base 被 Ground 後，Arm 才能以 Base 為固定參考進行旋轉。</p>
+<p>Solidcraft 通常會讓第一個建立或插入的頂層 Component 預設 Grounded，但也可以自行調整。</p>
+<p>特別注意：</p>
+<p>如果一組零件透過 Joint 連在一起，整組都沒有任何固定參考，那麼它們可能一起移動，而不是在空間中保持固定。</p>
+<p>這是機構組立時非常值得注意的地方。</p>
+<h4><strong>九、Solidcraft 的檔案架構：Unified Design 與 Linked Design</strong></h4>
+<p>這是另一個非常重要的差異。</p>
+<p>很多人看到 Solidcraft 有 <code>.sc</code>、<code>.scprt</code>、<code>.scasm</code>，就會認為它跟傳統 MCAD 一樣，必須分成 Part 與 Assembly 兩種不同的檔案結構。</p>
+<p>實際上並不是如此。</p>
+<p>Solidcraft 有兩種設計管理方式。</p>
+<h4><strong>9.1 Unified Design：所有零件及組立放在同一個檔案</strong></h4>
+<p>預設方式</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">Microwave.sc
+│
+├── Door Frame Component
+│   └── Frame Body
+│
+├── Lever Component
+│   └── Lever Body
+│
+├── Hook Component
+│   └── Hook Body
+│
+├── Spring Component
+│   └── Spring Body
+│
+└── Joints
+    ├── Lever Revolute
+    ├── Hook Revolute
+    └── Spring Connection
+</code></pre>
+<p>優點：</p>
+<ul>
+<li>所有幾何及組立集中管理。</li>
+<li>不必建立多個檔案。</li>
+<li>不必管理外部零件的連結路徑。</li>
+<li>適合初期設計、機構研究及快速修改。</li>
+<li>可以在同一個環境中建立零件、組立與運動關係。</li>
+</ul>
+<p>缺點：</p>
+<ul>
+<li>設計複雜後，檔案可能變得龐大。</li>
+<li>不容易將個別零件獨立交給不同人員維護。</li>
+<li>多個設計者分別修改零件時，需要另外規劃工作流程。</li>
+</ul>
+<h4><strong>9.2 Linked Design：將零件及組立分開儲存</strong></h4>
+<p>適合大型專案</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">Microwave_Project/
+│
+├── Microwave.scasm
+│
+├── Door_Frame.scprt
+├── Lever.scprt
+├── Hook.scprt
+├── Spring.scprt
+│
+└── Hinge.scprt
+</code></pre>
+<p>這種架構比較接近傳統 MCAD。</p>
+<p>各個零件可以獨立建立、儲存及修改，再由組立設計連結進來。</p>
+<p>但要特別注意：</p>
+<p><code>.sc</code><strong>、</strong><code>.scprt</code><strong>、</strong><code>.scasm</code><strong> 在 Solidcraft 中本質上都是 Design 檔案，不是三種完全不同的資料格式。</strong></p>
+<p>副檔名主要用來表達檔案在專案中的用途及管理意圖。</p>
+<p>例如：</p>
+<ul>
+<li><code>.scprt</code>：代表這個 Design 被當作獨立零件管理。</li>
+<li><code>.scasm</code>：代表這個 Design 被當作組立管理。</li>
+<li><code>.sc</code>：一般設計文件。</li>
+</ul>
+<p>Solidcraft 不會因為檔案副檔名是 <code>.scprt</code>，就禁止它包含其他 Component；同樣地，<code>.scasm</code> 也可以包含自己的幾何與其他零件。</p>
+<p>這與傳統 MCAD 對 Part 文件及 Assembly 文件的嚴格區分不同。</p>
+<h4><strong>9.3 如何將 Component 儲存為獨立零件？</strong></h4>
+<p>假設目前已經有：</p>
+<pre><code class="language-plaintext">Microwave Design
+│
+├── Door Frame
+├── Lever
+├── Hook
+└── Spring
+</code></pre>
+<p>現在想把 Lever 獨立存檔。</p>
+<p>操作：</p>
+<ol>
+<li>在 Browser 中選擇 Lever Component。</li>
+<li>開啟右鍵選單。</li>
+<li>選擇 <code>Save as Part File...</code>。</li>
+<li>儲存成 <code>Lever.scprt</code>。</li>
+</ol>
+<p>這樣就能建立一個獨立零件檔案。</p>
+<h4><strong>9.4 如何將獨立零件插入組立？</strong></h4>
+<p>假設已經有：</p>
+<pre><code class="language-plaintext">Door_Frame.scprt
+Lever.scprt
+Hook.scprt
+Spring.scprt
+</code></pre>
+<p>建立一個新的 Design，準備組立。</p>
+<p>操作：</p>
+<ol>
+<li>建立新的 Design。</li>
+<li>選擇 <code>Insert Design</code>。</li>
+<li>選擇 <code>Door_Frame.scprt</code>。</li>
+<li>再插入 <code>Lever.scprt</code>。</li>
+<li>再插入 <code>Hook.scprt</code>。</li>
+<li>再插入 <code>Spring.scprt</code>。</li>
+<li>利用 Joint 建立各零件的運動關係。</li>
+</ol>
+<p>結果：</p>
+<pre><code class="language-plaintext">Microwave.scasm
+│
+├── Door_Frame [Linked Component]
+│
+├── Lever [Linked Component]
+│
+├── Hook [Linked Component]
+│
+└── Spring [Linked Component]
+</code></pre>
+<p>這裡的 Linked Component 不只是複製幾何，而是與原始設計檔案保持連結。</p>
+<p>因此：</p>
+<ul>
+<li>原始零件修改後，可以透過 Update Links 更新。</li>
+<li>組立中的零件仍然可以有各自的放置位置。</li>
+<li>可以使用原始零件的幾何及零件資訊。</li>
+<li>不必在組立檔案中重新建立每一個零件。</li>
+</ul>
+<p>這個方法非常適合多人分工與大型機械設計。</p>
+<p>官方操作說明：<a href="https://docs.solidcraft.io/guide/assemblies.html?utm_source=chatgpt.com">SolidCraft – Components and Joints</a>。</p>
+<h4><strong>十、Insert Design 中容易忽略的結構選項：structure</strong></h4>
+<p>這是進一步使用 Solidcraft 時非常值得理解的功能。</p>
+<p>假設你已經完成一個獨立的組立：</p>
+<pre><code class="language-plaintext">Door_Module.scasm
+│
+├── Lever
+├── Spring
+└── Hook
+</code></pre>
+<p>現在想把整個 Door Module 插入另一個大型 Microwave Assembly。</p>
+<p>這時會遇到兩種不同的處理方式。</p>
+<h4><strong>10.1 structure = false：將原設計的 Body 收納在一個 Component 中</strong></h4>
+<p>預設情況下，插入設計會將來源設計中的 Body 放進一個新的 Linked Component。</p>
+<p>概念：</p>
+<pre><code class="language-plaintext">Microwave Assembly
+│
+└── Door Module
+    ├── Lever Body
+    ├── Spring Body
+    └── Hook Body
+</code></pre>
+<p>原始的子 Component 階層不會以組立結構保留下來。</p>
+<p>適合：</p>
+<ul>
+<li>將一組幾何當作整體使用。</li>
+<li>不需要在外部組立中單獨控制內部零件。</li>
+<li>只需要將其視為一個固定的模組。</li>
+</ul>
+<h4><strong>10.2 structure = true：保留原始子組立階層</strong></h4>
+<p>使用 <code>structure: true</code> 時，來源設計的 Component 結構會保留下來。</p>
+<pre><code class="language-plaintext">Microwave Assembly
+│
+└── Door Module
+    │
+    ├── Lever
+    │
+    ├── Spring
+    │
+    └── Hook
+</code></pre>
+<p>這樣的好處是：</p>
+<ul>
+<li>可以保留原來的零件階層。</li>
+<li>可以保留子組立內的零件資訊。</li>
+<li>可以讓 BOM 統計內部零件。</li>
+<li>可以讓整個模組作為一個組立單位移動。</li>
+</ul>
+<p>另外還有 <code>flexible: true</code>，可以保留內部 Joint，並讓插入的子組立在外部仍可使用其內部運動關係。</p>
+<p>這與傳統 MCAD 的 Subassembly 概念非常接近。</p>
+<p>但要注意：<code>structure: true</code> 與 <code>flexible: true</code> 是兩個不同的設定，前者保留階層，後者讓保留下來的子組立關節可以在該次插入的實例中運動。</p>
+<p>這是 Solidcraft 進階組立管理很有價值的功能。</p>
+<h4><strong>十一、從 STEP 或 STL 匯入時，為什麼需要特別注意 Body 與 Component？</strong></h4>
+<p>這一點與實際工作非常有關。</p>
+<p>假設你從其他 MCAD 軟體匯入一個 STEP 檔案。</p>
+<p>檔案內有：</p>
+<pre><code class="language-plaintext">Mechanical Assembly
+│
+├── Part A
+├── Part B
+└── Part C
+</code></pre>
+<p>你可能預期 Solidcraft 會自動建立：</p>
+<pre><code class="language-plaintext">Design
+├── Part A Component
+├── Part B Component
+└── Part C Component
+</code></pre>
+<p>但實際結果會受到 STEP 檔案的階層，以及匯入方式影響。</p>
+<p>例如，某些 STEP 結構可能被匯入成：</p>
+<pre><code class="language-plaintext">Design
+└── Imported Component
+    └── Bodies
+        ├── Body A
+        ├── Body B
+        └── Body C
+</code></pre>
+<p>這時三個 Body 並不是三個可以各自建立 Joint 的 Component。</p>
+<h4><strong>正確處理方式</strong></h4>
+<p>如果匯入的 STEP 是多個獨立零件，但結果成為同一個 Component 的多個 Body：</p>
+<ol>
+<li>在 Browser 找到該 Component 的 Bodies 資料夾。</li>
+<li>選擇 Create Components from Bodies。</li>
+<li>將每一個 Body 轉成獨立 Component。</li>
+<li>確認每個 Component 的位置沒有改變。</li>
+<li>再建立 Joint。</li>
+</ol>
+<p>Solidcraft 在 Joint 選取時，如果發現兩個選取的 Body 屬於同一個 Component，也會提示需要先建立 Components。</p>
+<p>另外，若是 STEP 原本就包含完整的組立階層，Solidcraft 可以保留其階層與零件重複放置關係；不應一律把整個 STEP 拆成平面的 Body。</p>
+<p>因此要區分：</p>
+<table border="1">
+<thead>
+<tr>
+<th>匯入方式</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>STEP 組立匯入</td>
+<td>可以保留原本的 Component 階層</td>
+</tr>
+<tr>
+<td>STEP 多個零件被收納成單一 Component</td>
+<td>需要 Create Components from Bodies</td>
+</tr>
+<tr>
+<td>STL 匯入</td>
+<td>通常以 Mesh Body 處理</td>
+</tr>
+<tr>
+<td>多個 STL 分別匯入</td>
+<td>需要確認是否各自成為獨立 Component</td>
+</tr>
+</tbody>
+</table>
+<p>特別是 STL，它通常只包含三角網格幾何，不會保留原始 MCAD 的完整 Feature History，也不能單純期待它包含原來的 Part／Assembly 參數結構。</p>
+<p>官方說明：<a href="https://github.com/tangency-labs/solidcraft/blob/main/docs/step-import.md?utm_source=chatgpt.com">SolidCraft – STEP Import</a>。</p>
+<h4><strong>十二、在 Solidcraft 中，如何決定應該使用 Body 還是 Component？</strong></h4>
+<p>這是實際設計中最重要的判斷。</p>
+<p>我建議採用以下原則：</p>
+<p><strong>判斷一個幾何物件應該屬於哪一種物件</strong></p>
+<p><strong>問題 1：它是否為獨立的實體幾何？</strong></p>
+<p>是 → 建立 Body。</p>
+<p><strong>問題 2：它是否需要獨立管理？</strong></p>
+<p>例如獨立製造、維修、更換、重複使用或有獨立零件編號。</p>
+<p>是 → 建立 Component。</p>
+<p><strong>問題 3：它是否需要相對其他零件移動？</strong></p>
+<p>是 → 使用 Component + Joint。</p>
+<p><strong>問題 4：是否需要獨立儲存或多人分工？</strong></p>
+<p>是 → 儲存成 <code>.scprt</code>，再由 <code>.scasm</code> 插入與管理。</p>
+<h4><strong>12.1 四種常見設計情境</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>設計情境</th>
+<th>建議架構</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一個鋁合金支架，具有多個孔洞</td>
+<td>一個 Component、一個 Body</td>
+</tr>
+<tr>
+<td>一個零件由兩個分離的實體組成</td>
+<td>一個 Component、兩個 Body</td>
+</tr>
+<tr>
+<td>兩個零件以螺絲固定</td>
+<td>兩個 Component、Rigid Joint</td>
+</tr>
+<tr>
+<td>兩個零件透過軸承旋轉</td>
+<td>兩個 Component、Revolute Joint</td>
+</tr>
+</tbody>
+</table>
+<p>最重要的是不要把 Body 數量直接當成零件數量。</p>
+<h4><strong>十三、實作 Tutorial：從零建立一個旋轉臂組立</strong></h4>
+<p>以下使用一個最簡單的機構，將前面所述的概念全部串起來。</p>
+<h4><strong>13.1 建立零件</strong></h4>
+<p>需要三個 Component：</p>
+<table border="1">
+<thead>
+<tr>
+<th>Component</th>
+<th>幾何</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Base</td>
+<td>固定底座</td>
+</tr>
+<tr>
+<td>Arm</td>
+<td>旋轉臂</td>
+</tr>
+<tr>
+<td>Pin</td>
+<td>固定軸</td>
+</tr>
+</tbody>
+</table>
+<p>建議採用先建立 Component 再建模的方式。</p>
+<h4><strong>13.2 建立 Base</strong></h4>
+<ol>
+<li>New Component → <code>Base</code>。</li>
+<li>Activate Base。</li>
+<li>Create Sketch → XY。</li>
+<li>畫一個 100 × 60 mm 矩形。</li>
+<li>Extrude 10 mm。</li>
+<li>在底座上建立一個直徑 10 mm 的孔。</li>
+</ol>
+<p>結果：</p>
+<pre><code class="language-plaintext">Base Component
+└── Base Body
+</code></pre>
+<h4><strong>13.3 建立 Arm</strong></h4>
+<ol>
+<li>New Component → <code>Arm</code>。</li>
+<li>Activate Arm。</li>
+<li>Create Sketch。</li>
+<li>畫出長 120 mm、寬 20 mm 的長條。</li>
+<li>在兩端建立直徑 10 mm 的孔。</li>
+<li>Extrude 8 mm。</li>
+</ol>
+<p>結果：</p>
+<pre><code class="language-plaintext">Arm Component
+└── Arm Body
+</code></pre>
+<h4><strong>13.4 建立 Pin</strong></h4>
+<ol>
+<li>New Component → <code>Pin</code>。</li>
+<li>Activate Pin。</li>
+<li>Create Sketch。</li>
+<li>畫直徑 10 mm 的圓。</li>
+<li>Extrude 20 mm。</li>
+</ol>
+<p>結果：</p>
+<pre><code class="language-plaintext">Pin Component
+└── Pin Body
+</code></pre>
+<h4><strong>13.5 建立組立</strong></h4>
+<p>現在 Browser 應該有：</p>
+<pre><code class="language-plaintext">Design
+│
+├── Base
+│   └── Base Body
+│
+├── Arm
+│   └── Arm Body
+│
+└── Pin
+    └── Pin Body
+</code></pre>
+<p>接著：</p>
+<ol>
+<li>將 Base 設定為 Ground。</li>
+<li>選擇 Arm 與 Base 的旋轉軸參考。</li>
+<li>建立 Revolute Joint。</li>
+<li>設定 Pin 與 Base 為 Rigid 關係（如果 Pin 是固定軸）。</li>
+<li>確認 Arm 能夠自由旋轉。</li>
+</ol>
+<h4><strong>13.6 模擬運動</strong></h4>
+<p>使用 Drive Joints：</p>
+<p>設定：</p>
+<table border="1">
+<thead>
+<tr>
+<th>狀態</th>
+<th>旋轉角度</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>初始位置</td>
+<td>0°</td>
+</tr>
+<tr>
+<td>第一個位置</td>
+<td>30°</td>
+</tr>
+<tr>
+<td>第二個位置</td>
+<td>60°</td>
+</tr>
+<tr>
+<td>第三個位置</td>
+<td>90°</td>
+</tr>
+</tbody>
+</table>
+<p>此時已經完成一個簡單的機構組立。</p>
+<p>值得注意的是，Joint 不等於物理碰撞模擬。它主要負責建立運動自由度及位置關係；如果要處理接觸、干涉、彈簧力與動態受力，還需要使用相應的分析或模擬功能。</p>
+<h4><strong>十四、進階：Solidcraft 與傳統 MCAD 的架構比較總表</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>SolidWorks / Inventor</th>
+<th>Solidcraft</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基本設計文件</td>
+<td>Part、Assembly</td>
+<td>Design</td>
+</tr>
+<tr>
+<td>幾何實體</td>
+<td>Body</td>
+<td>Body</td>
+</tr>
+<tr>
+<td>零件管理</td>
+<td>Part 文件</td>
+<td>Component</td>
+</tr>
+<tr>
+<td>子組立</td>
+<td>Assembly / Subassembly</td>
+<td>Component 階層</td>
+</tr>
+<tr>
+<td>重複零件</td>
+<td>Component Instance</td>
+<td>Occurrence</td>
+</tr>
+<tr>
+<td>零件建模</td>
+<td>Part 環境</td>
+<td>Active Component</td>
+</tr>
+<tr>
+<td>組立管理</td>
+<td>Assembly 環境</td>
+<td>同一 Design 中的 Components</td>
+</tr>
+<tr>
+<td>零件轉組立</td>
+<td>插入 Part</td>
+<td>Create Components from Bodies</td>
+</tr>
+<tr>
+<td>組立約束</td>
+<td>Mate / Constraint</td>
+<td>Joint</td>
+</tr>
+<tr>
+<td>零件獨立儲存</td>
+<td>Part 文件</td>
+<td><code>.scprt</code></td>
+</tr>
+<tr>
+<td>組立獨立儲存</td>
+<td>Assembly 文件</td>
+<td><code>.scasm</code></td>
+</tr>
+<tr>
+<td>多零件共同設計</td>
+<td>依文件及參考關係管理</td>
+<td>Unified Design</td>
+</tr>
+<tr>
+<td>外部零件連結</td>
+<td>外部 Part Reference</td>
+<td>Linked Component</td>
+</tr>
+<tr>
+<td>零件重複使用</td>
+<td>插入相同 Part</td>
+<td>Paste / Occurrence</td>
+</tr>
+<tr>
+<td>獨立複製零件</td>
+<td>Save As / Copy</td>
+<td>Paste New</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>十五、對使用 Solidcraft CLI 的進階建議</strong></h4>
+<p>你目前使用的是 Solidcraft CLI 0.71.0，也已經使用 <code>.scprt</code> 與 JSON 指令處理零件的旋轉、平移及鏡射。</p>
+<p>這裡需要特別區分兩種 JSON 工作流程。</p>
+<p><strong>第一種：幾何建模與 Body 操作</strong></p>
+<p>例如：</p>
+<ul>
+<li>建立 Body。</li>
+<li>移動 Body。</li>
+<li>旋轉 Body。</li>
+<li>Mirror。</li>
+<li>Boolean。</li>
+<li>儲存設計。</li>
+</ul>
+<p>這類操作主要處理幾何。</p>
+<p><strong>第二種：Component 與 Assembly 操作</strong></p>
+<p>例如：</p>
+<ul>
+<li><code>component.create</code></li>
+<li><code>component.from_bodies</code></li>
+<li><code>component.insert_design</code></li>
+<li><code>component.list</code></li>
+<li><code>joint.create</code></li>
+</ul>
+<p>這類操作處理設計階層、零件實例及組立關係。</p>
+<p>兩者的差異非常大。</p>
+<p>例如，假設你將一個 Body 旋轉 90°：</p>
+<pre><code class="language-plaintext">Body Rotation
+</code></pre>
+<p>這是幾何或 Body 的位置操作。</p>
+<p>但如果你將一個 Component 的 Occurrence 旋轉 90°：</p>
+<pre><code class="language-plaintext">Component Occurrence Rotation
+</code></pre>
+<p>這是組立中的零件放置操作。</p>
+<p>前者不應直接等同於後者。</p>
+<p>尤其當 Component 被重複放置時，移動共享的 Component 定義與移動其中一個 Occurrence，結果可能完全不同。</p>
+<p>另外，Solidcraft 官方文件目前對自動產生並重建包含 Components 或 Joints 的 CLI Script 有額外限制。因此，不應假設原本能處理 Body 的簡單 JSON 腳本，可以直接完整處理組立。實際指令支援仍應以使用的 0.71.0 版本為準。</p>
+<h4><strong>十六、最後整理：我建議採用的 Solidcraft 設計方法</strong></h4>
+<p>如果是一般機械零件、微波爐開門機構、旋轉機構或多零件機械組立，我建議採用以下架構：</p>
+<h4><strong>推薦的專案資料架構</strong></h4>
+<p><strong>Mechanical_Project/</strong></p>
+<p><strong>Main_Assembly.scasm</strong></p>
+<p><strong>Parts/</strong></p>
+<p>Base.scprt</p>
+<p>Lever.scprt</p>
+<p>Hook.scprt</p>
+<p>Spring.scprt</p>
+<p>Hinge.scprt</p>
+<p><strong>Scripts/</strong></p>
+<p>create_parts.json</p>
+<p>insert_components.json</p>
+<p>create_joints.json</p>
+<p>motion_test.json</p>
+<p><strong>Export/</strong></p>
+<p>STEP / STL / JSON</p>
+<p>實際工作流程：</p>
+<ol>
+<li>先決定哪些幾何是獨立零件。</li>
+<li>每個獨立零件建立 Component。</li>
+<li>每個 Component 內建立一個或多個 Body。</li>
+<li>零件成熟後，儲存為 <code>.scprt</code>。</li>
+<li>建立 <code>.scasm</code> 作為主組立。</li>
+<li>使用 Insert Design 插入各零件。</li>
+<li>使用 Ground 固定基準零件。</li>
+<li>使用 Joint 定義零件間的運動關係。</li>
+<li>使用 Drive Joints 檢查機構運動。</li>
+<li>最後輸出 STEP、STL 或其他所需格式。</li>
+</ol>
+<p><strong>最值得記住的一句話：</strong></p>
+<p>傳統 MCAD 的思考方式是「先建立 Part 文件，再把 Part 放進 Assembly 文件」；Solidcraft 則是「先在 Design 中建立 Body，依照設計意圖將 Body 組織成 Component，再利用 Occurrence 與 Joint 建立組立」。當設計規模擴大時，再透過 <code>.scprt</code>、<code>.scasm</code> 與 Linked Design 將零件及組立分開管理。</p>
+<h4><strong>官方文件延伸閱讀</strong></h4>
+<p><strong>SolidCraft 官方技術文件</strong></p>
+<p><strong>1. Components and Joints</strong></p>
+<p>最重要的閱讀資料，涵蓋 Component、Occurrence、Ground、Joint、Unified / Linked Design。</p>
+<p><a href="https://docs.solidcraft.io/guide/assemblies.html?utm_source=chatgpt.com">開啟 Components and Joints</a></p>
+<p><strong>2. How a Design Is Built</strong></p>
+<p>認識 Body、Component、Timeline 及參數化設計。</p>
+<p><a href="https://docs.solidcraft.io/guide/design-approach.html?utm_source=chatgpt.com">開啟 How a Design Is Built</a></p>
+<p><strong>3. Import and Export</strong></p>
+<p>認識 <code>.sc</code>、<code>.scprt</code>、<code>.scasm</code>、STEP、STL、JSON。</p>
+<p><a href="https://docs.solidcraft.io/guide/files.html?utm_source=chatgpt.com">開啟 Import and Export</a></p>
+<p><strong>4. Glossary</strong></p>
+<p>Solidcraft 專有術語及與其他 MCAD 軟體的名詞對照。</p>
+<p><a href="https://github.com/tangency-labs/solidcraft/blob/main/docs/book/src/reference/glossary.md?utm_source=chatgpt.com">開啟 Glossary</a></p>
+<p>我認為，真正掌握 Solidcraft 的關鍵不是學會如何畫出 Body，而是建立正確的 <strong>Body → Component → Occurrence → Joint → Assembly</strong> 思考模式。理解這個階層之後，就能比較自然地從單一零件建模，進一步發展到多零件機構設計、子組立、重複零件管理，以及 CLI 自動化。</p>
+<hr>
+<h4>SolidCraft 教學：Body、Component 與零件／組立工作流程</h4>
+<h4>1. 先建立觀念</h4>
+<p>一般商用 MCAD 常見的做法是用<strong>檔案類型</strong>區分零件與組立。SolidCraft 預設則用<strong>一個設計檔裡的元件樹（component tree）⁠</strong>區分：零件、子組立、組立都是元件。</p>
+<table border="1">
+<thead>
+<tr>
+<th>名詞</th>
+<th>意義</th>
+<th>傳統 MCAD 中的近似物</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Body</td>
+<td>一塊實體形狀</td>
+<td>多本體零件中的一個本體</td>
+</tr>
+<tr>
+<td>Component</td>
+<td>有自己的原點、實體、草圖與時間軸項目的容器</td>
+<td>零件或子組立</td>
+</tr>
+<tr>
+<td>Occurrence</td>
+<td>元件放在組立中的某一個位置</td>
+<td>組立中的零件例證（instance）</td>
+</tr>
+<tr>
+<td>Active component</td>
+<td>目前啟用、接收新草圖與特徵的元件</td>
+<td>組立中「就地編輯」中的零件</td>
+</tr>
+<tr>
+<td>Joint</td>
+<td>元件之間的連接與自由度</td>
+<td>結合條件（Mate／Constraint）</td>
+</tr>
+</tbody>
+</table>
+<p>三個重點：</p>
+<ol>
+<li>Joint 只能連接<strong>不同元件</strong>。同一元件裡的多個 body 不能彼此組裝。</li>
+<li>元件定義與放置位置是分開的。<strong>Paste</strong> 產生同一元件的另一個例證（改一個全部跟著改），<strong>Paste New</strong> 產生獨立複本。</li>
+<li>檔案要不要分開是<strong>另一個選擇</strong>，可以一開始就分，也可以畫完再分。</li>
+</ol>
+<h4>2. 與商用 MCAD 的差異</h4>
+<table border="1">
+<thead>
+<tr>
+<th>軟體</th>
+<th>零件／組立的組織方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SolidWorks</td>
+<td>.sldprt 與 .sldasm 分開</td>
+</tr>
+<tr>
+<td>Inventor</td>
+<td>.ipt 與 .iam 分開</td>
+</tr>
+<tr>
+<td>Creo</td>
+<td>.prt 與 .asm 分開</td>
+</tr>
+<tr>
+<td>NX</td>
+<td>零件與組立都用 .prt</td>
+</tr>
+<tr>
+<td>Fusion</td>
+<td>以元件組織，元件可在同一設計內或外部參照</td>
+</tr>
+<tr>
+<td>Onshape</td>
+<td>文件內分 Part Studio 與 Assembly</td>
+</tr>
+<tr>
+<td>SolidCraft</td>
+<td>預設單一 .sc 檔；也可改用 .scprt／.scasm／.scdwg 連結架構</td>
+</tr>
+</tbody>
+</table>
+<p>上表是各軟體常見用法的概略比較。SolidWorks、Inventor 等也支援多本體與由上而下設計，差別主要在預設的工作習慣。</p>
+<table border="1">
+<thead>
+<tr>
+<th>工作</th>
+<th>傳統零件／組立流程</th>
+<th>SolidCraft</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>開始設計</td>
+<td>先開零件檔</td>
+<td>開一個設計，建立元件</td>
+</tr>
+<tr>
+<td>畫下一個零件</td>
+<td>再開新檔</td>
+<td>New Component 後啟用它</td>
+</tr>
+<tr>
+<td>組裝</td>
+<td>開組立檔、逐一插入</td>
+<td>元件已在同一設計中，直接加 Joint</td>
+</tr>
+<tr>
+<td>參考鄰近零件</td>
+<td>在組立中就地編輯</td>
+<td>啟用元件即可，其他元件淡化顯示</td>
+</tr>
+<tr>
+<td>分檔管理</td>
+<td>一開始就分</td>
+<td>需要時再用 Save as Part File 或 Split into Part Files</td>
+</tr>
+</tbody>
+</table>
+<h4>3. 範例：兩葉鉸鏈與插銷</h4>
+<p>尺寸（mm）：兩片葉片的筒身外徑 8、孔徑 4.3，各沿軸向長 20；葉板厚 2.5；插銷直徑 4、長 40。</p>
+<h4>4. 做法 A：單一設計檔（SolidCraft 預設）</h4>
+<h4>步驟 1：建立 Leaf_A</h4>
+<ol>
+<li>執行 <strong>New Component</strong>，命名 Leaf_A，確認瀏覽器中它的圓形選取鈕為啟用狀態。</li>
+<li>在 XZ 平面開草圖：以原點畫直徑 8 與 4.3 的同心圓；再畫矩形，X 從 3 到 20，Z 從 -4 到 -1.5。</li>
+<li><strong>Extrude</strong>，選取孔以外的所有區域，距離 20，Operation 選 <strong>New Body</strong>。若矩形與圓環分成兩塊實體，改用 Join 併成一塊。</li>
+</ol>
+<h4>步驟 2：建立 Leaf_B</h4>
+<ol>
+<li>按 <strong>Activate Parent</strong> 回到上層，再 <strong>New Component</strong> 命名 Leaf_B 並啟用。</li>
+<li>在 XZ 平面畫相同的同心圓，矩形改在 X -20 到 -3。</li>
+<li><strong>Extrude</strong> 距離 20，Start Offset 設 20，方向與 Leaf_A 相同。完成後兩段筒身應首尾相接、不重疊。</li>
+</ol>
+<h4>步驟 3：建立 Pin</h4>
+<p>回到上層，<strong>New Component</strong> 命名 Pin 並啟用，用 <strong>Cylinder</strong> 或圓形草圖做直徑 4、長 40 的圓柱。為了示範組裝，可以畫在鉸鏈旁邊。</p>
+<h4>步驟 4：組裝</h4>
+<p>直接放在設計下的第一個元件（Leaf_A）預設為固定（Grounded），之後的元件可自由移動。</p>
+<ol>
+<li>切到 <strong>ASSEMBLE</strong> 頁籤，按 <strong>Joint</strong>（快捷鍵 J）。</li>
+<li>先點 Leaf_B 筒身接合端的圓邊，再點 Leaf_A 接合端的圓邊，類型選 <strong>Revolute</strong>。方向相反就勾 <strong>Flip</strong>。</li>
+<li>再加一個 Joint：點 Pin 端面圓邊，再點 Leaf_A 外側端的圓邊，類型選 <strong>Rigid</strong>。檢查插銷是否穿過兩段筒身，否則切換 Flip。</li>
+</ol>
+<h4>步驟 5：驗證</h4>
+<ul>
+<li>拖曳 Leaf_B，應只能繞插銷軸轉動。</li>
+<li>用 <strong>Drive Joints</strong> 輸入角度。</li>
+<li>用 <strong>Interference</strong> 檢查是否干涉。</li>
+<li>用 <strong>Bill of Materials</strong> 確認有三個零件。</li>
+</ul>
+<h4>5. 做法 B：先畫零件、再組立（傳統流程）</h4>
+<p>想維持傳統習慣，可以使用 <strong>Linked design</strong>。</p>
+<h4>步驟 1：逐一畫零件</h4>
+<ol>
+<li><strong>File › New Part</strong>，照做法 A 的尺寸畫 Leaf_A，存成 leaf_a.scprt。</li>
+<li>同樣建立 leaf_b.scprt 與 pin.scprt。Leaf_B 這時不需要 Start Offset，位置交給組立處理。</li>
+</ol>
+<h4>步驟 2：建立組立</h4>
+<ol>
+<li><strong>File › New Assembly</strong>，先存成 hinge.scasm，讓連結以相對路徑記錄。零件檔放在同一資料夾或其子資料夾。</li>
+<li>用 <strong>Insert Design</strong> 依序插入 leaf_a、leaf_b、pin。尚未存檔的設計無法插入。</li>
+<li>第一個插入的零件預設固定。插入位置重疊時，先用 <strong>Move</strong> 拉開。</li>
+<li>依做法 A 的步驟 4 加上 Joint。</li>
+</ol>
+<h4>步驟 3：修改零件</h4>
+<p>連結元件在組立中只有實體，時間軸與參數仍留在零件檔，所以修改要回到零件：</p>
+<ul>
+<li>在瀏覽器雙擊元件，或選 <strong>Edit in Place</strong>：零件在新分頁開啟，周圍組立淡化顯示。改完按 <strong>Finish Edit</strong>，零件存檔並回到組立。</li>
+<li>或選 <strong>Open Linked Design</strong> 單獨開啟，存檔後回組立執行 <strong>Update Links</strong>。</li>
+</ul>
+<p>例如把葉板厚度由 2.5 改為 3：在 leaf_a.scprt 修改草圖（矩形下緣改為 Z -4.5），組立更新後應檢查 Joint 仍接在正確的面上。</p>
+<h4>6. 做法 C：先在單一檔案設計，完成後再分檔</h4>
+<p>這是兼顧兩邊的方式。先照做法 A 完成設計，然後：</p>
+<ul>
+<li>單一元件：在元件上按右鍵，選 <strong>Save as Part File…</strong>。</li>
+<li>全部最上層元件：在設計上按右鍵，選 <strong>Split into Part Files</strong>，再依提示把設計存成 .scasm。既有的 Joint 會透過連結繼續運作。</li>
+</ul>
+<p>某些元件可能因為依賴外部草圖或幾何而無法抽出，選單會變灰，滑鼠停留可看原因。所以建模時盡量讓每個零件的草圖與特徵只依賴自己。</p>
+<h4>7. 子組立：剛性與彈性</h4>
+<p>把鉸鏈（hinge.scasm）插入更大的櫃體組立時，<strong>Insert Design</strong> 有兩個選項：</p>
+<ul>
+<li><strong>Keep its components</strong>：保留內部元件，成為連結子組立；不勾則所有實體併入一個連結元件。</li>
+<li><strong>Flexible</strong>：需先勾上一項。內部 Joint 在上層可以活動。</li>
+</ul>
+<p>例如櫃門上下各一個鉸鏈：剛性例證整體當一塊移動，顯示子組立存檔時的姿態；彈性例證可各自有自己的角度。插入後也可在例證的選單中用 <strong>Make Flexible</strong>／<strong>Make Rigid</strong> 切換。子組立的內部結構只能回到原檔修改。</p>
+<h4>8. 常見錯誤</h4>
+<table border="1">
+<thead>
+<tr>
+<th>現象</th>
+<th>原因與處理</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新特徵跑到別的零件</td>
+<td>建模前先確認啟用元件</td>
+</tr>
+<tr>
+<td>Joint 無法建立</td>
+<td>兩個選取在同一元件；用 Create Components from Bodies</td>
+</tr>
+<tr>
+<td>拉不動零件</td>
+<td>它是 Grounded，或被 Joint 固定</td>
+</tr>
+<tr>
+<td>Cut 切到不想切的零件</td>
+<td>設定 Target Bodies。未指定時作用於啟用元件的實體；該元件沒有實體時會作用於所有相交實體</td>
+</tr>
+<tr>
+<td>改一個零件，另一個也變</td>
+<td>用了 Paste；要獨立複本請用 Paste New</td>
+</tr>
+<tr>
+<td>傳檔給別人缺零件</td>
+<td>用 <strong>File → Package…</strong> 打包成單一 .sc</td>
+</tr>
+</tbody>
+</table>
+<h4>9. 如何選擇做法</h4>
+<table border="1">
+<thead>
+<tr>
+<th>情況</th>
+<th>建議</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>小型機構、3D 列印件、零件互相配合尺寸</td>
+<td>做法 A</td>
+</tr>
+<tr>
+<td>標準件或零件要跨專案重用、多人分工、用版本控制</td>
+<td>做法 B</td>
+</tr>
+<tr>
+<td>概念還在變動，之後才要出零件檔</td>
+<td>做法 C</td>
+</tr>
+</tbody>
+</table>
+<h4>參考資料</h4>
+<ul>
+<li><a href="https://docs.solidcraft.io/guide/assemblies.html">Components and joints</a></li>
+<li><a href="https://docs.solidcraft.io/guide/features.html">Solid features</a></li>
+<li><a href="https://docs.solidcraft.io/reference/commands.html">Command reference</a></li>
+<li><a href="https://github.com/tangency-labs/solidcraft/releases/tag/v0.57.0">SolidCraft v0.57.0 release</a></li>
+</ul>
+<hr>
+<p>以下聚焦於 <strong>SolidCraft</strong> 與傳統商用 MCAD（如 SolidWorks、Creo、NX、Inventor 等）在 <strong>Body（實體本體）</strong> 與 <strong>Component（零組件／元件）</strong> 架構上的核心差異，特別拆解「先建零件檔再組立」與「單一設計樹內多本體演進為元件、再加 Joint／約束」的操作邏輯。</p>
+<hr>
+<h4>1. 核心差異總覽：檔案導向 vs. 元件樹導向</h4>
+<p>多數商用 MCAD 採用<strong>檔案分離的參照架構</strong>：零件檔（Part）與組立檔（Assembly）各自獨立，工程師通常先在零件環境完成幾何，再拉進組立環境建立配合（Mate/Constraint）。SolidCraft 則採用<strong>單一設計樹（Component Tree）</strong>，沒有獨立的組立檔格式；同一個設計檔案裡可以同時容納草圖、多個 Body、內部 Component 以及外部插入的連結設計。</p>
+<table border="1">
+<thead>
+<tr>
+<th>維度</th>
+<th>傳統商用 MCAD（零件／組立雙軌）</th>
+<th>SolidCraft（元件樹＋多本體演進）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>檔案架構</strong></td>
+<td>零件檔與組立檔分開，組立檔透過參照連結零件</td>
+<td><strong>無獨立組立檔</strong>；設計本身就是元件樹，每個 Component 擁有各自原點與 Bodies</td>
+</tr>
+<tr>
+<td><strong>起手式</strong></td>
+<td>多數從「先畫單一零件」開始，結構定案後再建 Assembly</td>
+<td>支援 <strong>Body 先行</strong>（同空間共參考建模），結構明確後再轉成 Component</td>
+</tr>
+<tr>
+<td><strong>Body 角色</strong></td>
+<td>零件檔內的幾何區塊（多實體零件常用於布林運算或分模）</td>
+<td>建構塊；可先存在於單一元件下快速推敲，也可拆分為獨立元件</td>
+</tr>
+<tr>
+<td><strong>Joint／運動條件</strong></td>
+<td>組立環境中於不同零件參考面建立配合</td>
+<td><strong>Joint 必須跨不同 Component 選取</strong>；若多零件匯入成同一 Component 的 Bodies，會卡住</td>
+</tr>
+<tr>
+<td><strong>外部重用</strong></td>
+<td>插入外部零件檔／次組件檔並建立實例</td>
+<td>透過插入設計／連結元件（如 <code>Insert Design</code>）帶入，保留來源與實例層級</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h4>2. 理解 Body 與 Component 的關鍵規則</h4>
+<p>在動手前，先記住三個最容易讓商用 MCAD 使用者踩坑的規則：</p>
+<ol>
+<li><strong>Body 不是可獨立加 Joint 的「零件」</strong>：在 SolidCraft 中，建立關節／運動副（Joint）時，兩側參考必須落在<strong>不同的 Component</strong> 上。</li>
+<li><strong>首個放置實例預設固定（Grounded）</strong>：無論是透過 <code>New Component</code>、<code>Create Components from Bodies</code>、插入設計或匯入建立的第一個實例，通常會從固定（Grounded）狀態起步，後續元件再依約束或 Joint 定位。</li>
+<li><strong>匯入 STEP 時的扁平化陷阱</strong>：外部 STEP 若被匯入為單一 Component 下的多個 Bodies（例如扁平化匯入），外觀看似完整，但無法直接做元件級運動拆解，必須先拆分元件。</li>
+</ol>
+<hr>
+<h4>3. 實戰 Tutorial：用「滑槽座＋滑塊」示範 SolidCraft 工作流</h4>
+<p>假設你要設計一組簡單的線性滑動機構（底座 <code>Base</code>、滑塊 <code>Slider</code>、定位銷 <code>Pin</code>）。傳統 MCAD 會開 3 個零件檔＋1 個組立檔；在 SolidCraft 中建議走 <strong>Top-down 多本體 → 轉元件 → 建 Joint</strong>。</p>
+<h4>步驟 1：在共用參考下先畫出多 Body（不急著分檔）</h4>
+<ol>
+<li>建立新設計，於同一基準面繪製底座輪廓與滑槽截面，完成擠出得到 <strong>Body 1（底座毛胚）</strong>。</li>
+<li>直接參照底座滑槽邊界畫草圖並建立 <strong>Body 2（滑塊毛胚）</strong>，再補出 <strong>Body 3（銷軸）</strong>。</li>
+</ol>
+<ul>
+<li><strong>為什麼先這樣做</strong>：孔位、間隙與倒角可以直接對齊，省去反覆在零件與組立視窗間切換修改的成本。</li>
+</ul>
+<h4>步驟 2：將 Bodies 提升為 Components</h4>
+<ol>
+<li>確認各 Body 的布林切割與干涉檢查已符合預期。</li>
+<li>使用 <strong>Create Components from Bodies</strong>（或依需求建立 <code>New Component</code>），把 <code>Body 1</code>、<code>Body 2</code>、<code>Body 3</code> 分別轉為獨立元件。</li>
+<li>此時元件樹會出現各自的原點與局部座標系，方便後續獨立編輯與運動定義。</li>
+</ol>
+<h4>步驟 3：建立 Joint 與檢查自由度</h4>
+<ol>
+<li>確認底座元件處於固定基準（Grounded）。</li>
+<li>在 <code>Base</code> 與 <code>Slider</code> <strong>兩個不同 Component</strong> 之間建立滑動 Joint（而非在同一 Component 的兩個 Body 之間硬套）。</li>
+<li>針對 <code>Pin</code> 與對應孔位建立固定或同軸 Joint，並透過組件拖曳／移動檢查行程與干涉。</li>
+</ol>
+<h4>步驟 4：混用外部標準件（<code>Insert Design</code>）</h4>
+<ol>
+<li>若螺絲、軸承或既有模組已獨立成檔，使用插入設計（<code>Insert Design</code>）帶入目前設計樹。</li>
+<li>視需求在組件層級調整外觀或標記，必要時再回到來源設計修改並同步更新。</li>
+</ol>
+<hr>
+<h4>4. 從商用 MCAD 轉移的 4 個實務檢查點</h4>
+<ul>
+<li><strong>何時該「一開始就建 Component」</strong>：若零件介面已高度凍結、需多人分工或頻繁替換版本，直接建 Component 或插入既有設計會比先畫 Body 更清楚。</li>
+<li><strong>時間軸與歸屬判讀</strong>：多元件共處同一設計時，修改特徵前先確認該特徵隸屬哪個 Component，避免改到非預期的實例。</li>
+<li><strong>STEP 交接前整理</strong>：交付給外部夥伴或做運動模擬前，檢查元件樹是否仍殘留「多實體塞在單一 Component」的狀況。</li>
+<li><strong>命名慣例</strong>：在 <code>Create Components from Bodies</code> 階段立刻替元件命名（如 <code>Housing</code>、<code>Cover</code>、<code>Shaft</code>），比依賴自動編號更能避免 Joint 選錯對象。</li>
+</ul>
+<p><a href="https://www.youtube.com/watch?v=06-Hky32Zd8">SOLIDCRAFT Assembly Tutorial</a></p>
+<p>這支教學影片可作為對照參考，實際示範 SolidCraft 在組件建立與裝配流程上的操作節奏。</p>
+<hr>
+<p><strong>SolidCraft 與商用 MCAD（如 SOLIDWORKS、Fusion 360、Inventor 等）在 Body 與 Component 使用上的核心差異</strong></p>
+<p>本教學以「物件層級」與「工作流程」為主軸，詳細說明兩者差異，並配合實際操作範例。重點聚焦於：一般商用 MCAD 的「零件（Part）+ 組立（Assembly）」雙檔案架構，對比 SolidCraft 的「單一設計檔 + 多 Body + Component 樹」模式。</p>
+<h4>1. 商用 MCAD 的傳統架構（零件 / 組立分離）</h4>
+<p>大多數商用機械 CAD（SOLIDWORKS、Inventor、Creo、部分模式下的 Fusion 360）採用明確的兩層檔案結構：</p>
+<ul>
+<li>
+<p><strong>零件檔（Part）</strong>：單一實體（或有限多實體）的建模空間。<br> 你在零件檔裡畫草圖、擠出、圓角、挖孔等，產生一個或多個 <strong>Body</strong>（實體）。<br> 通常一個零件檔代表一個物理零件，有自己的材料、質量屬性、出圖。</p>
+</li>
+<li>
+<p><strong>組立檔（Assembly）</strong>：專門用來放置、約束、運動模擬多個零件。<br> 你先完成各個零件檔，再「插入（Insert / Place）」到組立檔，用配合（Mate / Constraint / Joint）把它們定位。<br> 組立檔本身不直接建模複雜實體，主要管理「零件的位置關係」。</p>
+</li>
+</ul>
+<p><strong>典型流程</strong>：</p>
+<ol>
+<li>開新零件檔 → 畫零件 A（產生 Body）。</li>
+<li>開另一個零件檔 → 畫零件 B。</li>
+<li>開組立檔 → 插入零件 A、B → 加上配合 → 完成組立。</li>
+<li>若要修改零件，回零件檔改，組立會更新（或出現更新提示）。</li>
+</ol>
+<p><strong>特點與限制</strong>：</p>
+<ul>
+<li>檔案分離清楚，適合大型專案、多人協作、版本管理。</li>
+<li>建模時「零件」與「組立」思維嚴格分開，早期無法在同一檔案裡同時設計互相關聯的多個零件。</li>
+<li>多 Body 零件（Multi-body Part）存在，但通常用來過渡（例如先多 Body 建模，再 Save Bodies 拆成獨立零件），不是主流最終架構。</li>
+<li>組立層級才能做真正的 Joint / Mate、運動、干涉檢查、BOM。</li>
+</ul>
+<h4>2. SolidCraft 的架構：單一設計檔 + Body + Component 樹</h4>
+<p>SolidCraft 採 <strong>Fusion 360 風格的單一設計檔（.sc / .solidcraft）</strong> 架構，沒有獨立的「組立檔」與「零件檔」之分。</p>
+<ul>
+<li><strong>設計（Design）</strong>：一個檔案就是一個完整的建模與組立環境。</li>
+<li><strong>Body（實體）</strong>：真正的幾何實體。一個 Component 可以擁有多個 Body。<br> 擠出、旋轉、Combine、Mirror 等操作都會產生或修改 Body。</li>
+<li><strong>Component（元件）</strong>：組織與定位的單位。<br> 每個 Component 有自己的原點（Origin）、草圖、特徵時間軸（Timeline）、Body 列表。<br> Component 可以巢狀，也可以有多個 <strong>Occurrence（實例）</strong>（同一 Component 的複製）。</li>
+</ul>
+<p><strong>核心觀念</strong>：</p>
+<ul>
+<li>一個設計 = 一棵 <strong>Component 樹</strong>。</li>
+<li>你先在同一個設計裡用多個 <strong>Body</strong> 建模，之後再把它們轉成獨立的 <strong>Component</strong>。</li>
+<li>沒有「先畫零件再組立」的強制分離，而是「在同一個空間建模 → 再組織成 Component → 用 Joint 連接」。</li>
+</ul>
+<p>關鍵指令：</p>
+<ul>
+<li><strong>New Component</strong>：新增一個空的 Component。</li>
+<li><strong>Create Components from Bodies</strong>：把現有的 Body 直接轉成獨立 Component（最常用的「拆零件」方式）。</li>
+<li><strong>Paste / Paste New</strong>：複製 Occurrence 或獨立副本。</li>
+<li><strong>Joint（J）</strong>：連接兩個不同 Component。</li>
+</ul>
+<h4>3. 詳細差異對照</h4>
+<table border="1">
+<thead>
+<tr>
+<th>項目</th>
+<th>商用 MCAD（傳統）</th>
+<th>SolidCraft</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>檔案類型</td>
+<td>零件檔 + 組立檔（兩種）</td>
+<td>單一設計檔</td>
+</tr>
+<tr>
+<td>幾何單位</td>
+<td>Body（在零件檔內）</td>
+<td>Body（在 Component 內）</td>
+</tr>
+<tr>
+<td>組立單位</td>
+<td>零件（Part）</td>
+<td>Component</td>
+</tr>
+<tr>
+<td>建模順序</td>
+<td>通常先完成零件，再組立</td>
+<td>可先多 Body 一起建模，再轉 Component</td>
+</tr>
+<tr>
+<td>多實體處理</td>
+<td>Multi-body Part（過渡用）</td>
+<td>原生支援，且可輕易轉成 Component</td>
+</tr>
+<tr>
+<td>組立連接</td>
+<td>Mate / Constraint</td>
+<td>Joint（Rigid、Revolute、Slider…）</td>
+</tr>
+<tr>
+<td>時間軸 / 歷史</td>
+<td>零件有自己的特徵樹，組立有配合樹</td>
+<td>每個 Component 有自己的 Timeline</td>
+</tr>
+<tr>
+<td>活動工作區</td>
+<td>開哪個檔就編輯哪個</td>
+<td>用 Browser 的 Radio Button 切換 Active Component</td>
+</tr>
+<tr>
+<td>導入 STEP 多零件</td>
+<td>通常直接變成組立</td>
+<td>常先變成同一 Component 下的多 Body，再轉 Component</td>
+</tr>
+</tbody>
+</table>
+<h4>4. SolidCraft 的特別操作流程（含範例）</h4>
+<h4>範例 1：鉸鏈（Hinge）— 多 Body 建模後轉 Component</h4>
+<p>這是 SolidCraft 最能體現優勢的典型流程。</p>
+<p><strong>步驟：</strong></p>
+<ol>
+<li>
+<p><strong>在同一個設計裡建模多個 Body</strong></p>
+<ul>
+<li>畫第一片鉸鏈葉片（Extrude → New Body 或預設）。</li>
+<li>再畫第二片葉片（同樣 New Body）。</li>
+<li>再畫銷軸（Pin）。<br> 此時 Browser 的 Bodies 資料夾下會有 3 個 Body，全部屬於同一個（預設）Component。</li>
+</ul>
+</li>
+<li>
+<p><strong>轉成獨立 Component</strong></p>
+<ul>
+<li>在 Browser 的 <strong>Bodies</strong> 資料夾上右鍵 → <strong>Create Components from Bodies</strong>。</li>
+<li>選取要轉的 Body（或全部）。</li>
+<li>可勾選 <strong>Move history along</strong>（把特徵歷史也跟著移過去，保留參數化）。</li>
+<li>完成後，每個 Body 變成獨立的 Component，第一個通常會自動 Grounded（固定）。</li>
+</ul>
+</li>
+<li>
+<p><strong>加入 Joint</strong></p>
+<ul>
+<li>按 <strong>J</strong> 開啟 Joint。</li>
+<li>選兩個不同 Component 上的幾何（例如銷軸圓柱面與葉片孔）。</li>
+<li>選擇 Joint 類型（Revolute 旋轉）。</li>
+<li>可設 Limit、Offset、As-built Joint 等。</li>
+</ul>
+</li>
+<li>
+<p><strong>測試運動</strong></p>
+<ul>
+<li>使用 Drive Joints 或直接拖曳，檢查干涉與運動範圍。</li>
+</ul>
+</li>
+</ol>
+<p><strong>優點</strong>：你可以在建模階段就讓兩個葉片「互相參考」尺寸（例如用 Project 或參數），完全不需先存成獨立零件檔。</p>
+<h4>範例 2：先畫一個零件，再從中拆出多個 Component</h4>
+<ol>
+<li>用傳統方式畫一個複雜零件（可能包含多個互相連接的特徵）。</li>
+<li>用 <strong>Split Body</strong> 或 <strong>Combine → Cut</strong> 把一個大 Body 切成多個獨立 Body。</li>
+<li>再用 <strong>Create Components from Bodies</strong> 轉成 Component。</li>
+<li>之後用 Joint 連接。</li>
+</ol>
+<h4>範例 3：與商用軟體更接近的流程（多檔案）</h4>
+<p>SolidCraft 也支援：</p>
+<ul>
+<li><strong>Insert Design</strong>：把另一個已存的 .sc 檔插入為連結 Component。</li>
+<li><strong>Extract to File</strong>：把現有 Component 抽出成獨立設計檔。</li>
+<li><strong>Update Links / Break Link</strong>：管理連結關係。</li>
+</ul>
+<p>這讓它既能做「單一檔案快速設計」，也能做「多檔案正式組立」。</p>
+<h4>5. Body 與 Component 的實際使用原則（SolidCraft）</h4>
+<ul>
+<li>
+<p><strong>Body</strong> = 幾何本體。</p>
+<ul>
+<li>同一 Component 內的多個 Body 可以用 Combine（Join / Cut / Intersect）合併或切割。</li>
+<li>擠出時可選 <strong>New Body</strong>、<strong>Join</strong>、<strong>Cut</strong>。</li>
+</ul>
+</li>
+<li>
+<p><strong>Component</strong> = 可移動、可約束、可有自己歷史的「零件單位」。</p>
+<ul>
+<li>只有不同 Component 之間才能建立 Joint。</li>
+<li>Active Component（Browser 上的圓點）決定新草圖與特徵會加在哪裡。</li>
+</ul>
+</li>
+<li>
+<p><strong>常見操作建議</strong>：</p>
+<ul>
+<li>簡單單一零件 → 一個 Component + 一個或多個 Body 即可。</li>
+<li>需要相對運動或獨立材料 → 必須拆成不同 Component。</li>
+<li>導入 STEP 多零件時，幾乎一定要先 <strong>Create Components from Bodies</strong>，否則無法做 Joint。</li>
+</ul>
+</li>
+</ul>
+<h4>6. 總結：為什麼 SolidCraft 這樣設計？</h4>
+<ul>
+<li><strong>優點</strong>：建模與組立的界線模糊，適合快速概念設計、3D 列印零件、機構原型。你可以在同一個視窗裡同時思考「形狀」與「運動」。</li>
+<li><strong>與商用差異最大之處</strong>：不強制「先零件後組立」，而是「先 Body 後 Component」，再視需要轉成多檔案架構。</li>
+<li><strong>學習重點</strong>：熟練 <strong>Create Components from Bodies</strong> + <strong>Joint</strong>，以及 Browser 中 Active Component 的切換，就能掌握 SolidCraft 的核心優勢。</li>
+</ul>
+<p>這種「單一設計檔 + 多 Body → Component」的工作流，是 SolidCraft（以及 Fusion 360 等現代 CAD）與傳統 SOLIDWORKS 式「零件/組立嚴格分離」最大的差異所在。實際操作時，建議先用一個簡單的鉸鏈或蓋子+盒子練習多 Body → 轉 Component → 加 Joint 的完整流程，很快就能體會差異。</p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="About.html">Previous: About</a></div>
+<div class="next"></div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
+</body>
+</html>

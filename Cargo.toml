@@ -1,0 +1,36 @@
+[package]
+name = "cms-rust"
+version = "1.4.6"
+edition = "2021"
+rust-version = "1.89"
+authors = ["Rust CMS Rewrite"]
+description = "Complete Rust rewrite of mdecycu/cms (Flask-based CMS from cmsimde)"
+license = "AGPL-3.0"
+repository = "https://github.com/mdecycu/cms"
+
+[dependencies]
+axum = { version = "0.7", features = ["multipart", "macros"] }
+axum-server = { version = "0.7", features = ["tls-rustls"] }
+tokio = { version = "1", features = ["full"] }
+tower = "0.4"
+tower-http = { version = "0.5", features = ["fs", "cors", "trace"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+regex = "1"
+html-escape = "0.2"
+sha2 = "0.10"
+hex = "0.4"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+mime_guess = "2"
+bytes = "1"
+futures = "0.3"
+rcgen = { version = "0.14", features = ["pem", "x509-parser"] }
+time = "0.3"
+rustls = "0.23"
+getrandom = { version = "0.2", features = ["std"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+opt-level = 3

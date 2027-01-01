@@ -1,0 +1,9 @@
+*.exe
+config/config
+target/
+
+
+certs/
+*_key.pem
+*.tmp
+*.bak
