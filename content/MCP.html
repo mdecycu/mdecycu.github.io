@@ -1,0 +1,1942 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>MCP</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+h1[id] {
+    scroll-margin-top: 5em;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>Modern Design &amp; Engineering Studio</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li><a href="About.html">About</a></li>
+<li class="has-children"><a href="SolidCraft.html">SolidCraft</a><ul class="dropdown">
+<li><a href="MCP.html">MCP</a></li>
+</ul>
+</li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="SolidCraft.html">Previous: SolidCraft</a></div>
+<div class="next"></div>
+</nav>
+<h1 id="h000038">MCP <button type="button" class="copy-short-url" style="font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer" onclick="copyShortUrl('h000038', this)">複製短網址</button></h1>
+
+<!-- MathJax Configuration -->
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+    },
+    startup: {
+        typeset: true
+    }
+};
+</script>
+<!-- MathJax Loader -->
+<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+
+</script>
+<h4><strong>SolidCraft 透過 MCP 整合商用 AI 與近端 AI：系統架構、運作原理、操作流程及實務應用</strong></h4>
+<h4><strong>一、AI 不只是幫忙畫 CAD，而是可以直接操作 CAD 的設計代理人</strong></h4>
+<p>傳統 MCAD 軟體，例如 SolidWorks、Autodesk Inventor、Fusion 360、FreeCAD，主要是由工程師透過 GUI（Graphical User Interface）進行設計。</p>
+<p>工程師必須自己：</p>
+<ol>
+<li>建立 Sketch。</li>
+<li>設定幾何約束。</li>
+<li>執行 Extrude、Revolve、Fillet。</li>
+<li>建立 Body。</li>
+<li>建立 Component。</li>
+<li>將零件組合成 Assembly。</li>
+<li>設定 Joint 或 Mate。</li>
+<li>檢查尺寸、干涉與機構運動。</li>
+<li>儲存及輸出檔案。</li>
+</ol>
+<p>即使近年 AI 已經可以辨識圖面、生成程式碼、解釋工程設計，仍然存在一個問題：</p>
+<p><strong>AI 如何真正控制 CAD 軟體，而不是只在對話視窗中告訴使用者應該按哪個按鈕？</strong></p>
+<p>SolidCraft 在這方面採取了一種值得注意的架構：將 CAD 核心的操作命令透過 MCP（Model Context Protocol）提供給 AI Agent，使 AI 可以直接建立、修改、測量、檢查及儲存三維模型。</p>
+<p>這代表工程師可以直接提出：</p>
+<blockquote>
+<p>請建立一個 100 × 60 × 10 mm 的鋁合金底座，在四個角落建立直徑 6.5 mm 的螺絲孔，中央建立一個直徑 20 mm 的圓孔，最後將四周邊緣倒角 1 mm。</p>
+</blockquote>
+<p>AI 不必只回答如何操作，而可以：</p>
+<ul>
+<li>分析設計要求。</li>
+<li>計算孔洞座標。</li>
+<li>選擇適當的 CAD 指令。</li>
+<li>呼叫 SolidCraft MCP。</li>
+<li>實際建立幾何。</li>
+<li>讀取模型尺寸與體積。</li>
+<li>擷取畫面。</li>
+<li>發現錯誤後修改。</li>
+<li>儲存設計。</li>
+</ul>
+<p>這是一種由「AI 輔助工程師操作軟體」進一步發展成「AI 直接參與工程設計」的架構。</p>
+<p>截至 2027 年 1 月，SolidCraft 已經提供內建 MCP Server、Agent Chat、Headless CLI、Desktop Bridged MCP，以及支援 OpenAI-compatible 和 Anthropic-compatible API 的模型連接方式。</p>
+<p>官方主要入口：</p>
+<ul>
+<li><a href="https://solidcraft.io/mcp/?utm_source=chatgpt.com">SolidCraft MCP 官方介紹</a></li>
+<li><a href="https://docs.solidcraft.io/dev/mcp.html?utm_source=chatgpt.com">SolidCraft MCP Developer Documentation</a></li>
+<li><a href="https://docs.solidcraft.io/guide/agent-chat.html?utm_source=chatgpt.com">SolidCraft Agent Chat</a></li>
+</ul>
+<h4><strong>二、MCP 是什麼？為什麼它能讓 AI 操作 SolidCraft？</strong></h4>
+<h4><strong>2.1 傳統 AI 與 CAD 軟體之間的隔閡</strong></h4>
+<p>一般使用 ChatGPT 時，使用者提出：</p>
+<p>「幫我設計一個具有兩個軸承座的旋轉機構。」</p>
+<p>AI 可以產生：</p>
+<ul>
+<li>機構設計概念。</li>
+<li>尺寸建議。</li>
+<li>Python 程式碼。</li>
+<li>OpenSCAD 程式碼。</li>
+<li>CAD 建模步驟。</li>
+</ul>
+<p>但是，如果沒有適當的工具介面，AI 本身並不能直接控制 SolidCraft 的建模引擎。</p>
+<p>這就像一位工程師懂得如何設計機械，但沒有鍵盤、滑鼠或其他操作工具，無法真正執行設計。</p>
+<p>傳統架構：</p>
+<p><strong>使用者</strong></p>
+<p>提出機械設計需求</p>
+<p><strong>AI Model</strong></p>
+<p>分析需求、產生建議或程式碼</p>
+<p><strong>工程師人工操作</strong></p>
+<p>將 AI 提供的指令輸入 CAD</p>
+<p><strong>SolidCraft</strong></p>
+<p>建立三維模型</p>
+<p>這種架構仍然需要工程師自己執行大部分 CAD 操作。</p>
+<h4><strong>2.2 MCP 的出現</strong></h4>
+<p>MCP 是 Anthropic 最初提出、目前已廣泛用於 AI Agent 工具整合的開放協定。</p>
+<p>其核心目的是讓 AI 應用程式可以透過一致的協定，發現並使用外部工具與資料。</p>
+<p>例如：</p>
+<ul>
+<li>AI 可以透過 MCP 操作 CAD。</li>
+<li>AI 可以透過 MCP 查詢資料庫。</li>
+<li>AI 可以透過 MCP 讀取檔案。</li>
+<li>AI 可以透過 MCP 使用 Python 執行環境。</li>
+<li>AI 可以透過 MCP 操作其他軟體。</li>
+</ul>
+<p>MCP 主要採用 JSON-RPC 2.0 訊息格式，並定義 Host、Client、Server 等角色。</p>
+<p>在 SolidCraft 的情況下：</p>
+<table border="1">
+<thead>
+<tr>
+<th>MCP 架構角色</th>
+<th>實際對應</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MCP Host</td>
+<td>AI Agent 應用程式</td>
+</tr>
+<tr>
+<td>MCP Client</td>
+<td>Host 內的 MCP 通訊客戶端</td>
+</tr>
+<tr>
+<td>MCP Server</td>
+<td>SolidCraft MCP Server</td>
+</tr>
+<tr>
+<td>Tools</td>
+<td>SolidCraft 提供的 CAD 命令與檢查功能</td>
+</tr>
+<tr>
+<td>CAD Engine</td>
+<td>SolidCraft 幾何及參數化建模核心</td>
+</tr>
+</tbody>
+</table>
+<p>例如，AI Agent 發現 SolidCraft MCP Server 提供 <code>measure</code> 工具，就可以要求它測量某個 Body 的尺寸。</p>
+<p>如果需要建立 Sketch，則可以尋找相應的建模命令，再呼叫執行。</p>
+<p>因此，MCP 不只是讓 AI 傳送文字給 CAD，而是建立一套可以讓 AI 發現、呼叫及取得 CAD 操作結果的標準化介面。</p>
+<h4><strong>三、SolidCraft 的整體 AI 整合架構</strong></h4>
+<p>這是理解整個系統最重要的部分。</p>
+<p>SolidCraft 並沒有要求 AI 必須使用某一家公司提供的模型。</p>
+<p>它把 AI 的推理能力與 CAD 的實際執行能力分開。</p>
+<p>也就是：</p>
+<ul>
+<li>AI 負責理解、規劃、計算與決策。</li>
+<li>MCP 負責工具呼叫與訊息傳遞。</li>
+<li>SolidCraft Engine 負責真正的 CAD 建模。</li>
+<li>檢查工具負責確認幾何結果。</li>
+<li>工程師負責審查設計及決定是否接受。</li>
+</ul>
+<h4><strong>3.1 整體系統架構圖</strong></h4>
+<h4><strong>SolidCraft AI-CAD Integration Architecture</strong></h4>
+<p><strong>使用者 / Engineer</strong></p>
+<p>自然語言、工程圖、尺寸、設計限制、修改要求</p>
+<p><strong>AI Host / Agent</strong></p>
+<p><strong>商用 AI</strong></p>
+<p>GPT、Claude 等</p>
+<p><strong>近端 AI</strong></p>
+<p>Ollama、LM Studio</p>
+<p>推理、規劃、工具選擇、參數計算、結果判斷</p>
+<p>MCP / JSON-RPC 2.0</p>
+<p><strong>SolidCraft MCP Server</strong></p>
+<p>find_commands</p>
+<p>call_command</p>
+<p>batch</p>
+<p>measure</p>
+<p>inspect_design</p>
+<p>body_topology</p>
+<p>screenshot</p>
+<p>skill_reference</p>
+<p><strong>Desktop Mode</strong></p>
+<p>正在執行的 SolidCraft GUI</p>
+<p><strong>Headless Mode</strong></p>
+<p>CLI 無視窗建模環境</p>
+<p><strong>SolidCraft CAD Engine</strong></p>
+<p>Sketch → Feature → Body → Component → Joint → Assembly → Export</p>
+<p>這裡最重要的設計哲學是：</p>
+<p><strong>AI 不需要重新實作 CAD 引擎，而是直接操作 SolidCraft 已經具備的建模功能。</strong></p>
+<p>這比讓 AI 自己生成 STL 三角網格，再將 STL 匯入 CAD，有更好的參數化設計與修改能力。</p>
+<p>SolidCraft 官方也明確說明，GUI、CLI、Scripts、Control Channel 與 MCP 使用同一套命令系統。</p>
+<h4><strong>四、商用 AI 與近端 AI 的整合方式</strong></h4>
+<p>SolidCraft 的另一項重要設計，是 AI 模型不必安裝在 SolidCraft 裡面，也不必由 SolidCraft 自己提供。</p>
+<p>它可以連接不同的 AI 執行環境。</p>
+<p>這裡必須先區分三種使用方式。</p>
+<h4><strong>4.1 商用雲端 AI：GPT、Claude 等</strong></h4>
+<p><strong>OpenAI</strong></p>
+<p>GPT 模型及相關 API</p>
+<p>雲端推理、工具呼叫、工程設計分析</p>
+<p><strong>Anthropic</strong></p>
+<p>Claude 模型及 Claude Code</p>
+<p>長程推理、程式生成、MCP 工具操作</p>
+<p><strong>Google Gemini</strong></p>
+<p>Gemini API 與支援工具呼叫的 Agent</p>
+<p>多模態理解、圖面分析及工程推理</p>
+<p><a href="https://ai.google.dev/?utm_source=chatgpt.com">Google AI 開發文件</a></p>
+<p>這些模型可以在雲端進行推理，再透過 MCP 呼叫本機 SolidCraft。</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">使用者
+  │
+  ▼
+GPT / Claude / Gemini
+  │
+  │ 產生工具呼叫要求
+  ▼
+MCP Client
+  │
+  ▼
+本機 SolidCraft MCP Server
+  │
+  ▼
+SolidCraft CAD Engine
+  │
+  ▼
+三維模型
+</code></pre>
+<p>這裡有一個重要的觀念：</p>
+<p><strong>AI 模型在雲端，不代表 CAD 模型也必須在雲端。</strong></p>
+<p>AI 可以在 OpenAI 或 Anthropic 的伺服器進行推理，而 SolidCraft 在 Windows 電腦上執行建模。</p>
+<p>這種架構具有幾個優點：</p>
+<ol>
+<li>不需要在本機安裝大型 AI 模型。</li>
+<li>可以使用能力較強的雲端推理模型。</li>
+<li>CAD 幾何運算仍然由本機 SolidCraft 完成。</li>
+<li>不必將所有 CAD 檔案上傳到雲端。</li>
+<li>可以透過 MCP 的工具權限管理，限制 AI 可以執行的操作。</li>
+</ol>
+<p>但必須注意：模型本身仍可能接收到設計名稱、參數、工具回覆、尺寸及其他對話內容。是否傳送截圖或檔案，則取決於使用的 Agent 與工作流程。不能將本機 MCP 誤認為整個設計資料完全不會離開電腦。</p>
+<h4><strong>4.2 近端 AI：Ollama</strong></h4>
+<p><strong>Ollama</strong></p>
+<p>在自己的 Windows、Linux 或 macOS 電腦執行 LLM。</p>
+<p><a href="https://ollama.com/?utm_source=chatgpt.com">Ollama 官方網站</a></p>
+<p>Ollama 的主要優勢是可以在本機執行模型。</p>
+<p>例如：</p>
+<ul>
+<li>Qwen 系列。</li>
+<li>Gemma 系列。</li>
+<li>Llama 系列。</li>
+<li>DeepSeek 系列。</li>
+<li>其他 Ollama 支援的模型。</li>
+</ul>
+<p>架構：</p>
+<pre><code class="language-plaintext">使用者
+  │
+  ▼
+SolidCraft Agent Chat
+  │
+  ▼
+Ollama API
+  │
+  ▼
+Local LLM
+  │
+  ▼
+Tool Calling
+  │
+  ▼
+SolidCraft MCP / Agent Tools
+  │
+  ▼
+SolidCraft Engine
+</code></pre>
+<p>如果模型及 Agent 的工具呼叫能力符合要求，就可以讓近端 AI 直接參與 SolidCraft 的設計。</p>
+<p>最大的好處是：</p>
+<ul>
+<li>不必每次呼叫雲端 AI。</li>
+<li>可降低 API 費用。</li>
+<li>設計內容可留在本機推理環境。</li>
+<li>可以在沒有網際網路的環境執行（前提是模型、程式與相關資源都已下載）。</li>
+<li>可以自行選擇模型與量化版本。</li>
+</ul>
+<p>但近端 AI 不一定比商用 AI 更適合 CAD。</p>
+<p>例如，一個模型可能很會回答一般機械工程問題，卻不擅長：</p>
+<ul>
+<li>產生正確的 SolidCraft 命令。</li>
+<li>正確處理座標系統。</li>
+<li>理解 Body 與 Component 的差異。</li>
+<li>判斷幾何運算失敗的原因。</li>
+<li>建立複雜的參數化 Feature History。</li>
+</ul>
+<p>因此，模型是否支援原生 Tool Calling，以及能否可靠遵循工具規格，比單純的模型參數量更重要。</p>
+<h4><strong>4.3 近端 AI：LM Studio</strong></h4>
+<p><strong>LM Studio</strong></p>
+<p>透過 GUI 下載、管理及執行近端 LLM。</p>
+<p><a href="https://lmstudio.ai/?utm_source=chatgpt.com">LM Studio 官方網站</a></p>
+<p>LM Studio 與 Ollama 的差異主要在使用方式。</p>
+<table border="1">
+<thead>
+<tr>
+<th>項目</th>
+<th>Ollama</th>
+<th>LM Studio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>模型管理</td>
+<td>CLI 為主，也有 GUI</td>
+<td>GUI 為主</td>
+</tr>
+<tr>
+<td>模型下載</td>
+<td>指令操作</td>
+<td>圖形介面</td>
+</tr>
+<tr>
+<td>API Server</td>
+<td>支援</td>
+<td>支援</td>
+</tr>
+<tr>
+<td>OpenAI-compatible API</td>
+<td>支援</td>
+<td>支援</td>
+</tr>
+<tr>
+<td>本機模型執行</td>
+<td>支援</td>
+<td>支援</td>
+</tr>
+<tr>
+<td>適合對象</td>
+<td>喜歡命令列、自動化</td>
+<td>喜歡 GUI、模型比較</td>
+</tr>
+</tbody>
+</table>
+<p>LM Studio 可以提供 OpenAI-compatible API 或 Anthropic-compatible endpoint。</p>
+<p>SolidCraft Agent Chat 可以直接使用符合相容規格的 API Endpoint，而不必另外安裝 Claude Code 或其他 coding agent。</p>
+<p>這是相當方便的整合方式。</p>
+<h4><strong>4.4 三種 AI 架構的比較</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>項目</th>
+<th>商用 AI</th>
+<th>Ollama</th>
+<th>LM Studio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>推理位置</td>
+<td>雲端</td>
+<td>本機</td>
+<td>本機</td>
+</tr>
+<tr>
+<td>API 費用</td>
+<td>依服務計費</td>
+<td>通常無逐次 API 費</td>
+<td>通常無逐次 API 費</td>
+</tr>
+<tr>
+<td>網路需求</td>
+<td>通常需要</td>
+<td>可離線</td>
+<td>可離線</td>
+</tr>
+<tr>
+<td>模型選擇</td>
+<td>服務商提供</td>
+<td>多種開放模型</td>
+<td>多種開放模型</td>
+</tr>
+<tr>
+<td>隱私控制</td>
+<td>依服務政策</td>
+<td>本機控制</td>
+<td>本機控制</td>
+</tr>
+<tr>
+<td>硬體需求</td>
+<td>本機需求低</td>
+<td>需要 RAM / VRAM</td>
+<td>需要 RAM / VRAM</td>
+</tr>
+<tr>
+<td>工具呼叫</td>
+<td>視模型與 Agent</td>
+<td>視模型而定</td>
+<td>視模型而定</td>
+</tr>
+<tr>
+<td>適合用途</td>
+<td>複雜設計推理</td>
+<td>日常本機自動化</td>
+<td>本機模型測試及使用</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>五、SolidCraft 實際提供的三種 AI 操作模式</strong></h4>
+<p>這部分非常重要，因為即使都叫做 MCP 或 AI Assistant，實際操作架構仍然有所不同。</p>
+<p>SolidCraft 官方目前將 AI 工作流程分成三類。</p>
+<h4><strong>5.1 模式 A：SolidCraft 內建 Agent Chat</strong></h4>
+<p>這是最容易上手的方式。</p>
+<p>不必先設定外部 MCP Client，也不一定要另外開啟終端機。</p>
+<p>操作：</p>
+<ol>
+<li>啟動 SolidCraft Desktop。</li>
+<li>開啟 Preferences。</li>
+<li>選擇 Assistant 或 AI 設定。</li>
+<li>使用 <code>Add agent...</code> 新增支援的 Agent 或 API Endpoint。</li>
+<li>選擇 AI 模型。</li>
+<li>開啟 Agent Chat。</li>
+<li>在對話視窗輸入建模要求。</li>
+</ol>
+<p>例如：</p>
+<pre><code class="language-plaintext">請建立一個 100 × 60 × 10 mm 的底座。
+
+在四個角落建立直徑 6.5 mm 的通孔，
+孔中心距離兩側邊緣各 10 mm。
+
+中央建立一個直徑 20 mm 的通孔。
+</code></pre>
+<p>AI 可以透過 SolidCraft 提供的工具建立模型。</p>
+<p>這個模式有幾項值得注意的特性：</p>
+<ul>
+<li>可以將目前選取的幾何物件附加給 AI。</li>
+<li>可以將目前視窗畫面附加給 AI。</li>
+<li>可以依照訊息將操作變更歸納為一次 Undo。</li>
+<li>可以設定 Ask、Edits、All 等操作授權政策。</li>
+<li>可以在對話過程中查看工具呼叫與結果。</li>
+</ul>
+<p>其中 Ask、Edits、All 是授權控制，不是模型推理能力的高低。</p>
+<p>簡單理解：</p>
+<table border="1">
+<thead>
+<tr>
+<th>授權模式</th>
+<th>意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ask</td>
+<td>需要較多人工確認</td>
+</tr>
+<tr>
+<td>Edits</td>
+<td>允許一定範圍的設計修改</td>
+</tr>
+<tr>
+<td>All</td>
+<td>授權 Agent 執行更完整的操作</td>
+</tr>
+</tbody>
+</table>
+<p>具體可執行的範圍仍取決於 Agent 的工具能力與 SolidCraft 的核准機制。</p>
+<h4><strong>5.2 模式 B：外部 AI Agent + MCP</strong></h4>
+<p>這個模式是 SolidCraft MCP 最典型的使用方式。</p>
+<p>可以使用：</p>
+<ul>
+<li>Claude Code</li>
+<li>Codex</li>
+<li>OpenCode</li>
+<li>Cursor</li>
+<li>Visual Studio Code</li>
+<li>Zed</li>
+</ul>
+<p>這些工具透過 MCP 連接 SolidCraft。</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">Claude Code
+    │
+    ▼
+MCP Client
+    │
+    ▼
+SolidCraft MCP Server
+    │
+    ▼
+SolidCraft CAD Engine
+</code></pre>
+<p>這個架構的優點是 AI Agent 除了操作 CAD，還可以在其自身授權範圍內使用其他工具。</p>
+<p>例如：</p>
+<ul>
+<li>讀取零件規格文件。</li>
+<li>讀取工程圖。</li>
+<li>執行計算程式。</li>
+<li>管理 JSON Script。</li>
+<li>建立 CAD 模型。</li>
+<li>輸出 STEP。</li>
+<li>將設計版本提交到 Git。</li>
+</ul>
+<p>這種模式很適合已經有大量 Rust、Python、JSON 及 CAD 自動化工作流程的使用者。</p>
+<p>不過，外部 Agent 所能使用的檔案與 Shell 工具，取決於 Agent 本身的權限設定；不代表 SolidCraft MCP 自動取得了整台電腦的全部控制權。</p>
+<h4><strong>5.3 模式 C：Headless MCP</strong></h4>
+<p>適合自動化與批次建模</p>
+<p>這個模式非常值得深入研究。</p>
+<p>Headless 意思是沒有圖形使用者介面。</p>
+<p>SolidCraft 可以在沒有開啟 Desktop 視窗的情況下執行 CAD Engine。</p>
+<p>例如：</p>
+<pre><code class="language-powershell">solidcraft-cli mcp --headless
+</code></pre>
+<p>此時：</p>
+<pre><code class="language-plaintext">AI Agent
+   │
+   ▼
+MCP Server
+   │
+   ▼
+SolidCraft CLI
+   │
+   ▼
+CAD Engine
+   │
+   ├── 建立零件
+   ├── 修改尺寸
+   ├── 測量幾何
+   ├── 儲存檔案
+   └── 匯出 STEP / STL
+</code></pre>
+<p>這個模式特別適合：</p>
+<ul>
+<li>大量生成零件。</li>
+<li>自動化產生 CAD 模型。</li>
+<li>參數化設計批次測試。</li>
+<li>CI/CD 自動化。</li>
+<li>伺服器端 CAD 產生服務。</li>
+<li>AI Agent 自動完成大量重複設計工作。</li>
+</ul>
+<p>例如：</p>
+<p>假設你有 100 種不同尺寸的支架，只需要提供尺寸清單，AI 就可以規劃建模參數，再讓 Headless SolidCraft 逐一建立。</p>
+<p>不需要每個零件都開一個 GUI 視窗。</p>
+<h4><strong>5.4 三種模式總比較</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>功能</th>
+<th>內建 Agent Chat</th>
+<th>外部 MCP Agent</th>
+<th>Headless MCP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>需要 Desktop</td>
+<td>是</td>
+<td>Bridged 模式需要</td>
+<td>否</td>
+</tr>
+<tr>
+<td>近端 AI</td>
+<td>支援</td>
+<td>視 Agent 支援</td>
+<td>視 Agent 支援</td>
+</tr>
+<tr>
+<td>商用 AI</td>
+<td>支援</td>
+<td>支援</td>
+<td>支援</td>
+</tr>
+<tr>
+<td>即時 GUI 顯示</td>
+<td>是</td>
+<td>Bridged 模式</td>
+<td>否</td>
+</tr>
+<tr>
+<td>批次建模</td>
+<td>支援</td>
+<td>支援</td>
+<td>特別適合</td>
+</tr>
+<tr>
+<td>CLI 自動化</td>
+<td>有限</td>
+<td>可整合</td>
+<td>特別適合</td>
+</tr>
+<tr>
+<td>操作核准</td>
+<td>內建 Ask / Edits / All</td>
+<td>依 Agent 與 MCP 設定</td>
+<td>依 Agent 設定</td>
+</tr>
+<tr>
+<td>適合用途</td>
+<td>日常互動設計</td>
+<td>複合式工程開發</td>
+<td>大量自動化</td>
+</tr>
+</tbody>
+</table>
+<p>官方詳細說明：</p>
+<p><a href="https://docs.solidcraft.io/guide/agent-chat.html?utm_source=chatgpt.com">SolidCraft Agent Chat：三種 AI 工作模式</a></p>
+<h4><strong>六、Windows 環境下如何安裝及設定 MCP？</strong></h4>
+<p>以 Windows 為例。</p>
+<p>首先確認已經安裝：</p>
+<ol>
+<li>SolidCraft Desktop。</li>
+<li>SolidCraft CLI。</li>
+<li>支援 MCP 的 AI Agent。</li>
+</ol>
+<h4><strong>6.1 確認 CLI</strong></h4>
+<p>開啟 PowerShell：</p>
+<pre><code class="language-powershell">solidcraft-cli --version
+</code></pre>
+<p>如果可以正常顯示版本，就代表 CLI 已經可以執行。</p>
+<p>如果沒有加入 PATH，可以使用完整路徑，例如：</p>
+<pre><code class="language-powershell">&amp; "C:\Program Files\SolidCraft\solidcraft-cli.exe" --version
+</code></pre>
+<p>實際路徑依照安裝位置而定。</p>
+<h4><strong>6.2 使用自動設定 MCP</strong></h4>
+<p>SolidCraft 提供自動設定命令：</p>
+<pre><code class="language-powershell">solidcraft-cli mcp setup --dry-run
+</code></pre>
+<p>這個命令先檢查有哪些支援的 AI Agent 設定檔，以及預計修改哪些設定。</p>
+<p>確認後：</p>
+<pre><code class="language-powershell">solidcraft-cli mcp setup
+</code></pre>
+<p>也可以指定特定 Agent：</p>
+<pre><code class="language-powershell">solidcraft-cli mcp setup --client opencode --live
+</code></pre>
+<p>這個命令會依照目前電腦上的使用者環境建立 MCP 設定。</p>
+<h4><strong>6.3 以 Claude Code 為例</strong></h4>
+<p>如果已經安裝 Claude Code：</p>
+<pre><code class="language-powershell">claude mcp add solidcraft -- solidcraft-cli mcp
+</code></pre>
+<p>完成後，可以檢查：</p>
+<pre><code class="language-powershell">claude mcp list
+</code></pre>
+<p>然後啟動 Claude Code：</p>
+<pre><code class="language-powershell">claude
+</code></pre>
+<p>AI Agent 應該就能發現 SolidCraft MCP Server。</p>
+<p>注意，若 <code>solidcraft-cli</code> 不在 PATH，請使用完整執行檔路徑設定 MCP。</p>
+<h4><strong>6.4 Desktop Bridged 模式</strong></h4>
+<p>如果希望 AI 一邊操作，SolidCraft 視窗一邊顯示結果，可以採用 Bridged Mode。</p>
+<p>先啟動 SolidCraft：</p>
+<pre><code class="language-powershell">solidcraft --control 7878
+</code></pre>
+<p>再開另一個 PowerShell：</p>
+<pre><code class="language-powershell">solidcraft-cli mcp --connect 127.0.0.1:7878
+</code></pre>
+<p>這個架構：</p>
+<pre><code class="language-plaintext">Claude Code / Codex
+       │
+       ▼
+SolidCraft MCP
+       │
+       ▼
+127.0.0.1:7878
+       │
+       ▼
+SolidCraft Desktop
+       │
+       ▼
+即時顯示模型變化
+</code></pre>
+<p>這種方式非常適合邊看模型邊修改。</p>
+<p>它還可以取得視窗畫面、選取物件及部分 Desktop 管理工具。</p>
+<h4><strong>6.5 三種執行命令整理</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>目的</th>
+<th>命令</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>一般 MCP</td>
+<td><code>solidcraft-cli mcp</code></td>
+</tr>
+<tr>
+<td>Headless</td>
+<td><code>solidcraft-cli mcp --headless</code></td>
+</tr>
+<tr>
+<td>連接 Desktop</td>
+<td><code>solidcraft-cli mcp --connect 127.0.0.1:7878</code></td>
+</tr>
+</tbody>
+</table>
+<p>另外，官方也支援使用 <code>uvx solidcraft mcp</code> 執行，不必預先手動安裝整套 Python 套件。</p>
+<p>**針對你目前的 Windows Portable 開發環境：**建議將 SolidCraft CLI、AI Agent 設定及專案檔案放在明確的工作目錄，並讓 MCP 設定使用 CLI 的完整路徑。不要假設 AI Agent 一定會繼承 <code>start.bat</code> 中設定的 <code>Y:</code>、<code>HOME</code>、<code>USERPROFILE</code> 等環境變數。</p>
+<p>官方安裝說明：</p>
+<p><a href="https://docs.solidcraft.io/guide/mcp.html?utm_source=chatgpt.com">SolidCraft MCP Setup Guide</a></p>
+<h4><strong>七、SolidCraft MCP 到底提供哪些 CAD 操作工具？</strong></h4>
+<p>這是整個系統真正的技術核心。</p>
+<p>AI 不會任意直接修改 CAD Engine 的記憶體，而是透過 SolidCraft 提供的工具與命令執行操作。</p>
+<p>目前官方 MCP 文件列出的核心工具包含以下幾類。</p>
+<table border="1">
+<thead>
+<tr>
+<th>工具</th>
+<th>功能</th>
+<th>實際用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>find_commands</code></td>
+<td>搜尋 CAD 命令</td>
+<td>找出適用的建模指令</td>
+</tr>
+<tr>
+<td><code>call_command</code></td>
+<td>執行命令</td>
+<td>建立或修改幾何</td>
+</tr>
+<tr>
+<td><code>batch</code></td>
+<td>批次執行</td>
+<td>一次執行多個操作</td>
+</tr>
+<tr>
+<td><code>measure</code></td>
+<td>測量</td>
+<td>取得尺寸、幾何資訊</td>
+</tr>
+<tr>
+<td><code>inspect_design</code></td>
+<td>檢查設計</td>
+<td>查看設計階層與 Feature</td>
+</tr>
+<tr>
+<td><code>body_topology</code></td>
+<td>拓樸檢查</td>
+<td>查看 Face、Edge、Vertex</td>
+</tr>
+<tr>
+<td><code>screenshot</code></td>
+<td>擷取畫面</td>
+<td>讓 AI 觀察目前模型</td>
+</tr>
+<tr>
+<td><code>skill_reference</code></td>
+<td>取得建模指引</td>
+<td>學習 SolidCraft 建模規則</td>
+</tr>
+<tr>
+<td><code>pending</code></td>
+<td>查看待處理工作</td>
+<td>查詢尚未完成的操作</td>
+</tr>
+</tbody>
+</table>
+<p>新版本也可能提供 <code>run_script</code>、<code>conjure_mode</code> 等工具；實際可用工具會受到 CLI 版本及執行模式影響。</p>
+<h4><strong>7.1 find_commands：先找指令，再執行</strong></h4>
+<p>例如你告訴 AI：</p>
+<p>「幫我建立一個圓柱體。」</p>
+<p>AI 不應該任意猜測 CAD 命令名稱。</p>
+<p>它可以先呼叫：</p>
+<pre><code class="language-plaintext">find_commands
+</code></pre>
+<p>搜尋：</p>
+<pre><code class="language-plaintext">cylinder
+</code></pre>
+<p>再取得對應命令及參數。</p>
+<p>這個步驟非常重要，因為不同 CAD 軟體的命令名稱及參數格式可能不同。</p>
+<p>例如：</p>
+<ul>
+<li>SolidWorks 的操作邏輯。</li>
+<li>FreeCAD 的 Python API。</li>
+<li>SolidCraft 的命令系統。</li>
+</ul>
+<p>即使目的都是建立圓柱體，實際的指令格式也不相同。</p>
+<h4><strong>7.2 call_command：實際執行建模</strong></h4>
+<p>假設已經確認命令為：</p>
+<pre><code class="language-plaintext">solid.extrude
+</code></pre>
+<p>AI 就可以依照命令的參數 Schema 建立執行要求。</p>
+<p>概念示例：</p>
+<pre><code class="language-json">{
+  "command": "solid.extrude",
+  "params": {
+    "distance": 20
+  }
+}
+</code></pre>
+<p>注意：這只是說明工具呼叫的概念，不是保證所有版本都能直接執行的完整建模 Script。實際參數必須以 <code>find_commands</code> 回傳的 Schema 為準。</p>
+<h4><strong>7.3 batch：將多個操作合併執行</strong></h4>
+<p>例如建立底座：</p>
+<pre><code class="language-plaintext">1. 建立 Sketch
+2. 畫矩形
+3. Extrude
+4. 建立孔洞
+5. Chamfer
+6. Measure
+</code></pre>
+<p>如果每個操作都分開呼叫 MCP，會產生大量工具往返。</p>
+<p>使用 batch 可以將多個固定操作合併，減少 AI 與 CAD Engine 之間的通訊次數。</p>
+<h4><strong>7.4 measure：不要只相信 AI 說自己畫對了</strong></h4>
+<p>這是 AI-CAD 最重要的設計原則。</p>
+<p>假設 AI 宣稱：</p>
+<p>「已經完成一個 100 × 60 × 10 mm 的底座。」</p>
+<p>工程師不應只相信這句話。</p>
+<p>應該進一步要求：</p>
+<ul>
+<li>Bounding Box。</li>
+<li>Volume。</li>
+<li>Face Count。</li>
+<li>Hole Diameter。</li>
+<li>Hole Position。</li>
+<li>Body Count。</li>
+</ul>
+<p>例如：</p>
+<pre><code class="language-plaintext">Expected:
+X = 100 mm
+Y = 60 mm
+Z = 10 mm
+</code></pre>
+<p>實際測量後：</p>
+<pre><code class="language-plaintext">Bounding Box:
+X = 100 mm
+Y = 60 mm
+Z = 10 mm
+</code></pre>
+<p>這樣才能確認至少外部尺寸正確。</p>
+<p>但 Bounding Box 正確不代表所有孔洞位置正確，所以仍需要進一步檢查幾何。</p>
+<h4><strong>7.5 body_topology：讓 AI 理解幾何結構</strong></h4>
+<p>這個工具非常重要。</p>
+<p>三維實體不是單純的三角形圖片。</p>
+<p>它由拓樸結構組成：</p>
+<ul>
+<li>Body。</li>
+<li>Face。</li>
+<li>Edge。</li>
+<li>Vertex。</li>
+</ul>
+<p>例如：</p>
+<pre><code class="language-plaintext">Body
+│
+├── Face 1
+│   ├── Edge 1
+│   ├── Edge 2
+│   └── Edge 3
+│
+├── Face 2
+│
+└── Face 3
+</code></pre>
+<p>當 AI 需要在某個特定邊緣執行 Fillet 時，必須知道要選擇哪一條 Edge。</p>
+<p>透過 <code>body_topology</code>，AI 可以取得幾何拓樸資訊，再決定應該如何執行後續操作。</p>
+<p>這比只根據螢幕截圖猜測位置可靠得多。</p>
+<h4><strong>八、實際操作範例一：使用 AI 自動建立機械底座</strong></h4>
+<p>現在用一個完整範例說明從自然語言到三維模型的過程。</p>
+<h4><strong>8.1 使用者提出需求</strong></h4>
+<pre><code class="language-plaintext">建立一個鋁合金底座：
+
+長度：100 mm
+寬度：60 mm
+厚度：10 mm
+
+四角建立直徑 6.5 mm 通孔。
+
+孔中心距離左右邊緣 10 mm，
+孔中心距離前後邊緣 10 mm。
+
+中央建立直徑 20 mm 通孔。
+
+四周外緣倒角 1 mm。</code></pre>
+<h4><strong>8.2 AI 先進行工程計算</strong></h4>
+<p>孔洞座標：</p>
+<table border="1">
+<thead>
+<tr>
+<th>孔洞</th>
+<th>X</th>
+<th>Y</th>
+<th>Diameter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>左前</td>
+<td>10</td>
+<td>10</td>
+<td>6.5</td>
+</tr>
+<tr>
+<td>右前</td>
+<td>90</td>
+<td>10</td>
+<td>6.5</td>
+</tr>
+<tr>
+<td>左後</td>
+<td>10</td>
+<td>50</td>
+<td>6.5</td>
+</tr>
+<tr>
+<td>右後</td>
+<td>90</td>
+<td>50</td>
+<td>6.5</td>
+</tr>
+<tr>
+<td>中央</td>
+<td>50</td>
+<td>30</td>
+<td>20</td>
+</tr>
+</tbody>
+</table>
+<p>AI 會先計算並確認座標，然後規劃建模步驟。</p>
+<h4><strong>8.3 AI 搜尋 SolidCraft 命令</strong></h4>
+<pre><code class="language-plaintext">find_commands:
+  sketch.create
+  sketch.rectangle.two_point
+  solid.extrude
+  hole.create
+  solid.chamfer
+</code></pre>
+<p>這裡的命令名稱只是展示搜尋方向；實際名稱與參數要使用當前版本查詢結果。</p>
+<h4><strong>8.4 AI 建立模型</strong></h4>
+<p>概念上，AI 的建模計畫會是：</p>
+<pre><code class="language-plaintext">Create Sketch
+     │
+     ▼
+Draw Rectangle
+     │
+     ▼
+Extrude 10 mm
+     │
+     ▼
+Create Four Holes
+     │
+     ▼
+Create Center Hole
+     │
+     ▼
+Chamfer Outer Edges
+     │
+     ▼
+Measure
+</code></pre>
+<h4><strong>8.5 AI 自動檢查</strong></h4>
+<p>要求 AI 回報：</p>
+<pre><code class="language-plaintext">Body count: 1
+
+Bounding Box:
+100 × 60 × 10 mm
+
+Hole count:
+5
+
+Mounting holes:
+4 × Ø6.5 mm
+
+Center hole:
+1 × Ø20 mm
+
+Chamfer:
+1 mm
+</code></pre>
+<p>接著透過截圖檢查孔洞是否出現在正確位置。</p>
+<p>這個範例展示了 AI 不只是生成 CAD 程式碼，而是直接操作 CAD，並利用 CAD 回傳的數據檢查結果。</p>
+<h4><strong>九、實際操作範例二：利用 AI 設計多零件組立與旋轉機構</strong></h4>
+<p>這個例子比單純建立一個 Body 更有價值。</p>
+<p>假設要建立一個旋轉臂機構：</p>
+<ul>
+<li>Base：固定底座。</li>
+<li>Arm：旋轉臂。</li>
+<li>Pin：旋轉軸。</li>
+<li>Bearing：軸承。</li>
+<li>Housing：固定座。</li>
+</ul>
+<h4><strong>9.1 使用者提出需求</strong></h4>
+<pre><code class="language-plaintext">建立一個旋轉臂機構。
+
+Base：
+100 × 60 × 10 mm。
+
+Arm：
+長度 120 mm，寬度 20 mm，
+厚度 8 mm。
+
+Pin：
+直徑 10 mm。
+
+旋轉臂透過 Pin 與 Base 連接，
+並且可以旋轉 90 度。
+
+所有零件必須分別成為 Component。
+</code></pre>
+<h4><strong>9.2 AI 建立設計階層</strong></h4>
+<p>AI 首先需要理解：</p>
+<p>Body 與 Component 並不相同。</p>
+<p>因此設計階層應為：</p>
+<pre><code class="language-plaintext">Design
+│
+├── Base Component
+│   └── Base Body
+│
+├── Arm Component
+│   └── Arm Body
+│
+└── Pin Component
+    └── Pin Body
+</code></pre>
+<h4><strong>9.3 AI 建立幾何</strong></h4>
+<p>接著分別建立：</p>
+<ol>
+<li>Base Body。</li>
+<li>Arm Body。</li>
+<li>Pin Body。</li>
+</ol>
+<p>並將它們放在正確的 Component 中。</p>
+<h4><strong>9.4 AI 建立 Joint</strong></h4>
+<p>接著建立：</p>
+<pre><code class="language-plaintext">Base
+  │
+  ├── Rigid Joint
+  │
+  Pin
+  │
+  └── Revolute Joint
+        │
+        Arm
+</code></pre>
+<p>這裡只是機構關係的概念示意。實際上 Pin 可以固定在 Base，Arm 則透過與 Pin 同軸的 Revolute Joint 旋轉。</p>
+<h4><strong>9.5 AI 執行機構檢查</strong></h4>
+<p>要求：</p>
+<pre><code class="language-plaintext">Drive Revolute Joint:
+
+0°
+30°
+60°
+90°
+</code></pre>
+<p>接著使用 Screenshot 取得各位置的畫面。</p>
+<p>AI 可以藉由反覆執行、測量及觀察，逐步修正組立位置。</p>
+<p>但這裡必須特別注意：</p>
+<p>Joint 能夠正確建立，不代表零件之間一定不會干涉。還需要使用干涉檢查及幾何驗證。</p>
+<h4><strong>十、實際操作範例三：使用 AI 對既有 STL 零件進行逆向工程</strong></h4>
+<p>這個範例特別值得應用在既有機械零件。</p>
+<p>假設有一個微波爐開門頂桿的 STL：</p>
+<pre><code class="language-plaintext">F82565Q00AP.stl
+</code></pre>
+<p>你希望：</p>
+<ol>
+<li>匯入 STL。</li>
+<li>分析外觀。</li>
+<li>測量長度與寬度。</li>
+<li>找出兩個圓柱的中心軸。</li>
+<li>判斷旋轉中心。</li>
+<li>建立參數化的替代模型。</li>
+<li>模擬開門機構。</li>
+</ol>
+<h4><strong>10.1 AI 讀取零件</strong></h4>
+<p>首先匯入 STL，接著 AI 可以透過：</p>
+<ul>
+<li>Screenshot。</li>
+<li>Measure。</li>
+<li>Body Topology。</li>
+<li>設計檢查工具。</li>
+</ul>
+<p>取得模型資訊。</p>
+<h4><strong>10.2 AI 進行幾何分析</strong></h4>
+<p>例如：</p>
+<pre><code class="language-plaintext">Object:
+F82565Q00AP
+
+Bounding Box:
+X = ...
+Y = ...
+Z = ...
+
+Candidate Pivot A:
+X = ...
+Y = ...
+Z = ...
+
+Candidate Pivot B:
+X = ...
+Y = ...
+Z = ...
+</code></pre>
+<p>實際數值必須由模型測量取得。</p>
+<h4><strong>10.3 AI 判斷旋轉軸</strong></h4>
+<p>如果使用者已經告知：</p>
+<p>「兩個小圓柱中心軸為旋轉中心。」</p>
+<p>AI 就可以利用圓柱幾何資訊估算軸線。</p>
+<p>例如：</p>
+<p>\[ \vec{P}(t)=\vec{P}_0+t\vec{d} \]</p>
+<p>其中：</p>
+<ul>
+<li>\(\vec{P}_0\)：旋轉軸上的一個點。</li>
+<li>\(\vec{d}\)：旋轉軸方向。</li>
+<li>\(t\)：軸線參數。</li>
+</ul>
+<p>接著建立 Revolute Joint 的幾何參考。</p>
+<h4><strong>10.4 AI 建立模擬</strong></h4>
+<p>AI 可以建立：</p>
+<pre><code class="language-plaintext">Microwave Door Assembly
+│
+├── Door Frame
+├── Door Lever
+├── Door Hook
+├── Spring
+└── Hinge
+</code></pre>
+<p>再設定各個 Joint，檢查：</p>
+<ul>
+<li>Lever 的旋轉方向。</li>
+<li>Hook 的移動方向。</li>
+<li>Spring 的伸縮。</li>
+<li>門鉤與頂桿的接觸關係。</li>
+</ul>
+<p>需要注意，單靠 STL 不一定能精確辨識內部機構。彈簧剛度、接觸力、摩擦係數及實際行程仍需要工程資料或實測值。</p>
+<p><strong>這種方式最大的價值，是讓 AI 成為逆向工程的建模助理，而不是只負責把 STL 轉成另一個檔案格式。</strong></p>
+<h4><strong>十一、進階架構：讓 AI 使用 Python Script 建立 CAD，而不只是逐項呼叫 MCP</strong></h4>
+<p>這是 SolidCraft AI 整合中非常值得研究的另一條路線。</p>
+<p>一般 MCP 操作方式是：</p>
+<pre><code class="language-plaintext">AI
+ │
+ ├── 呼叫 Sketch 命令
+ │
+ ├── 呼叫 Rectangle 命令
+ │
+ ├── 呼叫 Extrude 命令
+ │
+ ├── 呼叫 Hole 命令
+ │
+ └── 呼叫 Fillet 命令
+</code></pre>
+<p>假設要建立一個具有 50 個散熱鰭片的散熱器，AI 可能需要進行大量工具呼叫。</p>
+<p>每一次工具呼叫都可能產生：</p>
+<ul>
+<li>通訊延遲。</li>
+<li>Token 消耗。</li>
+<li>工具參數錯誤。</li>
+<li>上下文管理成本。</li>
+<li>多次確認與檢查。</li>
+</ul>
+<h4><strong>11.1 Script-first Hybrid MCP：scx</strong></h4>
+<p>SolidCraft 專案另有一項實驗性研究，稱為 <code>scx</code>。</p>
+<p>其概念是：</p>
+<p><strong>讓 AI 以簡化的 Python Script 描述整個 CAD 設計，再由 SolidCraft 一次執行。</strong></p>
+<p>例如：</p>
+<pre><code class="language-python">box(60, 40, 8, name="Plate")
+
+for x, y in [
+    (8, 8),
+    (52, 8),
+    (8, 32),
+    (52, 32)
+]:
+    hole(
+        at=(x, y, 8),
+        d=6
+    )
+</code></pre>
+<p>這段程式的意思是：</p>
+<ol>
+<li>建立 60 × 40 × 8 mm 的底板。</li>
+<li>在四個指定位置建立直徑 6 mm 的孔。</li>
+</ol>
+<p>AI 不必逐個呼叫建立矩形、Extrude、Hole 等工具，而是將設計邏輯寫成 Script。</p>
+<p><strong>一般 MCP 與 Script-first MCP 的差異</strong></p>
+<p><strong>一般 MCP</strong></p>
+<p>AI → Tool 1 → Tool 2 → Tool 3 → Tool 4 → 檢查</p>
+<p>較多次工具往返，逐步操作。</p>
+<p><strong>Script-first MCP</strong></p>
+<p>AI → Python Script → 一次執行 → 結果摘要</p>
+<p>將多個建模步驟集中執行。</p>
+<h4><strong>11.2 官方實驗數據</strong></h4>
+<p>SolidCraft 的 <code>scx</code> 文件公布了一組 Claude Haiku 5.5 的測試結果。</p>
+<p>23 項任務，每項執行三次，共 69 次測試。</p>
+<table border="1">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>一般 MCP</th>
+<th>scx v13</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>通過檢查的零件</td>
+<td>69/69</td>
+<td>69/69</td>
+</tr>
+<tr>
+<td>平均工具呼叫次數</td>
+<td>6.8</td>
+<td>2.8</td>
+</tr>
+<tr>
+<td>每項輸入 Token</td>
+<td>269k</td>
+<td>125k</td>
+</tr>
+<tr>
+<td>每項成本</td>
+<td>$0.457</td>
+<td>$0.186</td>
+</tr>
+<tr>
+<td>相對執行時間</td>
+<td>100%</td>
+<td>約 70%</td>
+</tr>
+</tbody>
+</table>
+<p>AI 建模工具呼叫次數比較</p>
+<p>SolidCraft scx 公布的 23 項任務測試結果。</p>
+<p>02468一般 MCPscx v13</p>
+<p>這表示在該測試條件下：</p>
+<ul>
+<li>工具呼叫次數減少約 58%。</li>
+<li>輸入 Token 減少約 54%。</li>
+<li>成本減少約 59%。</li>
+<li>執行時間約為原來的 70%。</li>
+</ul>
+<p>不過，這不是所有 CAD 設計都能達到的效能保證。</p>
+<p>尤其官方也指出，這組主要測試是用 Body Volume 和 Bounding Box 比對預期結果，並不能完整驗證每一個孔洞的位置與幾何細節。</p>
+<p>例如，底座的體積與外部尺寸正確，但孔距不正確，仍可能通過主要測試。</p>
+<p>因此，工程驗證不能只看這些統計數字。</p>
+<h4><strong>11.3 scx 的技術價值</strong></h4>
+<p>這項研究最重要的突破，不只是用 Python 取代多次 MCP 呼叫，而是將 AI 的工作方式改成：</p>
+<ol>
+<li>AI 先規劃整個零件。</li>
+<li>將幾何計算寫成程式。</li>
+<li>一次執行整個設計。</li>
+<li>SolidCraft 回報新增、修改及刪除的 Body。</li>
+<li>回報各 Body 的 Volume、Bounding Box 等資訊。</li>
+<li>AI 根據結果決定是否需要修改。</li>
+</ol>
+<p>這是一種更接近程式化工程設計的工作模式。</p>
+<p>但要特別區分：<code>scx</code> 是專案提供的實驗性 Hybrid MCP 原型，不應將它視為所有 SolidCraft 安裝版本都內建的標準功能。</p>
+<p>官方技術資料：</p>
+<p><a href="https://github.com/tangency-labs/solidcraft/blob/main/docs/scx-hybrid/README.md?utm_source=chatgpt.com">SolidCraft scx Hybrid MCP 原始研究及 Benchmark</a></p>
+<h4><strong>十二、如何讓商用 AI 與近端 AI 分工合作？</strong></h4>
+<p>實際使用時，不建議所有工作都交給單一模型。</p>
+<p>因為不同模型有不同優勢。</p>
+<p>比較合理的架構是：</p>
+<ul>
+<li>商用 AI：負責複雜工程推理。</li>
+<li>近端 AI：負責大量日常操作。</li>
+<li>SolidCraft MCP：負責 CAD 執行。</li>
+<li>Python：負責數值計算及自動化。</li>
+<li>工程師：負責設計審核。</li>
+</ul>
+<h4><strong>12.1 混合式 AI-CAD 架構</strong></h4>
+<h4><strong>Hybrid AI Engineering Workflow</strong></h4>
+<p><strong>商用 AI：設計規劃與工程推理</strong></p>
+<p>分析工程圖、判斷結構、計算設計尺寸、建立建模策略。</p>
+<p><strong>近端 AI：執行與日常修改</strong></p>
+<p>依照設計計畫修改尺寸、建立零件、調整參數。</p>
+<p><strong>SolidCraft MCP</strong></p>
+<p>執行建模、測量、檢查、儲存及匯出。</p>
+<p><strong>Python / Engineering Verification</strong></p>
+<p>尺寸、公差、體積、孔距、幾何及設計規則驗證。</p>
+<p><strong>工程師審核</strong></p>
+<p>確認模型符合製造需求後，才正式輸出。</p>
+<h4><strong>12.2 實際應用：設計微波爐開門頂桿</strong></h4>
+<p>例如希望將一個舊式塑膠開門頂桿重新設計。</p>
+<p>商用 AI 負責：</p>
+<ul>
+<li>分析原始零件圖片。</li>
+<li>理解機構運動方式。</li>
+<li>研究塑膠零件設計原則。</li>
+<li>提出新的幾何架構。</li>
+<li>推算可能的旋轉軸及運動行程。</li>
+</ul>
+<p>近端 AI 負責：</p>
+<ul>
+<li>依照已確認的設計參數修改 Body。</li>
+<li>修改孔洞尺寸。</li>
+<li>調整零件厚度。</li>
+<li>重複產生不同版本。</li>
+<li>建立多種測試模型。</li>
+</ul>
+<p>SolidCraft 負責：</p>
+<ul>
+<li>建立參數化幾何。</li>
+<li>建立 Component。</li>
+<li>建立 Joint。</li>
+<li>測量尺寸。</li>
+<li>輸出 STEP、STL。</li>
+</ul>
+<p>Python 負責：</p>
+<ul>
+<li>計算旋轉軸。</li>
+<li>計算孔洞座標。</li>
+<li>比較不同版本的幾何尺寸。</li>
+<li>建立設計測試報告。</li>
+</ul>
+<p>這種分工可以避免讓大型商用 AI 花費大量 Token 執行簡單的尺寸修改，也可以避免近端 AI 承擔過於複雜的機構推理工作。</p>
+<h4><strong>十三、近端 AI 的實際設定：以 Ollama 為例</strong></h4>
+<p>以下提供一個可以自行測試的流程。</p>
+<h4><strong>13.1 安裝 Ollama</strong></h4>
+<p>官方網站：</p>
+<p><a href="https://ollama.com/download?utm_source=chatgpt.com">下載 Ollama</a></p>
+<p>安裝後開啟 PowerShell：</p>
+<pre><code class="language-powershell">ollama --version
+</code></pre>
+<p>下載一個支援工具呼叫的模型。</p>
+<p>例如：</p>
+<pre><code class="language-powershell">ollama pull qwen3
+</code></pre>
+<p>這只是模型名稱示例，實際可用的 Tag、量化版本及工具呼叫支援，應以 Ollama 模型庫及模型說明為準。</p>
+<h4><strong>13.2 啟動本機模型</strong></h4>
+<pre><code class="language-powershell">ollama serve
+</code></pre>
+<p>一般預設 API：</p>
+<pre><code class="language-plaintext">http://localhost:11434
+</code></pre>
+<p>可透過 API 測試：</p>
+<pre><code class="language-powershell">Invoke-RestMethod `
+  -Uri "http://localhost:11434/api/tags" `
+  -Method Get
+</code></pre>
+<p>如果能夠取得模型清單，就代表本機服務正常。</p>
+<h4><strong>13.3 設定 SolidCraft Agent Chat</strong></h4>
+<p>在 SolidCraft Desktop：</p>
+<ol>
+<li>開啟 Preferences。</li>
+<li>選擇 Assistant。</li>
+<li>點選 Add agent。</li>
+<li>選擇相容的 API Endpoint。</li>
+<li>填入 Ollama 的 API 位址。</li>
+<li>選擇支援 Tool Calling 的模型。</li>
+<li>儲存設定。</li>
+<li>開啟 Agent Chat。</li>
+</ol>
+<p>這裡有一個很重要的地方：</p>
+<p>SolidCraft Agent Chat 需要模型具有原生 Tool Calling 能力。</p>
+<p>只會產生一般文字或 Python 程式碼的模型，不一定能夠正確使用 MCP 工具。</p>
+<p>如果模型只會回答：</p>
+<pre><code class="language-plaintext">建議使用 solid.extrude 建立零件。
+</code></pre>
+<p>卻不能真正提出符合工具 Schema 的呼叫要求，就無法完成自動化建模。</p>
+<h4><strong>13.4 LM Studio 的設定方式</strong></h4>
+<p>LM Studio 的流程也類似：</p>
+<ol>
+<li>安裝 LM Studio。</li>
+<li>下載支援 Tool Calling 的模型。</li>
+<li>啟動 Local Server。</li>
+<li>確認 OpenAI-compatible API Endpoint。</li>
+<li>在 SolidCraft 的 Add agent 中新增 Endpoint。</li>
+<li>填入 Server URL。</li>
+<li>選擇模型。</li>
+<li>測試 Tool Calling。</li>
+</ol>
+<p>這裡的 Endpoint 與模型名稱，應以 LM Studio 實際顯示的設定為準。</p>
+<p>注意：不要因為 API 位址是 localhost，就認為模型一定能正確執行 MCP。還必須確認 Agent 與模型之間的工具呼叫轉換機制確實存在。</p>
+<h4><strong>十四、AI 操作 CAD 的安全性與工程驗證</strong></h4>
+<p>這部分非常重要。</p>
+<p>當 AI 可以直接修改 CAD 設計時，它已經不只是聊天工具，而是可以改變工程文件內容的自動化系統。</p>
+<p>因此必須建立安全機制。</p>
+<h4><strong>14.1 不要讓 AI 無限制修改正式零件</strong></h4>
+<p>建議：</p>
+<pre><code class="language-plaintext">Original_Part.scprt
+       │
+       ▼
+Working_Copy.scprt
+       │
+       ▼
+AI 修改
+       │
+       ▼
+Measure / Inspect
+       │
+       ▼
+Engineer Review
+       │
+       ▼
+Approved_Part.scprt
+</code></pre>
+<p>正式零件與 AI 工作版本分開儲存。</p>
+<h4><strong>14.2 設定 AI 操作權限</strong></h4>
+<p>例如：</p>
+<table border="1">
+<thead>
+<tr>
+<th>操作</th>
+<th>建議授權</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>查看模型</td>
+<td>可自動執行</td>
+</tr>
+<tr>
+<td>測量尺寸</td>
+<td>可自動執行</td>
+</tr>
+<tr>
+<td>建立新零件</td>
+<td>可依工作區授權</td>
+</tr>
+<tr>
+<td>修改既有零件</td>
+<td>保留 Undo 與版本</td>
+</tr>
+<tr>
+<td>刪除零件</td>
+<td>需要確認</td>
+</tr>
+<tr>
+<td>覆寫正式檔案</td>
+<td>需要確認</td>
+</tr>
+<tr>
+<td>匯出正式製造檔</td>
+<td>需要審核</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>14.3 必須建立獨立驗證機制</strong></h4>
+<p>AI 說模型完成，不代表模型真的正確。</p>
+<p>建議至少檢查：</p>
+<table border="1">
+<thead>
+<tr>
+<th>檢查項目</th>
+<th>驗證方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>外部尺寸</td>
+<td>Bounding Box</td>
+</tr>
+<tr>
+<td>體積</td>
+<td>Measure</td>
+</tr>
+<tr>
+<td>孔洞數量</td>
+<td>Face / Topology</td>
+</tr>
+<tr>
+<td>孔洞位置</td>
+<td>幾何測量</td>
+</tr>
+<tr>
+<td>零件數量</td>
+<td>Component Inspection</td>
+</tr>
+<tr>
+<td>Joint 關係</td>
+<td>組立檢查</td>
+</tr>
+<tr>
+<td>運動範圍</td>
+<td>Drive Joints</td>
+</tr>
+<tr>
+<td>零件干涉</td>
+<td>Interference Check</td>
+</tr>
+<tr>
+<td>製造可行性</td>
+<td>人工及工程規則審核</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>14.4 MCP 的網路安全</strong></h4>
+<p>一般建議：</p>
+<ul>
+<li>優先使用本機 stdio 通訊。</li>
+<li>Bridged Mode 優先使用 <code>127.0.0.1</code>。</li>
+<li>不要將 MCP Server 任意暴露到公網。</li>
+<li>不要把 API Key 寫在 JSON Script 中。</li>
+<li>對 AI Agent 設定檔與 CAD 工作目錄設定適當權限。</li>
+<li>Headless 工作流程應限制可讀寫路徑。</li>
+<li>定期備份正式零件。</li>
+</ul>
+<p>另外，商用 AI 的 API Key 與本機 MCP 的安全是兩個不同層次。即使 MCP 只在本機執行，雲端 AI 仍可能收到工具呼叫參數及工具回覆。</p>
+<p>官方文件對本機 MCP、HTTP MCP、Session 與檔案路徑限制均有進一步說明：</p>
+<p><a href="https://github.com/tangency-labs/solidcraft/blob/main/docs/mcp.md?utm_source=chatgpt.com">SolidCraft MCP Security and HTTP Transport</a></p>
+<h4><strong>十五、SolidCraft MCP 與傳統 AI-CAD 方案的比較</strong></h4>
+<p>目前 AI 與 CAD 整合大致可以分成四種方式。</p>
+<table border="1">
+<thead>
+<tr>
+<th>架構</th>
+<th>AI 如何操作 CAD</th>
+<th>主要優缺點</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 產生 OpenSCAD 程式</td>
+<td>產生程式碼再執行</td>
+<td>容易自動化，但設計功能受程式語言限制</td>
+</tr>
+<tr>
+<td>AI 產生 FreeCAD Python</td>
+<td>透過 Python API</td>
+<td>彈性高，但需要理解 FreeCAD API</td>
+</tr>
+<tr>
+<td>AI 操作 CAD GUI</td>
+<td>模擬滑鼠及鍵盤</td>
+<td>可以操作既有軟體，但容易受 GUI 變動影響</td>
+</tr>
+<tr>
+<td>SolidCraft MCP</td>
+<td>直接呼叫 CAD Engine 命令</td>
+<td>可以檢查、修改、測量及保留參數化設計</td>
+</tr>
+</tbody>
+</table>
+<p>其中，SolidCraft MCP 的主要優勢在於，它不是單純讓 AI 模擬工程師點擊 GUI，而是直接使用 CAD 本身的命令系統。</p>
+<p>這有幾個技術上的意義：</p>
+<p><strong>第一，設計具有可追溯性。</strong></p>
+<p>AI 建立的模型可以保留 Feature History，而不是只有最終的 STL 網格。</p>
+<p><strong>第二，設計可以持續修改。</strong></p>
+<p>AI 可以讀取既有設計、修改參數，再重新計算模型。</p>
+<p><strong>第三，可以進行閉環操作。</strong></p>
+<p>AI 不只是執行命令，還可以取得測量結果、觀察模型，並依照結果修正設計。</p>
+<p><strong>第四，AI 模型與 CAD 引擎分離。</strong></p>
+<p>可以更換 GPT、Claude、Ollama 或 LM Studio，而不必重新設計整個 CAD 建模系統。</p>
+<h4><strong>十六、建議採用的實際開發架構</strong></h4>
+<p>考量你目前已經在使用 Windows、Rust、SolidCraft CLI、JSON Script，以及 STL 零件逆向工程，建議建立一套本機為主、商用 AI 為輔的系統。</p>
+<h4><strong>Local AI + Cloud AI + SolidCraft Engineering Workstation</strong></h4>
+<p><strong>1. Cloud AI</strong></p>
+<p>GPT / Claude</p>
+<p>負責複雜工程分析、機構規劃、設計審查及疑難排解。</p>
+<p><strong>2. Local AI</strong></p>
+<p>Ollama / LM Studio</p>
+<p>負責日常 CAD 修改、尺寸調整、零件生成及本機推理。</p>
+<p><strong>3. AI Orchestration</strong></p>
+<p>MCP Client / Python / Rust</p>
+<p>管理任務、呼叫工具、計算尺寸、檢查結果及版本管理。</p>
+<p><strong>4. SolidCraft MCP</strong></p>
+<p>執行 CAD Commands、Batch、Measure、Inspect、Screenshot。</p>
+<p><strong>5. SolidCraft CAD Engine</strong></p>
+<p>Sketch</p>
+<p>Feature</p>
+<p>Body</p>
+<p>Component</p>
+<p>Joint</p>
+<p>Assembly</p>
+<p>STEP / STL</p>
+<p>JSON</p>
+<p><strong>6. Engineering Verification</strong></p>
+<p>尺寸檢查、幾何檢查、機構運動、干涉分析及工程師審核。</p>
+<h4><strong>建議的 Windows 專案目錄</strong></h4>
+<pre><code class="language-plaintext">Y:\AI_CAD\
+│
+├── SolidCraft\
+│   └── solidcraft-cli.exe
+│
+├── AI\
+│   ├── prompts\
+│   ├── models\
+│   └── workflows\
+│
+├── MCP\
+│   ├── config\
+│   └── scripts\
+│
+├── Projects\
+│   ├── Microwave\
+│   │   ├── Parts\
+│   │   ├── Assembly\
+│   │   ├── Source_STL\
+│   │   ├── Scripts\
+│   │   └── Export\
+│   │
+│   └── Mechanical\
+│
+└── Reports\
+</code></pre>
+<p>建議把 AI Prompt、MCP 設定、CAD Script 及工程驗證分開管理。</p>
+<p>如此一來，將來即使更換 AI 模型，也不需要重新設計整個 CAD 自動化系統。</p>
+<h4><strong>目前版本需要注意的事項</strong></h4>
+<p>先前使用的是 SolidCraft CLI 0.71.0。官方文件與 MCP 工具仍在持續演進，現在文件中提到的 <code>run_script</code>、Agent Chat、<code>scx</code> 等功能，不應直接假設舊版 CLI 都已具備。</p>
+<p>建議先執行：</p>
+<pre><code class="language-powershell">solidcraft-cli --version
+solidcraft-cli mcp --help
+</code></pre>
+<p>再讓 MCP Client 執行工具清單探索，確認目前實際提供的工具、參數及 Schema。尤其不要直接將新版官方範例中的命令，當成 0.71.0 的既定介面。</p>
+<h4><strong>十七、結論：SolidCraft 的真正價值在於建立 AI 可以直接參與的參數化工程環境</strong></h4>
+<p>SolidCraft 與 AI 整合最值得注意的地方，不是它可以透過自然語言畫出一個三維物件，而是它正在形成一種新的工程工作方式。</p>
+<p>傳統方式：</p>
+<pre><code class="language-plaintext">工程師
+  ↓
+CAD GUI
+  ↓
+工程師建立零件
+  ↓
+工程師完成組立
+  ↓
+工程師檢查
+</code></pre>
+<p>AI 輔助方式：</p>
+<pre><code class="language-plaintext">工程師
+  ↓
+AI 分析工程需求
+  ↓
+AI 規劃建模步驟
+  ↓
+MCP 呼叫 CAD 命令
+  ↓
+SolidCraft 建立模型
+  ↓
+AI 檢查模型
+  ↓
+AI 修正模型
+  ↓
+工程師審核
+</code></pre>
+<p>未來還可以進一步發展：</p>
+<ol>
+<li>AI 讀取工程圖，自動建立參數化零件。</li>
+<li>AI 從 STL 進行逆向工程，建立可修改的模型。</li>
+<li>AI 自動拆分 Body 與 Component。</li>
+<li>AI 自動建立 Assembly 及 Joint。</li>
+<li>AI 自動進行多組尺寸變化測試。</li>
+<li>AI 自動比較不同零件設計的製造成本。</li>
+<li>AI 自動產生 STEP、STL、3MF 及 BOM。</li>
+<li>AI 透過 Python、Rust 與 CAD Engine 建立完整的設計自動化管線。</li>
+</ol>
+<p>但必須強調：目前幾何建模自動化與真正完整的機械工程自動設計仍有差距。材料選擇、疲勞、熱變形、接觸力、製造公差及安全可靠度，仍然需要專業工程驗證。</p>
+<p><strong>最重要的技術觀念是：MCP 是 AI 與 SolidCraft 之間的標準化工具介面；AI 是設計推理與決策核心；SolidCraft 才是真正執行幾何與參數化建模的引擎。</strong></p>
+<p>這種分工讓 AI 模型可以自由更換，也讓 CAD 操作可以逐漸走向自動化、批次化及可驗證化。</p>
+<h4><strong>官方技術資料總整理</strong></h4>
+<p><a href="https://www.google.com/s2/favicons?domain=https://solidcraft.io&amp;sz=32">image</a></p>
+<p><strong>SolidCraft 官方資源</strong></p>
+<p><strong>MCP 官方入口</strong></p>
+<p>安裝、連線、工具及 Headless 操作。</p>
+<p><a href="https://solidcraft.io/mcp/?utm_source=chatgpt.com">SolidCraft MCP</a></p>
+<p><strong>Agent Chat</strong></p>
+<p>商用 AI、近端 AI 與內建 Agent。</p>
+<p><a href="https://docs.solidcraft.io/guide/agent-chat.html?utm_source=chatgpt.com">Agent Chat Documentation</a></p>
+<p><strong>MCP Developer Documentation</strong></p>
+<p>JSON-RPC、MCP Tools 與連線架構。</p>
+<p><a href="https://github.com/tangency-labs/solidcraft/blob/main/docs/mcp.md?ref=explainx&amp;utm_source=chatgpt.com">MCP Developer Guide</a></p>
+<p><strong>scx Hybrid MCP</strong></p>
+<p>Python Script-first CAD 自動化及測試數據。</p>
+<p><a href="https://github.com/tangency-labs/solidcraft/blob/main/docs/scx-hybrid/README.md?utm_source=chatgpt.com">scx 技術研究</a></p>
+<p><strong>SolidCraft GitHub</strong></p>
+<p>原始碼、CLI、MCP 及 Agent Skills。</p>
+<p><a href="https://github.com/tangency-labs/solidcraft?utm_source=chatgpt.com">GitHub Repository</a></p>
+<p>下一步很值得實際做的是：以 Windows Portable 環境建立一套 <strong>Ollama + SolidCraft MCP + Python/Rust + GPT/Claude 雙模型協作的 CAD 工作站</strong>，先用一個微波爐開門頂桿 STL 作為測試專案，完成從 STL 匯入、幾何分析、參數化重建、Component 組立到旋轉模擬的完整流程。</p>
+<hr>
+<p><strong>SolidCraft 透過 MCP 與商用 AI 及近端 AI 整合的架構、流程與操作範例</strong></p>
+<p>SolidCraft 作為一款以 Rust 撰寫的開源參數化 CAD 軟體，其最顯著的特點之一，便是原生支援 <strong>Model Context Protocol（MCP）</strong>。MCP 是一種標準化協議，讓 AI 代理（agent）能以結構化、可驗證的方式呼叫工具、讀取狀態並執行操作。SolidCraft 並非在 CAD 之上額外掛載一個「AI 插件」，而是將整個建模引擎、特徵時間軸、參數系統與量測功能，完整暴露給 AI。無論是雲端商用大模型（如 Claude、GPT、Gemini），還是在本地運行的近端模型（Ollama、LM Studio 等），都能透過同一套指令集來「真正建模」，而不是只生成文字描述或圖片。</p>
+<p>在此說明其架構設計、運作流程，以及實際操作範例。</p>
+<h4>一、整體架構：同一套引擎，多種接入方式</h4>
+<p>SolidCraft 的核心設計理念是「單一指令註冊表」（command registry）。桌面應用程式、瀏覽器版本、命令列工具（<code>solidcraft-cli</code>）與 MCP 伺服器，全部呼叫相同的引擎指令（例如 <code>sketch.create</code>、<code>solid.extrude</code>、<code>joint.create</code>、<code>parameters.change</code> 等）。這意味著 AI 代理執行的操作，與人類在工具列上點擊的操作在底層完全一致，沒有「AI 專用捷徑」或簡化路徑。</p>
+<p>MCP 整合主要分為三層：</p>
+<ol>
+<li>
+<p><strong>MCP 伺服器本身</strong><br> 由 <code>solidcraft-cli mcp</code> 啟動，透過標準輸入輸出（stdio）以 JSON-RPC 2.0 通訊。它提供一組核心工具，讓 AI 能夠：</p>
+<ul>
+<li>探索可用指令（<code>list_commands</code> / <code>find_commands</code>）</li>
+<li>執行單一或批次建模指令（<code>execute</code>、<code>batch</code>、<code>run_script</code>）</li>
+<li>檢查設計狀態（<code>inspect_design</code>）</li>
+<li>量測幾何（<code>measure</code>、<code>body_topology</code>）</li>
+<li>修改參數並重建（<code>set_parameter</code>）</li>
+<li>截圖與匯出（<code>screenshot</code>、<code>export</code>）</li>
+<li>撤銷 / 重做（<code>undo</code> / <code>redo</code>）</li>
+</ul>
+</li>
+<li>
+<p><strong>運行模式</strong></p>
+<ul>
+<li><strong>Headless（無頭）模式</strong>：完全在背景運行，無視窗，適合自動化腳本、CI/CD 或批次生成零件。截圖使用軟體或 GPU 後備渲染。</li>
+<li><strong>Bridged（橋接）模式</strong>：連接到正在運行的桌面應用程式（透過控制埠，預設約 27878 或使用者指定），AI 的每一次操作都會即時反映在畫面上，使用者可即時觀察、干預或撤銷。</li>
+<li><strong>Auto 模式</strong>：預設行為，會優先嘗試橋接到已開啟且允許代理連線的桌面應用；若無，則自動降級為 headless。</li>
+</ul>
+</li>
+<li>
+<p><strong>應用內 Agent Chat</strong><br> 桌面版內建側邊面板（快捷鍵 Ctrl/Cmd+Shift+A），可直接連線到外部編碼代理（Claude Code、Codex、OpenCode、Grok Build 等），或連接到任何 OpenAI / Anthropic 相容端點（包含本地 Ollama、LM Studio）。此時 SolidCraft 會提供自己的內建 MCP 伺服器給聊天面板使用，並額外支援「附加選取」、「附加視圖」等上下文功能，以及細緻的審批策略（Ask / Edits / All）。</p>
+</li>
+</ol>
+<p>這種設計讓「商用 AI」與「近端 AI」走的是同一條技術路徑，差異僅在於模型本身的推理能力、工具呼叫品質與延遲。</p>
+<h4>二、整合流程：從設定到閉環驗證</h4>
+<p>典型整合流程可分為四個階段：</p>
+<p><strong>第一階段：環境準備</strong><br> 安裝 SolidCraft 桌面版或僅安裝 CLI。透過 <code>uvx solidcraft mcp</code> 或 <code>solidcraft-cli mcp</code> 即可啟動伺服器，無需額外編譯。對 Claude Code 而言，一行指令即可註冊：</p>
+<pre><code class="language-bash">claude mcp add solidcraft -- solidcraft-cli mcp
+</code></pre>
+<p>其他客戶端（Cursor、Claude Desktop、Codex、VS Code 等）可使用 <code>solidcraft-cli mcp setup</code> 自動寫入設定檔，或手動編輯 JSON。</p>
+<p><strong>第二階段：連線與探索</strong><br> AI 代理啟動後，首先呼叫探索工具了解可用指令與參數格式。接著可用 <code>inspect_design</code> 確認目前是否為空白設計，或讀取既有參數與特徵樹。</p>
+<p><strong>第三階段：建模與迭代</strong><br> 代理以自然語言理解使用者需求後，轉換為具體指令序列。常用模式是使用 <code>batch</code> 一次提交多個相關步驟（草圖 → 約束 → 擠出 → 圓角 → 挖孔），若中途失敗會自動回滾，避免留下半成品。建模完成後，立即呼叫 <code>measure</code> 取得體積、表面積、重心等數值，並用 <code>screenshot</code> 取得視覺回饋。若結果不符合預期，則透過 <code>set_parameter</code> 修改尺寸並重建，或使用 <code>undo</code> 回退。</p>
+<p><strong>第四階段：匯出與交接</strong><br> 確認無誤後，匯出 STEP、STL、3MF 等格式，或直接儲存為 <code>.sc</code> 原生檔案。使用者可在桌面應用中繼續手動編輯，形成「AI 生成骨架 → 人類精修」的混合工作流。</p>
+<p>整個過程形成真正的「感知—行動—驗證」閉環：AI 不只生成指令，還能用精確的幾何量測來自我檢查，大幅降低幻覺風險。</p>
+<h4>三、商用 AI 與近端 AI 的實際操作差異</h4>
+<p><strong>商用 AI（Claude、GPT、Gemini 等）</strong><br> 優點在於強大的規劃能力與對複雜自然語言的理解。實務上常以 Claude Code 或 Cursor 作為前端，透過 MCP 驅動 SolidCraft。適合從模糊需求（「做一個可調間距的安裝板，四個角有圓角，中間有兩個沉頭孔」）直接產出完整參數化零件。由於模型本身具備較好的工具呼叫穩定性，<code>batch</code> 成功率通常較高。</p>
+<p><strong>近端 AI（Ollama、LM Studio 等）</strong><br> 透過應用內 Assistant 或外部 MCP 客戶端連線。關鍵限制是模型必須支援原生 tool calling，且需要足夠的 VRAM 與上下文長度。優點是資料完全不出本機、無 API 費用、延遲可控。適合已有明確指令模板、或對隱私要求極高的場景。實務上常搭配較小但針對工具呼叫微調的模型，並依賴 SolidCraft 提供的 <code>skill_reference</code> 來補足領域知識。</p>
+<p>兩者在 SolidCraft 端的介面完全相同，差異主要體現在代理的推理品質與錯誤恢復能力。</p>
+<h4>四、操作範例</h4>
+<p><strong>範例一：簡單參數化零件（Headless + Claude）</strong><br> 使用者對 Claude 說：「用 SolidCraft 建立一個 80 × 50 × 4 mm 的安裝板，四角 R5 圓角，兩端各有一個 φ6 通孔，孔中心距離邊緣 10 mm。完成後報告體積並匯出 STEP。」</p>
+<p>代理大致會執行：</p>
+<ol>
+<li>建立草圖與矩形</li>
+<li>加入尺寸與約束</li>
+<li>擠出</li>
+<li>圓角</li>
+<li>挖孔</li>
+<li><code>measure</code> 確認體積</li>
+<li><code>export</code> 輸出檔案</li>
+</ol>
+<p><strong>範例二：即時觀察的橋接模式</strong><br> 先啟動桌面應用並開啟「允許 AI 代理連線」，再讓代理以 bridged 模式運作。使用者可一邊與 AI 對話，一邊在視窗中即時看到特徵被加入、參數被修改，必要時可手動干預或直接撤銷。</p>
+<p><strong>範例三：本地模型驅動簡單機構</strong><br> 在應用內 Assistant 設定 Ollama 的 tool-calling 模型，要求「建立兩個鉸鏈葉片與一根銷，轉成 Component 後用 Revolute Joint 連接」。代理會依序建模、轉 Component、建立 Joint，並可進一步用 Drive Joints 驗證運動範圍。</p>
+<h4>五、結語</h4>
+<p>SolidCraft 透過 MCP 將參數化 CAD 真正開放給 AI 代理，形成「同一引擎、多種入口」的清晰架構。無論是商用大模型的強大規劃能力，還是近端模型的隱私與可控性，都能在相同的指令與驗證機制下運作。這不僅讓 AI 從「描述設計」進化到「實際執行設計」，也為未來更深度的人機協作（例如 AI 生成骨架、人類精修細節、再由 AI 批次變體）奠定了堅實基礎。</p>
+<p>對使用者而言，最重要的體會是：SolidCraft 並不把 AI 當作黑盒子，而是把完整、可檢查、可回退的建模能力交給 AI，讓「信任但驗證」成為可能。這正是其 MCP 整合最有價值的地方。</p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="SolidCraft.html">Previous: SolidCraft</a></div>
+<div class="next"></div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
+</body>
+</html>
