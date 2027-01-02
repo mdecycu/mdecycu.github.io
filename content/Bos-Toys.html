@@ -1,0 +1,1992 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta property="head" content="H1">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Bos-Toys</title>
+
+<link rel="stylesheet" href="./../static/chimper/fonts/icomoon/style.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/magnific-popup.css">
+<link rel="stylesheet" href="./../static/chimper/css/jquery-ui.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.carousel.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/owl.theme.default.min.css">
+<link rel="stylesheet" href="./../static/chimper/css/bootstrap-datepicker.css">
+<link rel="stylesheet" href="./../static/chimper/fonts/flaticon/font/flaticon.css">
+<link rel="stylesheet" href="./../static/chimper/css/aos.css">
+<link rel="stylesheet" href="./../static/chimper/css/style.css">
+<link rel="shortcut icon" href="./../static/favicons.png">
+
+<style type="text/css">
+.site-section { background-color: #FFFF; padding: 40px 40px; }
+body > div > div.dropdown.open { display: block; }
+img.add_border { border: 3px solid blue; }
+
+.page-navigation {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+    gap: 20px;
+    margin: 24px 0;
+    padding: 12px 0;
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.page-navigation .previous {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-right: auto;
+    text-align: left;
+}
+
+.page-navigation .next {
+    flex: 1 1 50%;
+    min-width: 0;
+    margin-left: auto;
+    text-align: right;
+}
+
+.page-navigation a {
+    display: inline-block;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+h1[id] {
+    scroll-margin-top: 5em;
+}
+
+.page-navigation a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script src="./../static/chimper/js/jquery-3.3.1.min.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/normalize.min.css">
+<script src="./../static/tipuesearch/tipuesearch_set.js"></script>
+<script src="tipuesearch_content.js"></script>
+<link rel="stylesheet" href="./../static/tipuesearch/css/tipuesearch.css">
+<script src="./../static/tipuesearch/tipuesearch.js"></script>
+
+<script>
+function doSearch() {
+    if (window.jQuery && jQuery.fn.tipuesearch) {
+        jQuery('#tipue_search_input').tipuesearch({
+            newWindow: true,
+            minimumLength: 2,
+            wholeWords: false
+        });
+    }
+}
+
+if (window.jQuery) {
+    jQuery(document).ready(doSearch);
+}
+</script>
+
+<script type="text/javascript" src="./../static/syntaxhighlighter/shCore.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushBash.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDiff.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJScript.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushJava.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPython.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushSql.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushHaxe.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushXml.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPhp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushPowerShell.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushLua.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushMojo.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushWbt.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCpp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCss.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushCSharp.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushDart.js"></script>
+<script type="text/javascript" src="./../static/syntaxhighlighter/shBrushRust.js"></script>
+<link type="text/css" rel="stylesheet" href="./../static/syntaxhighlighter/css/shCoreDefault.css">
+<style>
+pre, pre code, .syntaxhighlighter .line, .syntaxhighlighter table td.code .line {
+  white-space: pre !important; word-wrap: normal !important; word-break: normal !important;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="site-wrap">
+
+<div class="site-mobile-menu">
+  <div class="site-mobile-menu-header">
+    <div class="site-mobile-menu-close mt-3">
+      <span class="icon-close2 js-menu-toggle"></span>
+    </div>
+  </div>
+  <div class="site-mobile-menu-body"></div>
+</div>
+
+<header class="site-navbar py-4 bg-white" role="banner">
+  <div class="container">
+    <div class="row align-items-center">
+      <h1>Modern Design &amp; Engineering Studio</h1>
+
+      <div class="pl-4">
+        <form action="#" onsubmit="return false;">
+          <input type="text"
+                 placeholder="Search"
+                 name="q"
+                 id="tipue_search_input"
+                 pattern=".{2,}"
+                 title="At least 2 characters">
+        </form>
+      </div>
+
+      <div class="col-12 col-md-10 d-none d-xl-block">
+        <nav class="site-navigation position-relative text-right" role="navigation">
+          <ul class="site-menu js-clone-nav mr-auto d-none d-lg-block">
+<li class="active has-children">
+<a href="index.html">Home</a>
+<ul class="dropdown">
+<li><a href="sitemap.html">SMap</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="About.html">About</a><ul class="dropdown">
+<li><a href="AI.html">AI</a></li>
+</ul>
+</li>
+<li class="has-children"><a href="SolidCraft.html">SolidCraft</a><ul class="dropdown">
+<li><a href="MCP.html">MCP</a></li>
+<li><a href="Bos-Toys.html">Bos-Toys</a></li>
+</ul>
+</li>
+<li><a href="FieldCraft.html">FieldCraft</a></li>
+</ul>
+
+        </nav>
+      </div>
+
+      <div class="d-inline-block d-xl-none ml-md-0 mr-auto py-3"
+           style="position: relative; top: 3px;">
+        <a href="#" class="site-menu-toggle js-menu-toggle text-black">
+          <span class="icon-menu h3"></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="tipue_search_content">
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="MCP.html">Previous: MCP</a></div>
+<div class="next"><a href="FieldCraft.html">Next: FieldCraft</a> &gt;&gt;</div>
+</nav>
+<h1 id="h000040">Bos-Toys <button type="button" class="copy-short-url" style="font-size:.55em;vertical-align:middle;margin-left:8px;padding:4px 8px;cursor:pointer" onclick="copyShortUrl('h000040', this)">複製短網址</button></h1>
+
+<!-- MathJax Configuration -->
+<p>
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+    },
+    startup: {
+        typeset: true
+    }
+};
+</script>
+</p>
+<!-- MathJax Loader -->
+<p>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+
+</script>
+</p>
+<p><a href="https://github.com/wesbos/bos-toys">https://github.com/wesbos/bos-toys</a> </p>
+<p><a href="https://wesbos.github.io/bos-toys/">https://wesbos.github.io/bos-toys/</a> </p>
+<h4><strong>Bos Toys：AI Agent 如何從零開始設計 25 種機械玩具，以及它對 AI、CAD、3D 列印與工程教育造成的影響</strong></h4>
+<p>它最值得注意的地方是：設計者並不是先用 AI 產生一個玩具的外觀，再交給人類工程師修正，而是將整個產品開發工作拆成多個獨立任務，讓 AI Agent 分別負責機構設計、物理計算、CAD 建模、工程測試、列印準備與品質審查。</p>
+<p>最後形成 25 種原創機械玩具，每一種都有：</p>
+<ul>
+<li>參數化 CAD 模型。</li>
+<li>3D 列印檔案。</li>
+<li>零件清單。</li>
+<li>組裝說明。</li>
+<li>機構及物理原理。</li>
+<li>工程檢查資料。</li>
+<li>可供其他人修改的設計內容。</li>
+</ul>
+<p>官方 GitHub：</p>
+<p><a href="https://github.com/wesbos/bos-toys?utm_source=chatgpt.com">Wes Bos / bos-toys</a></p>
+<p>官方展示網站：</p>
+<p><a href="https://wesbos.github.io/bos-toys/?utm_source=chatgpt.com">Bos Toys：25 種可 3D 列印的機械玩具</a></p>
+<p>這個專案最值得探討的問題是：</p>
+<p><strong>AI 是否已經可以從一個簡單的文字需求出發，自動完成一個具有真實機械運動、可製造性及工程驗證的產品？</strong></p>
+<p>Bos Toys 提供了一個很有啟發性的實例。</p>
+<h4><strong>一、Bos Toys 是什麼？它想解決什麼問題？</strong></h4>
+<p>一般人想到 AI 與 3D 列印，可能會想到以下流程：</p>
+<ol>
+<li>用文字描述想要的玩具。</li>
+<li>AI 產生一張圖片。</li>
+<li>使用 3D 生成工具將圖片轉成模型。</li>
+<li>匯出 STL。</li>
+<li>使用 3D 印表機列印。</li>
+</ol>
+<p>這種流程確實可以快速產生具有視覺效果的物件，但問題是：</p>
+<p><strong>看起來像玩具的 3D 模型，不一定是真正能夠運作的機械玩具。</strong></p>
+<p>例如，要求 AI 設計一台可以行走的恐龍。</p>
+<p>AI 可能產生一隻外觀漂亮的恐龍，但要讓它真的能夠行走，必須處理：</p>
+<ul>
+<li>腿部連桿長度。</li>
+<li>旋轉軸位置。</li>
+<li>左右腿的相位差。</li>
+<li>重心位置。</li>
+<li>腳掌與地面接觸。</li>
+<li>摩擦力。</li>
+<li>齒輪傳動比。</li>
+<li>各零件之間的間隙。</li>
+<li>3D 列印後的尺寸誤差。</li>
+</ul>
+<p>這已經不是單純的 3D 造型問題，而是機械工程問題。</p>
+<p>Bos Toys 選擇了一條不同的路：</p>
+<p>先確定玩具的物理及機械原理，再建立 CAD 模型，接著進行工程檢查，最後才進入切片與列印準備。</p>
+<h4><strong>1.1 專案的實際規模</strong></h4>
+<p>根據官方 README，目前展示的成果如下：</p>
+<h4><strong>Bos Toys 專案統計</strong></h4>
+<h4><strong>25</strong></h4>
+<p>原創機械玩具</p>
+<h4><strong>499</strong></h4>
+<p>3D 列印零件</p>
+<h4><strong>8,542</strong></h4>
+<p>CAD 建模特徵</p>
+<h4><strong>238</strong></h4>
+<p>機構 Joint</p>
+<h4><strong>1,820</strong></h4>
+<p>工程檢查項目</p>
+<h4><strong>112</strong></h4>
+<p>列印工作平台</p>
+<p>官方另列出約 176 小時列印時間、5.2 kg 材料用量，以及 0 支撐結構的設計目標。以上為專案文件中的統計，不代表 25 種玩具均已完成實體列印測試。</p>
+<p>這些數字顯示，它不是一次性生成幾個模型，而是試圖建立一套可以重複使用的產品開發流程。</p>
+<p>不過，官方也特別說明：這批設計雖然已經經過模擬、碰撞檢查、切片及獨立審查，但大部分尚未完成實際列印，因此列印時間、飛行距離及實際運動表現仍屬預估值。這是評估專案時非常重要的界線。</p>
+<h4><strong>二、Bos Toys 是如何建立的？核心是多個 AI Agent 平行協作</strong></h4>
+<p>Bos Toys 的建立方式與傳統一位工程師從頭到尾設計一個產品不同。</p>
+<p>根據 README 的說明，整個專案是由一組 AI Agent 平行設計完成，每個玩具分配一個 Agent。</p>
+<p>每個 Agent 一開始只取得一段簡短的設計需求（One-paragraph brief），但最終必須交付一個完整產品。</p>
+<p>這代表 AI Agent 不只是執行某一段程式碼，而是承擔一個相對完整的工程任務。</p>
+<h4><strong>2.1 傳統設計方式與 Agent 協作方式的差異</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>傳統產品開發</th>
+<th>Bos Toys 的方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>需求</td>
+<td>工程師撰寫規格</td>
+<td>每個玩具提供一段設計簡報</td>
+</tr>
+<tr>
+<td>機構設計</td>
+<td>工程師規劃</td>
+<td>AI Agent 研究並規劃</td>
+</tr>
+<tr>
+<td>物理計算</td>
+<td>工程師計算</td>
+<td>Agent 建立物理或運動學模型</td>
+</tr>
+<tr>
+<td>CAD 建模</td>
+<td>工程師操作 CAD</td>
+<td>Python 自動操作 SolidCraft</td>
+</tr>
+<tr>
+<td>工程檢查</td>
+<td>工程師逐項檢查</td>
+<td>自動執行大量測試</td>
+</tr>
+<tr>
+<td>3D 列印</td>
+<td>工程師設定切片</td>
+<td>printkit 自動化準備</td>
+</tr>
+<tr>
+<td>品質審查</td>
+<td>其他工程師審查</td>
+<td>獨立 AI Reviewer 重新檢查</td>
+</tr>
+<tr>
+<td>修正</td>
+<td>人工修改</td>
+<td>Agent 依據問題修正並重測</td>
+</tr>
+</tbody>
+</table>
+<p>這種架構有一個重要概念：</p>
+<p><strong>將產品開發工作拆成可以獨立執行、可以檢查、可以重複的工程任務。</strong></p>
+<p>例如，設計一個可以投擲小球的彈射器，可以將工作分成：</p>
+<ul>
+<li>機構原理研究。</li>
+<li>四連桿運動學計算。</li>
+<li>投射角度及速度估算。</li>
+<li>CAD 零件生成。</li>
+<li>零件干涉檢查。</li>
+<li>列印尺寸及裝配間隙檢查。</li>
+<li>審查與修正。</li>
+</ul>
+<p>不同 Agent 可以負責不同玩具，而每個玩具的工程工作又可以依照相同的流程執行。</p>
+<h4><strong>2.2 為什麼要採用一個玩具一個 Agent？</strong></h4>
+<p>這種安排具有幾個好處。</p>
+<p><strong>第一，降低單一 Agent 的工作複雜度。</strong></p>
+<p>如果要求一個 AI 同時設計 25 種玩具，它必須處理大量不同的機構、材料及設計條件。</p>
+<p>拆成 25 個任務後，每個 Agent 可以專注於一個產品。</p>
+<p><strong>第二，可以平行進行。</strong></p>
+<p>例如：</p>
+<ul>
+<li>Agent A 設計齒輪機構。</li>
+<li>Agent B 設計彈射器。</li>
+<li>Agent C 設計步行機構。</li>
+<li>Agent D 設計天文儀。</li>
+<li>Agent E 設計繪圖機。</li>
+</ul>
+<p>這些工作不一定需要依序等待完成。</p>
+<p><strong>第三，可以採用一致的交付規格。</strong></p>
+<p>每個 Agent 都必須交付 CAD、列印檔案、說明及測試證據。</p>
+<p>這使得最後整合成一個產品系列時，不會只得到 25 個格式各異的模型。</p>
+<p>但要注意，README 並沒有完整公開所有 Agent 的模型版本、提示詞、上下文配置、執行時間及成本，因此不能據此推定每個 Agent 完全獨立，也不能將其視為已經公開一套可原封不動複製的多 Agent 平台。</p>
+<h4><strong>三、第一階段：先做工程研究，而不是直接畫 CAD</strong></h4>
+<p>這是 Bos Toys 與一般 AI 生成 3D 模型最大的不同。</p>
+<p>每個 Agent 在建立 CAD 之前，必須先研究玩具所涉及的機械原理。</p>
+<p>官方把這個階段稱為 Research。</p>
+<h4><strong>3.1 建立共用工程手冊 Engineering Handbook</strong></h4>
+<p>專案建立了一份共用的工程手冊：</p>
+<p>這份手冊非常值得研究，因為它不是一般的設計說明，而是將機械工程與 3D 列印經驗整理成可供 AI Agent 使用的數值規則。</p>
+<p>主要內容包括：</p>
+<table border="1">
+<thead>
+<tr>
+<th>工程知識</th>
+<th>研究內容</th>
+<th>目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>材料性質</td>
+<td>PLA、PETG 的彈性模數及強度</td>
+<td>確保材料適用</td>
+</tr>
+<tr>
+<td>尺寸公差</td>
+<td>旋轉、滑動及壓入配合</td>
+<td>避免零件卡死</td>
+</tr>
+<tr>
+<td>齒輪</td>
+<td>模數、壓力角、齒數及側隙</td>
+<td>確保傳動</td>
+</tr>
+<tr>
+<td>彈簧</td>
+<td>彎曲應變及彈性儲能</td>
+<td>避免疲勞及斷裂</td>
+</tr>
+<tr>
+<td>橡皮筋</td>
+<td>拉伸倍率及儲存能量</td>
+<td>計算動力來源</td>
+</tr>
+<tr>
+<td>機構接頭</td>
+<td>樞軸、鉸鏈及定位</td>
+<td>確保運動</td>
+</tr>
+<tr>
+<td>列印方向</td>
+<td>懸垂、橋接及壁厚</td>
+<td>提高可製造性</td>
+</tr>
+<tr>
+<td>安全性</td>
+<td>投射物能量及尖端半徑</td>
+<td>降低使用風險</td>
+</tr>
+</tbody>
+</table>
+<p>這些知識不是只存在於人類工程師的腦袋中，而是成為 Agent 設計時可以查閱的共用資料。</p>
+<h4><strong>3.2 最值得注意的是列印公差</strong></h4>
+<p>以 3D 列印齒輪為例。</p>
+<p>理論上，兩個齒輪只要齒形正確、中心距正確，就可以相互嚙合。</p>
+<p>但實際列印時，會受到：</p>
+<ul>
+<li>噴嘴直徑。</li>
+<li>層高。</li>
+<li>材料收縮。</li>
+<li>列印精度。</li>
+<li>表面粗糙度。</li>
+<li>軸孔尺寸誤差。</li>
+</ul>
+<p>影響。</p>
+<p>因此，CAD 模型必須預留適當的間隙。</p>
+<p>Bos Toys 的工程手冊提供了不同配合方式的建議：</p>
+<table border="1">
+<thead>
+<tr>
+<th>配合類型</th>
+<th>PLA 建議間隙</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Print-in-place XY</td>
+<td>0.30 mm</td>
+<td>一體列印活動關節</td>
+</tr>
+<tr>
+<td>Print-in-place Z</td>
+<td>0.40 mm</td>
+<td>上下活動間隙</td>
+</tr>
+<tr>
+<td>旋轉配合</td>
+<td>0.20 mm</td>
+<td>軸與軸孔</td>
+</tr>
+<tr>
+<td>滑動配合</td>
+<td>0.20 mm</td>
+<td>滑軌與滑塊</td>
+</tr>
+<tr>
+<td>壓入配合</td>
+<td>依尺寸及實測調整</td>
+<td>固定軸或定位銷</td>
+</tr>
+<tr>
+<td>Snap-fit</td>
+<td>約 0.2–0.3 mm</td>
+<td>塑膠卡扣</td>
+</tr>
+</tbody>
+</table>
+<p>這裡要注意，手冊所說的間隙是依特定配合情境定義的每側間隙，不應直接將所有數字當成直徑公差使用。</p>
+<p>例如一根直徑 5 mm 的軸，如果需要每側 0.2 mm 的旋轉間隙，理想化孔徑就是：</p>
+<p>\[ D_{\text{hole}}=5+2(0.2)=5.4\text{ mm} \]</p>
+<p>這個設計還需要考慮實際印表機的孔洞尺寸誤差。</p>
+<h4><strong>3.3 齒輪設計不是靠 AI 猜測</strong></h4>
+<p>Bos Toys 的工程手冊採用標準漸開線齒輪設計。</p>
+<p>主要參數包括：</p>
+<ul>
+<li>Module（模數）。</li>
+<li>Pressure Angle（壓力角）。</li>
+<li>Number of Teeth（齒數）。</li>
+<li>Backlash（齒隙）。</li>
+<li>Center Distance（中心距）。</li>
+</ul>
+<p>例如兩個標準外齒輪的中心距：</p>
+<p>\[ a=\frac{m(z_1+z_2)}{2} \]</p>
+<p>其中：</p>
+<ul>
+<li>\(m\)：齒輪模數。</li>
+<li>\(z_1\)：第一個齒輪的齒數。</li>
+<li>\(z_2\)：第二個齒輪的齒數。</li>
+</ul>
+<p>如果採用模數 1.5、齒數 14 與 28：</p>
+<p>\[ a=\frac{1.5(14+28)}{2}=31.5\text{ mm} \]</p>
+<p>這個數值可以直接提供給 CAD 建模程式。</p>
+<p>AI 不需要憑感覺猜測齒輪位置，而是透過公式計算中心距，再將結果交給 CAD。</p>
+<h4><strong>3.4 彈性零件也需要數學模型</strong></h4>
+<p>對於塑膠彈片，工程手冊整理了懸臂梁的基本公式。</p>
+<p>在簡化的小變形線性彈性條件下：</p>
+<p>\[ k=\frac{Ewt^3}{4L^3} \]</p>
+<p>其中：</p>
+<ul>
+<li>\(E\)：材料彈性模數。</li>
+<li>\(w\)：彈片寬度。</li>
+<li>\(t\)：彈片厚度。</li>
+<li>\(L\)：彈片長度。</li>
+</ul>
+<p>這表示彈片的厚度對剛度有三次方影響。</p>
+<p>如果厚度增加一倍，理論剛度會增加八倍。</p>
+<p>因此，設計塑膠彈片不能只是任意增加厚度，否則可能使操作力量變得過大，甚至讓零件失去彈性。</p>
+<h4><strong>3.5 研究成果如何提供給 Agent？</strong></h4>
+<p>專案將研究整理成共用資料：</p>
+<pre><code class="language-plaintext">toys/
+  _shared/
+    research/
+      handbook.md
+      ...
+</code></pre>
+<p>並建立七個不同類別的研究報告。</p>
+<p>這種設計很重要：</p>
+<p>如果每個 Agent 都自行研究齒輪、材料及列印公差，就會產生不同的假設與設計標準。</p>
+<p>有了共用手冊後，所有 Agent 可以使用相同的基本工程規則。</p>
+<p>這相當於建立一個團隊共用的 Engineering Knowledge Base。</p>
+<h4><strong>四、第二階段：Physics First——先模擬物理，再進行 CAD</strong></h4>
+<p>Bos Toys 的第二個重要特色是 Physics First。</p>
+<p>這個名稱代表：</p>
+<p><strong>先確定玩具的物理行為，再決定零件幾何尺寸。</strong></p>
+<p>例如設計一個滑翔機，如果先畫出外型，再猜測它能飛多遠，通常會有很大的不確定性。</p>
+<p>正確的方法是先建立飛行模型，研究：</p>
+<ul>
+<li>重量。</li>
+<li>翼面積。</li>
+<li>重心。</li>
+<li>升力。</li>
+<li>阻力。</li>
+<li>發射速度。</li>
+<li>發射角度。</li>
+<li>空氣阻力。</li>
+</ul>
+<p>再根據計算結果決定機翼及機身尺寸。</p>
+<h4><strong>4.1 不同玩具使用不同的數學模型</strong></h4>
+<p>Bos Toys 並不是使用一套通用公式解決全部問題，而是依照每種玩具的物理特性建立不同模型。</p>
+<table border="1">
+<thead>
+<tr>
+<th>玩具</th>
+<th>物理或數學模型</th>
+<th>主要研究問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fledge 滑翔機</td>
+<td>飛行模型</td>
+<td>滑翔距離與姿態</td>
+</tr>
+<tr>
+<td>Swoop 口哨</td>
+<td>聲學模型</td>
+<td>音高及音階</td>
+</tr>
+<tr>
+<td>Almanac 天文儀</td>
+<td>齒輪組合搜尋</td>
+<td>行星相對運動</td>
+</tr>
+<tr>
+<td>Rogue Moons 陀螺</td>
+<td>剛體動力學</td>
+<td>自翻轉及穩定性</td>
+</tr>
+<tr>
+<td>Mosey 行走恐龍</td>
+<td>多連桿運動學</td>
+<td>腳部運動軌跡</td>
+</tr>
+<tr>
+<td>Twistjack 挖土機</td>
+<td>連桿幾何搜尋</td>
+<td>工作範圍與關節間隙</td>
+</tr>
+<tr>
+<td>Rosework 繪圖機</td>
+<td>齒輪及曲線模型</td>
+<td>花瓣曲線形狀</td>
+</tr>
+</tbody>
+</table>
+<p>這表示每個玩具都有自己的工程模型，而不是全部依賴 AI 的語言推理能力。</p>
+<h4><strong>4.2 例子一：Mosey 行走恐龍</strong></h4>
+<p>Mosey 是一個非常好的案例。</p>
+<p>它使用六連桿機構（Six-bar Linkage）驅動恐龍腿部。</p>
+<p>為什麼不直接使用四根腿，每根腿分別安裝馬達？</p>
+<p>因為這個玩具希望：</p>
+<ul>
+<li>只用一個手動曲柄。</li>
+<li>同時驅動多組腿部。</li>
+<li>產生交替步態。</li>
+<li>讓恐龍可以穩定向前行走。</li>
+<li>不需要電子控制器。</li>
+</ul>
+<p>設計的核心是連桿幾何。</p>
+<p>每個連桿的長度及旋轉中心都會影響腳掌的運動軌跡。</p>
+<p>簡化來說：</p>
+<p>\[ \theta_{\text{crank}} \rightarrow \theta_1,\theta_2,\ldots \rightarrow (x_{\text{foot}},y_{\text{foot}}) \]</p>
+<p>其中曲柄旋轉角度會透過連桿約束，決定腿部各關節位置。</p>
+<p>專案特別指出，Mosey 採用自行設計的六連桿腿部機構，相較於原始 Klann linkage，將機身上下起伏（Bob）降低約一半。</p>
+<p>這是機構最佳化的實際例子，而不是單純的外觀設計。</p>
+<h4><strong>4.3 例子二：Almanac 天文儀</strong></h4>
+<p>Almanac 是一個以齒輪傳動呈現天體相對運動的機械模型。</p>
+<p>它有 14 個正齒輪，共 391 個齒。</p>
+<p>使用者轉動曲柄 12 圈，完成一個機械年。</p>
+<p>設計的挑戰在於：</p>
+<ul>
+<li>太陽、地球及月球的相對速度。</li>
+<li>齒輪齒數配置。</li>
+<li>傳動比。</li>
+<li>齒輪相位。</li>
+<li>各個行星模型的空間干涉。</li>
+<li>支撐臂的重量及剛度。</li>
+</ul>
+<p>這不是簡單地把三個球體放在不同高度。</p>
+<p>它需要設計一組能夠正確運轉的齒輪傳動系統。</p>
+<h4><strong>4.4 例子三：Rosework 繪圖機</strong></h4>
+<p>Rosework 是一台可以使用普通筆繪製花瓣曲線的機械繪圖機。</p>
+<p>它利用四個可以更換的齒輪，產生不同的曲線。</p>
+<p>例如類似玫瑰曲線的數學表示：</p>
+<p>\[ r=a\cos(k\theta) \]</p>
+<p>當 \(k\) 改變時，會產生不同數量的花瓣。</p>
+<p>它將：</p>
+<ul>
+<li>齒輪傳動。</li>
+<li>旋轉運動。</li>
+<li>曲線數學。</li>
+<li>機械繪圖。</li>
+</ul>
+<p>整合成一個可以實際操作的教育玩具。</p>
+<h4><strong>4.5 Physics First 的真正價值</strong></h4>
+<p>傳統產品設計有時是：</p>
+<p>外觀設計 → CAD → 發現機構無法運動 → 修改。</p>
+<p>Bos Toys 採取：</p>
+<p>物理模型 → 參數計算 → CAD → 工程檢查。</p>
+<p>這種方法能夠在建模之前就排除許多不合理的設計。</p>
+<p>它也讓 AI 的工作有了更明確的數學依據。</p>
+<h4><strong>五、第三階段：使用 SolidCraft 與 MCP 自動建立 CAD</strong></h4>
+<p>這是整個 Bos Toys 最值得深入研究的軟體工程部分。</p>
+<p>官方明確指出：</p>
+<p>每一個玩具的零件，都是透過 Python 程式操作 SolidCraft 建立，而且使用 SolidCraft 的 MCP Server。</p>
+<p>SolidCraft：</p>
+<p><a href="https://github.com/tangency-labs/solidcraft?utm_source=chatgpt.com">Tangency Labs / SolidCraft</a></p>
+<h4><strong>5.1 為什麼使用 SolidCraft？</strong></h4>
+<p>傳統 CAD 軟體通常需要使用者：</p>
+<ol>
+<li>建立 Sketch。</li>
+<li>指定基準面。</li>
+<li>繪製輪廓。</li>
+<li>執行 Extrude。</li>
+<li>建立孔洞。</li>
+<li>建立圓角。</li>
+<li>建立其他特徵。</li>
+<li>組裝零件。</li>
+<li>設定旋轉或滑動關節。</li>
+</ol>
+<p>這些工作可以由人類操作，也可以透過程式控制。</p>
+<p>SolidCraft 的特色是提供參數化 CAD 與 MCP 介面，讓 AI Agent 可以直接呼叫 CAD 功能。</p>
+<p>Bos Toys 利用這個介面，將建模過程轉成 Python 程式。</p>
+<h4><strong>5.2 實際 CAD 建模流程</strong></h4>
+<p>假設要建立一個齒輪傳動玩具。</p>
+<p>Agent 可以依序執行：</p>
+<h4><strong>SolidCraft 自動建模流程</strong></h4>
+<ol>
+<li>建立 Toy 專案及參數。</li>
+<li>建立第一個齒輪的參數化草圖。</li>
+<li>產生漸開線齒輪幾何。</li>
+<li>建立第二個齒輪及中心距。</li>
+<li>建立軸、支架及外殼。</li>
+<li>建立旋轉軸與 Joint。</li>
+<li>建立整體組立關係。</li>
+<li>執行干涉檢查與運動模擬。</li>
+<li>輸出 CAD 模型及工程檢查資料。</li>
+</ol>
+<p>這裡有一個重要的差異：</p>
+<p>一般 AI 3D 生成工具的輸出，可能只是一個沒有設計歷史的三角網格。</p>
+<p>SolidCraft 則能保留參數化特徵與機構關係。</p>
+<p>例如：</p>
+<ul>
+<li>齒輪模數。</li>
+<li>齒數。</li>
+<li>軸孔直徑。</li>
+<li>中心距。</li>
+<li>零件厚度。</li>
+<li>配合間隙。</li>
+</ul>
+<p>這些都可以成為可修改的設計參數。</p>
+<h4><strong>5.3 Python 是整個設計流程的控制層</strong></h4>
+<p>Bos Toys 的每個玩具都有自己的 <code>build.py</code>。</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">toys/
+  03-flick-catapult/
+    src/
+      build.py
+      sim.py
+</code></pre>
+<p>其中：</p>
+<ul>
+<li><code>build.py</code>：負責建立 CAD、執行檢查及產生運動資料。</li>
+<li><code>sim.py</code>：負責物理或運動學模擬。</li>
+</ul>
+<p>Python 在這裡扮演自動化控制器。</p>
+<p>它可以：</p>
+<ol>
+<li>計算設計參數。</li>
+<li>呼叫 SolidCraft。</li>
+<li>建立幾何。</li>
+<li>設定關節。</li>
+<li>執行檢查。</li>
+<li>產生輸出檔案。</li>
+</ol>
+<h4><strong>5.4 MCP 為什麼重要？</strong></h4>
+<p>MCP（Model Context Protocol）讓 AI 可以使用標準化的工具介面與外部程式互動。</p>
+<p>在這個案例中：</p>
+<pre><code class="language-plaintext">AI Agent
+    |
+    v
+Python build.py
+    |
+    v
+SolidCraft MCP Server
+    |
+    v
+CAD Geometry Engine
+    |
+    v
+3D Model + Assembly + Joints
+</code></pre>
+<p>這代表 AI 不需要靠截圖辨識 CAD 軟體的按鈕，再模仿滑鼠操作。</p>
+<p>它可以透過工具呼叫執行 CAD 命令。</p>
+<p>這種方式的好處是：</p>
+<ul>
+<li>可重複。</li>
+<li>可追蹤。</li>
+<li>可自動化。</li>
+<li>可測試。</li>
+<li>可修改。</li>
+<li>可在不同產品之間重用程式。</li>
+</ul>
+<h4><strong>5.5 8,542 個 CAD Features 代表什麼？</strong></h4>
+<p>官方列出的 8,542 個 CAD Features，代表這 25 個玩具的模型建構過程累積了大量 CAD 特徵。</p>
+<p>這些特徵可能包括：</p>
+<ul>
+<li>Sketch。</li>
+<li>Extrude。</li>
+<li>Revolve。</li>
+<li>Hole。</li>
+<li>Fillet。</li>
+<li>Pattern。</li>
+<li>Gear。</li>
+<li>Joint 相關幾何。</li>
+</ul>
+<p>另外有 238 個 working joints。</p>
+<p>這表示這個專案不只是把 499 個 STL 零件放在一起，而是建立了包含幾何及運動關係的 CAD 組立模型。</p>
+<p>這是 AI 能夠參與真正機械設計的一個重要里程碑。</p>
+<h4><strong>六、第四階段：Engineering Checks——讓 AI 自動檢查自己設計的產品</strong></h4>
+<p>這是 Bos Toys 最重要的工程品質控制設計之一。</p>
+<p>AI 產生 CAD 並不代表設計正確。</p>
+<p>因此，Bos Toys 為每個玩具建立自己的工程檢查程式。</p>
+<p>官方共列出 1,820 項檢查，每個玩具約有 44 至 127 項。</p>
+<h4><strong>6.1 檢查不只是看模型是否能建立</strong></h4>
+<p>例如，一台機械挖土機即使成功建立所有零件，也可能發生：</p>
+<ul>
+<li>手臂無法伸展到預定位置。</li>
+<li>旋轉關節互相碰撞。</li>
+<li>螺桿無法保持角度。</li>
+<li>活動零件穿過外殼。</li>
+<li>齒輪傳動失效。</li>
+<li>組裝時零件被其他結構擋住。</li>
+</ul>
+<p>這些都需要不同的檢查。</p>
+<h4><strong>6.2 官方實際檢查案例</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>玩具</th>
+<th>檢查項目</th>
+<th>預期條件</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Longshot</td>
+<td>發射時前軸負載比例</td>
+<td>5–45%</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>Almanac</td>
+<td>曲柄轉動一年的圈數</td>
+<td>正好 12 圈</td>
+<td>12.000000</td>
+</tr>
+<tr>
+<td>Almanac</td>
+<td>各組裝步驟是否有通道</td>
+<td>26 步皆可組裝</td>
+<td>通過</td>
+</tr>
+<tr>
+<td>Kittiwake</td>
+<td>發射槓桿能否正常卡住</td>
+<td>162 次模擬至少 97%</td>
+<td>162/162</td>
+</tr>
+<tr>
+<td>Carillon</td>
+<td>彈珠能否從頂端返回入口</td>
+<td>6 條路徑全部通過</td>
+<td>6/6</td>
+</tr>
+<tr>
+<td>Tancho</td>
+<td>翼部外側落後角</td>
+<td>26–42°</td>
+<td>35.8°</td>
+</tr>
+<tr>
+<td>Twistjack</td>
+<td>螺桿承載安全餘裕</td>
+<td>至少 2 倍</td>
+<td>3.1 倍</td>
+</tr>
+</tbody>
+</table>
+<p>這些檢查的意義是：</p>
+<p>AI 必須拿出可以測量的證據，而不是只說「已經設計完成」。</p>
+<h4><strong>6.3 直接從 Mesh 檢查幾何</strong></h4>
+<p>這是另一個非常重要的技術細節。</p>
+<p>官方指出，很多檢查是在匯出的 3D Mesh 上執行。</p>
+<p>為什麼這麼做？</p>
+<p>因為 CAD 模型理論上正確，不代表最後匯出的 STL 一定正確。</p>
+<p>例如：</p>
+<ul>
+<li>齒輪軸孔在 CAD 中有鍵槽。</li>
+<li>匯出 STL 時卻意外變成圓孔。</li>
+<li>CAD 模型仍然看起來合理。</li>
+<li>實際列印後齒輪就會在軸上空轉。</li>
+</ul>
+<p>直接檢查 Mesh，可以確認最終準備列印的幾何是否保留預期特徵。</p>
+<p>這是一種非常實用的設計驗證方法。</p>
+<h4><strong>6.4 一個非常重要的工程觀念：測試必須能夠防止錯誤再次發生</strong></h4>
+<p>Bos Toys 的流程不是只在發現錯誤時手動修改。</p>
+<p>而是：</p>
+<pre><code class="language-plaintext">發現錯誤
+   |
+   v
+修改 CAD 或程式
+   |
+   v
+新增或修正測試
+   |
+   v
+重新執行所有檢查
+   |
+   v
+確認問題不再發生
+</code></pre>
+<p>這種方法就是軟體工程中的 Regression Testing（回歸測試）。</p>
+<p>例如 Longshot 曾經發生一個問題：工具程式錯誤地將帶有鍵槽的孔洞轉成普通圓孔。</p>
+<p>修正之後，專案不只修好這個玩具，還為整個系列加入相關鍵連接的扭矩測試。</p>
+<p>這就是將一次錯誤轉化為整體工程品質改善的典型做法。</p>
+<h4><strong>七、第五階段：printkit——自動化 3D 列印準備</strong></h4>
+<p>Bos Toys 不只需要生成 CAD，還必須確保每個零件能夠實際列印。</p>
+<p>這個工作交給專案的 <code>printkit</code>。</p>
+<p>官方文件：</p>
+<p><a href="https://github.com/wesbos/bos-toys/blob/main/toys/_shared/PRINTKIT.md?utm_source=chatgpt.com">Bos Toys PRINTKIT 技術文件</a></p>
+<h4><strong>7.1 printkit 的主要工作</strong></h4>
+<p>官方的 printkit 會：</p>
+<ol>
+<li>讀取每個玩具的 <code>manifest.json</code>。</li>
+<li>讀取零件 Mesh。</li>
+<li>決定列印方向。</li>
+<li>檢查幾何可列印性。</li>
+<li>將零件排列在列印平台上。</li>
+<li>設定材料及列印參數。</li>
+<li>呼叫 Bambu Studio 進行切片。</li>
+<li>產生列印報告。</li>
+</ol>
+<p>這是一個自動化的製造前處理系統。</p>
+<h4><strong>7.2 為什麼列印方向如此重要？</strong></h4>
+<p>FDM 3D 列印是逐層堆疊材料。</p>
+<p>因此零件並不是完全等向性的材料。</p>
+<p>例如一根塑膠連桿：</p>
+<ul>
+<li>如果主要拉力方向沿著列印層的平面，可能具有較好的強度。</li>
+<li>如果拉力方向垂直於層間接合面，可能更容易分層破裂。</li>
+</ul>
+<p>所以零件在 CAD 中的方向，與列印平台上的方向，並不是無關緊要的事。</p>
+<p>Bos Toys 的工程手冊也針對彈性件、彈簧及承載結構，規定建議的列印方向。</p>
+<h4><strong>7.3 自動檢查項目</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>檢查項目</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mesh / Shells</td>
+<td>是否存在破損網格或多重殼體</td>
+</tr>
+<tr>
+<td>Fit</td>
+<td>是否超出列印平台</td>
+</tr>
+<tr>
+<td>Bed Contact</td>
+<td>是否有足夠的平台接觸面</td>
+</tr>
+<tr>
+<td>Overhang</td>
+<td>是否存在過大的懸垂</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>是否存在過長橋接</td>
+</tr>
+<tr>
+<td>Floating Island</td>
+<td>是否有懸空列印區域</td>
+</tr>
+<tr>
+<td>Thin Wall</td>
+<td>是否有過薄的壁面</td>
+</tr>
+<tr>
+<td>Slicer</td>
+<td>切片軟體是否發出警告</td>
+</tr>
+</tbody>
+</table>
+<p>這些項目會產生警告或失敗結果。</p>
+<p>特別值得注意的是，printkit 不只是使用幾何規則判斷。</p>
+<p>它還會實際呼叫切片軟體，確認零件能否正常切片。</p>
+<h4><strong>7.4 為什麼採用 3MF，而不是只提供 STL？</strong></h4>
+<p>STL 主要描述三角網格幾何。</p>
+<p>但 3MF 可以保存更多製造相關資訊，例如：</p>
+<ul>
+<li>多個零件。</li>
+<li>列印平台配置。</li>
+<li>零件位置。</li>
+<li>材料資訊。</li>
+<li>顏色。</li>
+<li>部分切片設定。</li>
+</ul>
+<p>因此 Bos Toys 同時提供：</p>
+<table style="width: 174px;" border="1">
+<thead>
+<tr>
+<th style="width: 27.5px;">格式</th>
+<th style="width: 132.5px;">主要用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="width: 27.5px;"><code>.sc</code></td>
+<td style="width: 132.5px;">SolidCraft 原生 CAD 模型</td>
+</tr>
+<tr>
+<td style="width: 27.5px;"><code>.stl</code></td>
+<td style="width: 132.5px;">個別零件的三角網格</td>
+</tr>
+<tr>
+<td style="width: 27.5px;"><code>.3mf</code></td>
+<td style="width: 132.5px;">列印平台及切片專案</td>
+</tr>
+<tr>
+<td style="width: 27.5px;"><code>.json</code></td>
+<td style="width: 132.5px;">零件、檢查及製造資料</td>
+</tr>
+<tr>
+<td style="width: 27.5px;"><code>.md</code></td>
+<td style="width: 132.5px;">設計與組裝說明</td>
+</tr>
+</tbody>
+</table>
+<p>這樣使用者不必從頭排列 499 個零件，而可以直接開啟已經安排好的列印專案。</p>
+<p>官方目前以 Bambu Lab X1 Carbon、0.4 mm 噴嘴及 Textured PEI 平台作為主要設計目標，並指出也可以使用 OrcaSlicer 或其他印表機設定重新切片。</p>
+<h4><strong>7.5 一個非常值得注意的限制</strong></h4>
+<p>官方文件明確說明：</p>
+<p><code>printkit</code> 的某些檢查屬於啟發式估算。</p>
+<p>例如：</p>
+<ul>
+<li>薄壁取樣。</li>
+<li>橋接長度判斷。</li>
+<li>材料重量估算。</li>
+<li>不同零件間的配合間隙。</li>
+<li>層間方向的實際強度。</li>
+</ul>
+<p>因此，通過 printkit 並不等於實際列印一定成功，更不等於零件一定能承受預期負載。</p>
+<p>另外，官方的 112 個列印平台都不需要支撐結構，是專案所設定的設計成果，不是所有 3D 列印機械產品都能達成的通用規則。</p>
+<h4><strong>八、第六階段：Independent Review——讓另一個 AI Agent 挑戰原始設計</strong></h4>
+<p>這是 Bos Toys 非常值得學習的品質控制架構。</p>
+<p>一般 AI Agent 的問題是：</p>
+<p>它可能對自己產生的答案過度自信。</p>
+<p>如果同一個 Agent 設計模型，又由自己判斷模型正確，很可能忽略最初設計時所犯的錯誤。</p>
+<p>Bos Toys 因此增加獨立審查 Agent。</p>
+<p>這個 Agent 沒有參與原始設計，而是重新測量幾何及計算數學結果。</p>
+<h4><strong>8.1 22 個玩具在第一輪被退回修改</strong></h4>
+<p>這是整個專案最值得注意的數字之一。</p>
+<p>22 / 25 需要修正</p>
+<p>官方表示，25 個設計中有 22 個在第一次審查時被要求修改，其中兩個還需要第三輪修正。</p>
+<p>這代表：</p>
+<p>AI 第一次產生的設計並不等於正確設計。</p>
+<p>更重要的是，這些錯誤並非單純的外觀問題，而是真正會影響產品功能的工程問題。</p>
+<h4><strong>8.2 五個具體錯誤案例</strong></h4>
+<p><strong>Skylark R5：組裝通道被堵住</strong></p>
+<p>支架銷孔本身尺寸正確，但兩個汽缸擋住唯一的插入方向。</p>
+<p>修正：將銷改成從背面插入。</p>
+<p><strong>Swoop：卡扣齒形方向錯誤</strong></p>
+<p>卡扣的圓角方向不正確，導致它跨過所有音階凹槽，無法正常定位。</p>
+<p>修正：重新建立齒形，並逐一測試八個音階。</p>
+<p><strong>Longshot：鍵槽消失</strong></p>
+<p>CAD 工具程式錯誤地將鍵槽孔變成圓孔，齒輪可能在軸上空轉。</p>
+<p>修正：修復工具並加入扭矩測試。</p>
+<p><strong>Almanac：月球支臂下垂</strong></p>
+<p>原本只檢查幾何間隙，卻忽略支臂受到自重後會產生變形。</p>
+<p>修正：加高並強化支臂，並加入滑動離合器保護齒輪。</p>
+<p><strong>Rogue Moons：列印層紋影響旋轉</strong></p>
+<p>原本的穩定性模擬沒有充分反映 0.2 mm 列印層高所造成的表面階梯，結果使旋轉時間縮短約 60%。</p>
+<p>修正：將層紋納入模擬，重新設計旋轉場地。</p>
+<p>這些案例說明了一個重要觀念：</p>
+<p><strong>幾何正確、數學正確、模擬正確，並不一定代表實際製造及使用結果正確。</strong></p>
+<p>例如 Almanac 的支臂，在 CAD 中與螺絲頭有足夠間隙，但實際上受到自重後可能下垂。</p>
+<p>這就必須把材料剛度、重量及結構變形一起納入設計。</p>
+<h4><strong>8.3 Review、Fix、Recheck 的閉環</strong></h4>
+<p>Bos Toys 的品質控制流程可以表示為：</p>
+<pre><code class="language-plaintext">AI Agent 建立設計
+        |
+        v
+Engineering Checks
+        |
+        v
+Independent Reviewer
+        |
+        v
+發現工程問題？
+   /          \
+  是           否
+  |            |
+  v            v
+Fix Agent     通過審查
+  |
+  v
+修改模型
+  |
+  v
+增加或修改測試
+  |
+  v
+重新執行全部檢查
+  |
+  v
+Reviewer 再次審查
+</code></pre>
+<p>這是一種非常值得應用在其他 AI 工程專案的設計方式。</p>
+<p>它不要求 AI 第一次就完美，而是要求每次修改都有可以追蹤及驗證的結果。</p>
+<h4><strong>九、Bos Toys 的軟體架構：每個玩具都是一個獨立、可重建的工程專案</strong></h4>
+<p>這是 Bos Toys 最有長期價值的設計。</p>
+<p>它不是將所有 CAD 模型、測試程式及列印檔案混在一起，而是採用模組化專案結構。</p>
+<h4><strong>9.1 GitHub Repository 的目錄架構</strong></h4>
+<p>官方專案的主要目錄如下：</p>
+<pre><code class="language-plaintext">bos-toys/
+│
+├── .agents/
+│   └── skills/
+│       └── bos-toy/
+│
+├── tools/
+│
+└── toys/
+    │
+    ├── 01-repeating-disc-launcher/
+    ├── 02-arcade-basketball/
+    ├── 03-flick-catapult/
+    ├── ...
+    ├── 25-extending-grabber/
+    │
+    └── _shared/
+        ├── research/
+        │   ├── handbook.md
+        │   └── category reports
+        │
+        ├── printkit.py
+        ├── renderkit.py
+        ├── toykit.py
+        ├── requirements.txt
+        └── example_build.py
+</code></pre>
+<p>每個玩具都有自己的工程資料夾。</p>
+<h4><strong>9.2 每個玩具的內部結構</strong></h4>
+<p>以 Almanac 天文儀為例：</p>
+<pre><code class="language-plaintext">13-orrery/
+│
+├── README.md
+├── DESIGN.md
+├── REVIEW.md
+├── BRIEF.md
+├── toy.json
+│
+├── src/
+│   ├── build.py
+│   └── sim.py
+│
+├── build/
+│   ├── checks.json
+│   └── motion.json
+│
+├── print/
+│   ├── stl/
+│   ├── orrery-plates.3mf
+│   └── report.md
+│
+└── media/
+    ├── renders
+    ├── animations
+    └── engineering plots
+</code></pre>
+<p>這種結構將產品開發的不同階段清楚分開。</p>
+<table border="1">
+<thead>
+<tr>
+<th>檔案</th>
+<th>功能</th>
+<th>工程意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BRIEF.md</td>
+<td>初始設計需求</td>
+<td>確定產品目標</td>
+</tr>
+<tr>
+<td>DESIGN.md</td>
+<td>設計計算及決策</td>
+<td>保留工程依據</td>
+</tr>
+<tr>
+<td>build.py</td>
+<td>CAD 生成程式</td>
+<td>可重新建立模型</td>
+</tr>
+<tr>
+<td>sim.py</td>
+<td>物理及運動學模型</td>
+<td>模擬真實行為</td>
+</tr>
+<tr>
+<td>checks.json</td>
+<td>工程檢查結果</td>
+<td>驗證設計</td>
+</tr>
+<tr>
+<td>motion.json</td>
+<td>零件運動資料</td>
+<td>動態展示</td>
+</tr>
+<tr>
+<td>REVIEW.md</td>
+<td>獨立審查紀錄</td>
+<td>追蹤問題與修正</td>
+</tr>
+<tr>
+<td>README.md</td>
+<td>組裝及操作說明</td>
+<td>讓使用者製造及使用</td>
+</tr>
+<tr>
+<td>print/report.md</td>
+<td>列印品質報告</td>
+<td>製造前檢查</td>
+</tr>
+<tr>
+<td>3MF</td>
+<td>列印平台專案</td>
+<td>直接進入切片流程</td>
+</tr>
+<tr>
+<td>STL</td>
+<td>個別零件</td>
+<td>通用製造交換</td>
+</tr>
+</tbody>
+</table>
+<p>這個架構有一個非常重要的特性：</p>
+<p><strong>產品的設計歷史、工程計算、測試結果及製造資料，都能夠彼此對應。</strong></p>
+<h4><strong>9.3 為什麼這比單純提供 STL 更有價值？</strong></h4>
+<p>假設有人下載一個 STL，想要把玩具的齒輪直徑增加 20%。</p>
+<p>如果只有 STL，通常必須重新建模，或者使用 Mesh 編輯工具修改。</p>
+<p>但 Bos Toys 提供 Python 參數化建模程式。</p>
+<p>例如官方文件展示 Huck 的參數：</p>
+<pre><code class="language-python">FIT_RUN = 0.20
+FIT_KEY = 0.15
+FIT_AXIAL = 0.40
+</code></pre>
+<p>這些參數分別代表：</p>
+<ul>
+<li>旋轉軸配合間隙。</li>
+<li>軸鍵配合間隙。</li>
+<li>軸向間隙。</li>
+</ul>
+<p>修改參數後重新執行：</p>
+<pre><code class="language-bash">python src/build.py
+</code></pre>
+<p>就能重新建立 CAD 模型、執行檢查並產生運動資料。</p>
+<p>這種方式已經接近真正的程式化產品設計（Programmatic Product Design）。</p>
+<p>它不是只讓使用者下載一個結果，而是讓使用者取得產生這個結果的方法。</p>
+<h4><strong>十、25 種機械玩具：其實是一套完整的機械工程教材</strong></h4>
+<p>Bos Toys 的 25 種玩具不是隨機集合，而是涵蓋許多不同的機械工程原理。</p>
+<p>可以將它們分成七大類。</p>
+<h4><strong>10.1 發射與投射機構（Launch）</strong></h4>
+<p><strong>Huck</strong></p>
+<p>四連桿彈射器。</p>
+<p><strong>Ducat</strong></p>
+<p>配重式投石機。</p>
+<p><strong>Saucerama</strong></p>
+<p>連續圓盤發射器。</p>
+<p><strong>Skyhop</strong></p>
+<p>空氣推進火箭。</p>
+<p>這類玩具可以教授：</p>
+<ul>
+<li>力矩。</li>
+<li>槓桿原理。</li>
+<li>能量轉換。</li>
+<li>彈性勢能。</li>
+<li>發射角度。</li>
+<li>空氣阻力。</li>
+<li>四連桿機構。</li>
+</ul>
+<p>例如彈射器將手指施加的力，透過槓桿機構放大末端速度。</p>
+<h4><strong>10.2 飛行機構（Fly）</strong></h4>
+<p><strong>Fledge</strong></p>
+<p>彈射滑翔機。</p>
+<p><strong>Gyrewing</strong></p>
+<p>旋轉環形滑翔機。</p>
+<p><strong>Whirlseed</strong></p>
+<p>自旋下降直升機。</p>
+<p>涉及：</p>
+<ul>
+<li>升力。</li>
+<li>阻力。</li>
+<li>重心。</li>
+<li>角動量。</li>
+<li>陀螺穩定。</li>
+<li>自動旋轉。</li>
+</ul>
+<p>這些玩具非常適合搭配物理課程。</p>
+<h4><strong>10.3 旋轉與動力機構（Spin）</strong></h4>
+<p><strong>Rogue Moons</strong></p>
+<p>自翻轉陀螺。</p>
+<p><strong>Rondo</strong></p>
+<p>泵式陀螺。</p>
+<p><strong>Moonhop</strong></p>
+<p>3D 活動影像轉盤。</p>
+<p>這類產品可以教學：</p>
+<ul>
+<li>角動量。</li>
+<li>轉動慣量。</li>
+<li>摩擦力。</li>
+<li>離合器。</li>
+<li>棘輪。</li>
+<li>旋轉穩定性。</li>
+<li>視覺暫留及動畫原理。</li>
+</ul>
+<h4><strong>10.4 齒輪與機械傳動（Gears）</strong></h4>
+<p><strong>Almanac</strong></p>
+<p>天文儀。</p>
+<p><strong>Twofold</strong></p>
+<p>差速器。</p>
+<p><strong>Aperta</strong></p>
+<p>光圈機構。</p>
+<p><strong>Longshot</strong></p>
+<p>發條動力賽車。</p>
+<p>這類玩具非常適合教授：</p>
+<ul>
+<li>齒輪比。</li>
+<li>行星齒輪。</li>
+<li>差速器。</li>
+<li>單向離合器。</li>
+<li>齒條與齒輪。</li>
+<li>動力傳遞。</li>
+<li>機械能儲存。</li>
+</ul>
+<p>其中 Twofold 尤其有教育價值。</p>
+<p>它是一個差速器模型，可以讓學生理解為什麼汽車轉彎時，左右輪必須以不同速度旋轉。</p>
+<h4><strong>10.5 連桿與運動機構（Kinetic）</strong></h4>
+<p><strong>Mosey</strong></p>
+<p>六連桿行走恐龍。</p>
+<p><strong>Tancho</strong></p>
+<p>仿生飛鳥翅膀。</p>
+<p><strong>Twistjack</strong></p>
+<p>螺旋式挖土機。</p>
+<p><strong>Pounce</strong></p>
+<p>伸縮式夾取器。</p>
+<p>這類玩具可以教授：</p>
+<ul>
+<li>四連桿。</li>
+<li>六連桿。</li>
+<li>曲柄搖桿。</li>
+<li>螺旋傳動。</li>
+<li>機械夾爪。</li>
+<li>仿生機構。</li>
+<li>連桿軌跡。</li>
+</ul>
+<p>尤其 Tancho 是以真實鶴鳥的翼拍數據作為設計參考，專案表示其翼部外側相對延遲角與 NASA 研究資料的差異控制在 1.8° 以內。</p>
+<p>這是仿生機械設計與 AI 輔助建模結合的例子。</p>
+<h4><strong>10.6 機械繪圖及聲學（Puzzle &amp; Play）</strong></h4>
+<p><strong>Rosework</strong></p>
+<p>齒輪繪圖機。</p>
+<p><strong>Swoop</strong></p>
+<p>可調音滑管口哨。</p>
+<p><strong>Castellan</strong></p>
+<p>十位數字轉盤密碼鎖。</p>
+<p>這類產品可以將數學、聲學、機構與遊戲結合。</p>
+<p>例如 Swoop 的設計需要研究管內空氣柱的共振長度，並透過機械定位機構，讓使用者可以準確選擇不同音高。</p>
+<h4><strong>10.7 其他機械應用</strong></h4>
+<p><strong>Carillon</strong></p>
+<p>彈珠循環機。</p>
+<p><strong>Kittiwake</strong></p>
+<p>橡皮筋動力槳船。</p>
+<p><strong>Tallyhoop</strong></p>
+<p>機械計分籃球遊戲。</p>
+<p>這些產品可以讓學生理解：</p>
+<ul>
+<li>重力位能。</li>
+<li>動能。</li>
+<li>流體阻力。</li>
+<li>棘輪機構。</li>
+<li>橡皮筋儲能。</li>
+<li>機械計數。</li>
+<li>連續運動機構。</li>
+</ul>
+<p>完整 25 種玩具與每個產品的設計檔案，可以在 <a href="https://github.com/wesbos/bos-toys?utm_source=chatgpt.com">GitHub 專案首頁</a> 查閱。</p>
+<h4><strong>十一、Bos Toys 對 AI 工程開發的真正意義</strong></h4>
+<p>這裡開始進入整個專案最值得重視的部分。</p>
+<p>Bos Toys 不應只被視為 25 種玩具的集合，而應該視為一個 AI 驅動的產品工程實驗。</p>
+<p>它展示了 AI Agent 從「產生內容」逐漸走向「完成實體產品開發」的可能性。</p>
+<h4><strong>11.1 從生成圖片進化到生成可製造的產品</strong></h4>
+<p>目前許多生成式 AI 的成果集中在：</p>
+<ul>
+<li>圖片。</li>
+<li>影片。</li>
+<li>文字。</li>
+<li>程式碼。</li>
+<li>3D 外觀模型。</li>
+</ul>
+<p>但真正的產品需要符合更多條件。</p>
+<p>例如一個齒輪：</p>
+<ul>
+<li>外觀必須正確。</li>
+<li>齒形必須正確。</li>
+<li>中心距必須正確。</li>
+<li>齒輪必須能夠嚙合。</li>
+<li>軸孔必須符合公差。</li>
+<li>材料必須能承受負載。</li>
+<li>列印方向必須合理。</li>
+</ul>
+<p>這些條件使得產品開發遠比生成一張圖片困難。</p>
+<p>Bos Toys 的貢獻，在於展示了如何讓 AI 將這些條件轉化為明確的工程計算及檢查。</p>
+<h4><strong>11.2 AI Agent 開始具備工程任務的自主性</strong></h4>
+<p>以前 AI 通常需要人類一步一步指示：</p>
+<p>「畫一個齒輪。」</p>
+<p>「增加一個孔。」</p>
+<p>「建立一個軸。」</p>
+<p>「再建立一個支架。」</p>
+<p>Bos Toys 則讓 Agent 從一段產品需求開始，自己研究、計算、建模、檢查及修正。</p>
+<p>這種模式更接近 Autonomous Engineering（自主工程）。</p>
+<p>當然，這裡的自主性是指在明確工具、規則及任務範圍內完成工作，並不代表 AI 已經能完全獨立承擔產品安全與工程責任。</p>
+<h4><strong>11.3 將工程知識轉換成可執行的規則</strong></h4>
+<p>這可能是最值得其他開發者學習的地方。</p>
+<p>傳統工程知識常常存在於：</p>
+<ul>
+<li>教科書。</li>
+<li>設計手冊。</li>
+<li>工程師經驗。</li>
+<li>CAD 操作習慣。</li>
+<li>製造規範。</li>
+</ul>
+<p>Bos Toys 把這些知識轉成：</p>
+<ul>
+<li>公式。</li>
+<li>Python 函式。</li>
+<li>設計參數。</li>
+<li>測試條件。</li>
+<li>自動化檢查。</li>
+<li>工程報告。</li>
+</ul>
+<p>例如「這個齒輪不能太小」是一種模糊描述。</p>
+<p>但如果轉成：</p>
+<p>\[ z\geq z_{\min} \]</p>
+<p>以及模數、壓力角、齒隙與齒面強度的計算，就變成可以由電腦執行的工程條件。</p>
+<p>這種轉換，是 AI 工程化的重要基礎。</p>
+<h4><strong>11.4 AI 之間可以互相審查</strong></h4>
+<p>這個專案還展示另一個重要概念：</p>
+<p>AI 不應只負責產生答案，也應該有另一個 Agent 負責質疑答案。</p>
+<p>例如：</p>
+<ul>
+<li>設計 Agent：建立齒輪。</li>
+<li>驗證 Agent：重新計算齒輪中心距。</li>
+<li>審查 Agent：檢查是否有干涉。</li>
+<li>修正 Agent：修改 CAD。</li>
+<li>測試 Agent：重新執行檢查。</li>
+</ul>
+<p>這種多 Agent 協作模式，可以降低單一模型的盲點。</p>
+<p>但真正可靠的驗證仍然必須依賴獨立的計算方法、實測數據及適當的工程標準，而不是只讓另一個 AI 再說一次「看起來正確」。</p>
+<h4><strong>十二、對 3D 列印產業的重大影響</strong></h4>
+<p>Bos Toys 也展示了 AI 與桌上型 3D 列印機結合後可能出現的產品開發模式。</p>
+<h4><strong>12.1 從零件製造走向完整機械產品</strong></h4>
+<p>過去很多 3D 列印作品是：</p>
+<ul>
+<li>外殼。</li>
+<li>裝飾品。</li>
+<li>模型。</li>
+<li>展示品。</li>
+<li>簡單支架。</li>
+</ul>
+<p>Bos Toys 則將重點放在具有運動功能的完整產品。</p>
+<p>例如：</p>
+<ul>
+<li>行走恐龍。</li>
+<li>差速器。</li>
+<li>齒輪天文儀。</li>
+<li>機械繪圖機。</li>
+<li>槳船。</li>
+<li>彈珠循環機。</li>
+</ul>
+<p>這意味著桌上型 3D 印表機不再只是製造零件的工具，也可以成為小型機械產品的製造平台。</p>
+<h4><strong>12.2 Print-in-place 的重要性</strong></h4>
+<p>Print-in-place 是將活動零件以適當間隙設計在同一個列印工作中，列印完成後不需要再逐一組裝所有活動關節。</p>
+<p>例如：</p>
+<ul>
+<li>旋轉接頭。</li>
+<li>鉸鏈。</li>
+<li>活動齒輪。</li>
+<li>卡扣。</li>
+<li>彈性結構。</li>
+</ul>
+<p>這可以降低組裝工作量。</p>
+<p>但它對設計的要求更高，必須確保：</p>
+<ol>
+<li>活動零件沒有相互融合。</li>
+<li>間隙足夠。</li>
+<li>零件沒有列印支撐殘留。</li>
+<li>列印後可以順利解除黏結。</li>
+<li>活動結構有足夠的耐久性。</li>
+</ol>
+<p>Bos Toys 的工程手冊特別整理了 Print-in-place 的間隙及設計原則。</p>
+<h4><strong>12.3 個人化製造的可能性</strong></h4>
+<p>假設一個使用者希望製作一台特殊尺寸的挖土機。</p>
+<p>傳統方式可能需要：</p>
+<ol>
+<li>找到類似 CAD 模型。</li>
+<li>下載模型。</li>
+<li>使用 CAD 軟體修改。</li>
+<li>重新調整機構。</li>
+<li>重新輸出 STL。</li>
+<li>重新切片。</li>
+</ol>
+<p>Bos Toys 的參數化架構則讓使用者可以修改設計參數，再由程式重新生成模型。</p>
+<p>例如：</p>
+<pre><code class="language-python">ARM_LENGTH = 120
+BUCKET_WIDTH = 45
+JOINT_CLEARANCE = 0.20
+</code></pre>
+<p>這只是示意參數，實際應以各玩具的設計程式為準。</p>
+<p>未來如果再加入 AI，使用者就可以直接提出：</p>
+<p>「請將挖土機的手臂加長 20%，但保持原本的關節活動範圍。」</p>
+<p>AI 可以調整參數、重建模型，再執行工程檢查。</p>
+<p>這就是從標準化產品走向個人化產品製造的可能方向。</p>
+<h4><strong>十三、對工程教育的意義：讓學生透過實體產品理解物理</strong></h4>
+<p>Bos Toys 對教育的價值，甚至可能比它對一般玩具產業的價值更大。</p>
+<p>因為它把原本分散在不同學科的知識，整合到可以實際操作的機械產品中。</p>
+<h4><strong>13.1 一個玩具就可以連結多個學科</strong></h4>
+<p>例如 Almanac 天文儀：</p>
+<table border="1">
+<thead>
+<tr>
+<th>學科</th>
+<th>涉及知識</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>數學</td>
+<td>比例、齒數、傳動比</td>
+</tr>
+<tr>
+<td>物理</td>
+<td>角速度、旋轉運動</td>
+</tr>
+<tr>
+<td>機械</td>
+<td>齒輪、軸承、支架</td>
+</tr>
+<tr>
+<td>天文</td>
+<td>地球、月球及行星運動</td>
+</tr>
+<tr>
+<td>材料</td>
+<td>PLA、PETG</td>
+</tr>
+<tr>
+<td>製造</td>
+<td>3D 列印及組裝</td>
+</tr>
+<tr>
+<td>資訊</td>
+<td>Python、CAD 自動化</td>
+</tr>
+</tbody>
+</table>
+<p>學生不必只從課本閱讀齒輪比，而可以親手轉動曲柄，觀察行星模型的相對運動。</p>
+<h4><strong>13.2 透過 AI 讓學生進行工程實驗</strong></h4>
+<p>假設學生想知道：</p>
+<p>「如果把齒輪模數從 1.5 改成 2.0，會發生什麼事？」</p>
+<p>AI 可以協助：</p>
+<ol>
+<li>修改齒輪參數。</li>
+<li>重新計算齒輪直徑。</li>
+<li>調整中心距。</li>
+<li>重新建立 CAD。</li>
+<li>檢查齒輪嚙合。</li>
+<li>產生新的列印模型。</li>
+</ol>
+<p>學生可以直接比較兩種設計。</p>
+<p>這比單純背誦齒輪公式更容易理解。</p>
+<h4><strong>13.3 從 STEM 進入 STEAM</strong></h4>
+<p>Bos Toys 也具有藝術與創意教育的價值。</p>
+<p>例如 Rosework：</p>
+<ul>
+<li>數學：極座標曲線。</li>
+<li>機械：齒輪傳動。</li>
+<li>工程：機構設計。</li>
+<li>藝術：圖案創作。</li>
+<li>科技：CAD 與 3D 列印。</li>
+</ul>
+<p>這種整合方式，能讓學生理解科學並不是孤立的學科，而是可以共同創造一個實體作品。</p>
+<h4><strong>十四、如果要自行建立類似 Bos Toys 的 AI 機械設計平台，應該如何實作？</strong></h4>
+<p>這是 Bos Toys 最值得其他開發者複製的部分。</p>
+<p>它的技術不必侷限於玩具，也可以應用於機械零件、教具、家電替換零件、機構原型及小型自動化設備。</p>
+<h4><strong>14.1 建議的整體系統架構</strong></h4>
+<h4><strong>AI Mechanical Product Factory</strong></h4>
+<p><strong>Product Specification Agent</strong></p>
+<p>自然語言需求、產品規格、設計目標</p>
+<p><strong>Research Agent</strong></p>
+<p>材料、機構、公式及專利研究</p>
+<p><strong>Physics Agent</strong></p>
+<p>力學、運動學及物理模擬</p>
+<p><strong>CAD Agent</strong></p>
+<p>Python + SolidCraft CLI / MCP</p>
+<p>參數化零件、組立、關節及動畫</p>
+<p><strong>CAE Agent</strong></p>
+<p>FieldCraft 結構、熱及流體分析</p>
+<p><strong>Print Agent</strong></p>
+<p>網格、方向、公差及切片</p>
+<p><strong>Independent Review Agent</strong></p>
+<p>獨立重新計算、檢查及修正</p>
+<p><strong>Manufacturing Package</strong></p>
+<p>CAD / STEP / STL / 3MF / BOM / Assembly Guide</p>
+<p>這套架構與 Bos Toys 的實際流程非常接近，但進一步加入 FieldCraft 作為 CAE 分析工具。</p>
+<h4><strong>14.2 建議使用的技術</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>系統層級</th>
+<th>建議工具</th>
+<th>工作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI Agent</td>
+<td>Claude / GPT / Local LLM</td>
+<td>需求理解與工作分配</td>
+</tr>
+<tr>
+<td>Agent 協作</td>
+<td>多 Agent Framework</td>
+<td>平行任務及審查</td>
+</tr>
+<tr>
+<td>工具通訊</td>
+<td>MCP</td>
+<td>控制外部工程工具</td>
+</tr>
+<tr>
+<td>CAD</td>
+<td>SolidCraft</td>
+<td>參數化幾何及組立</td>
+</tr>
+<tr>
+<td>CAD 自動化</td>
+<td>Python / Rust</td>
+<td>建模及批次操作</td>
+</tr>
+<tr>
+<td>CAE</td>
+<td>FieldCraft</td>
+<td>結構、熱、流體分析</td>
+</tr>
+<tr>
+<td>幾何檢查</td>
+<td>SolidCraft / FieldCraft</td>
+<td>幾何及網格品質</td>
+</tr>
+<tr>
+<td>列印</td>
+<td>Bambu Studio / OrcaSlicer</td>
+<td>切片及列印準備</td>
+</tr>
+<tr>
+<td>測試</td>
+<td>Python / pytest</td>
+<td>工程自動化測試</td>
+</tr>
+<tr>
+<td>專案管理</td>
+<td>Git</td>
+<td>版本及設計歷史</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>14.3 如何取得 Bos Toys 並重新建置？</strong></h4>
+<p>官方提供了相當完整的重建方式。</p>
+<p>專案需要 Python 3.12，以及已安裝並能從命令列呼叫的 SolidCraft CLI。</p>
+<p>官方文件指出，這套工具鏈是在 macOS 環境使用 SolidCraft 0.65 建置及測試；Windows 使用者需要另外確認 CLI 路徑、字型及切片軟體設定。</p>
+<p>下載：</p>
+<pre><code class="language-bash">git clone https://github.com/wesbos/bos-toys.git
+
+cd bos-toys/toys
+</code></pre>
+<p>建立 Python 環境：</p>
+<pre><code class="language-bash">python3.12 -m venv _shared/.venv
+</code></pre>
+<p>安裝相依套件：</p>
+<pre><code class="language-bash">_shared/.venv/bin/pip install -r _shared/requirements.txt
+</code></pre>
+<p>指定 Python：</p>
+<pre><code class="language-bash">PY=_shared/.venv/bin/python
+</code></pre>
+<p>重新建立 Huck 彈射器：</p>
+<pre><code class="language-bash">$PY 03-flick-catapult/src/build.py
+</code></pre>
+<p>執行列印準備：</p>
+<pre><code class="language-bash">$PY _shared/printkit.py 03-flick-catapult
+</code></pre>
+<p>產生圖片及動畫：</p>
+<pre><code class="language-bash">$PY _shared/renderkit.py 03-flick-catapult
+</code></pre>
+<p>以上是官方文件提供的重建流程。不同玩具可能使用不同參數檔或額外的列印前處理程式。</p>
+<h4><strong>14.4 最值得學習的是 toykit</strong></h4>
+<p>官方還提供共用工具庫：</p>
+<p><code>toys/_shared/toykit.py</code></p>
+<p>它將 SolidCraft 的操作包裝成更容易使用的工程功能。</p>
+<p>包括：</p>
+<ul>
+<li>Sketch。</li>
+<li>齒輪生成。</li>
+<li>Joint 建立。</li>
+<li>碰撞檢查。</li>
+<li>運動動畫。</li>
+</ul>
+<p>官方提供的 <code>example_build.py</code> 是研究如何建立新玩具的重要入口。</p>
+<p><a href="https://github.com/wesbos/bos-toys/blob/main/toys/_shared/example_build.py?utm_source=chatgpt.com">查看 toykit 的建模範例</a></p>
+<p>這個工具庫的意義是：開發者不必每次都從頭撰寫 CAD 建模程式，可以重用既有的機構及幾何功能。</p>
+<h4><strong>十五、Bos Toys 與 SolidCraft、FieldCraft 的結合，可能帶來什麼新突破？</strong></h4>
+<p>這裡值得進一步思考。</p>
+<p>Bos Toys 已經證明：</p>
+<p>AI Agent 可以透過 SolidCraft 自動建立具有機構關係的 CAD 模型，並透過程式進行大量幾何及運動檢查。</p>
+<p>但如果進一步加入 FieldCraft，就可以將設計驗證擴展到材料及物理性能。</p>
+<h4><strong>15.1 三個專案的技術角色</strong></h4>
+<p><strong>SolidCraft</strong></p>
+<p>負責產品幾何、零件、組立及機構設計。</p>
+<p><strong>FieldCraft</strong></p>
+<p>負責結構、熱、動態及流體工程分析。</p>
+<p><strong>Bos Toys</strong></p>
+<p>展示多 Agent 設計、驗證、列印及產品交付流程。</p>
+<p>三者的關係可以理解為：</p>
+<ul>
+<li>SolidCraft：設計產品。</li>
+<li>FieldCraft：驗證產品。</li>
+<li>Bos Toys：展示如何用 AI Agent 將設計及製造串連起來。</li>
+</ul>
+<h4><strong>15.2 以微波爐門開啟機構作為實驗</strong></h4>
+<p>這是一個很適合的實際研究案例。</p>
+<p>假設要設計一個微波爐門開啟機構，包括：</p>
+<ul>
+<li>Door Lever。</li>
+<li>Rotating Shaft。</li>
+<li>Return Spring。</li>
+<li>Door Latch。</li>
+<li>Supporting Bracket。</li>
+</ul>
+<p>可以建立以下工作流程：</p>
+<table border="1">
+<thead>
+<tr>
+<th>階段</th>
+<th>AI 工作</th>
+<th>工程結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>分析 STL 或原始尺寸</td>
+<td>逆向工程資料</td>
+</tr>
+<tr>
+<td>2</td>
+<td>建立參數化 CAD</td>
+<td>SolidCraft 零件</td>
+</tr>
+<tr>
+<td>3</td>
+<td>建立旋轉與連桿關係</td>
+<td>機構組立</td>
+</tr>
+<tr>
+<td>4</td>
+<td>模擬門把操作</td>
+<td>旋轉及位移</td>
+</tr>
+<tr>
+<td>5</td>
+<td>計算槓桿受力</td>
+<td>理論力學結果</td>
+</tr>
+<tr>
+<td>6</td>
+<td>FieldCraft 結構分析</td>
+<td>應力與變形</td>
+</tr>
+<tr>
+<td>7</td>
+<td>比較 PLA、PETG 及其他材料</td>
+<td>材料選擇</td>
+</tr>
+<tr>
+<td>8</td>
+<td>進行列印方向及公差檢查</td>
+<td>製造條件</td>
+</tr>
+<tr>
+<td>9</td>
+<td>產生 STL / 3MF</td>
+<td>實體製造</td>
+</tr>
+<tr>
+<td>10</td>
+<td>實物測試與修正</td>
+<td>最終產品</td>
+</tr>
+</tbody>
+</table>
+<p>其中有一個非常重要的技術問題：</p>
+<p>微波爐門鎖機構涉及安全聯鎖，不能只以一般塑膠零件的結構分析取代原廠安全設計及實際可靠度測試。這個例子適合研究機構及逆向工程，不應直接將未經驗證的列印件用於實際微波爐安全系統。</p>
+<h4><strong>15.3 下一步：讓 AI 進行真正的設計最佳化</strong></h4>
+<p>例如設計一個支架。</p>
+<p>設計參數：</p>
+<p>\[ X=[t,w,h,r] \]</p>
+<p>分別代表：</p>
+<ul>
+<li>\(t\)：厚度。</li>
+<li>\(w\)：寬度。</li>
+<li>\(h\)：肋骨高度。</li>
+<li>\(r\)：圓角半徑。</li>
+</ul>
+<p>希望達到：</p>
+<p>\[ \min_X \; m(X) \]</p>
+<p>並滿足：</p>
+<p>\[ \sigma_{\max}(X)\leq \sigma_{\text{allow}} \]</p>
+<p>\[ \delta_{\max}(X)\leq \delta_{\text{allow}} \]</p>
+<p>AI 可以反覆修改設計，再透過 FieldCraft 計算應力及位移。</p>
+<p>接著比較：</p>
+<table border="1">
+<thead>
+<tr>
+<th>設計</th>
+<th>重量</th>
+<th>最大應力</th>
+<th>最大變形</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>100 g</td>
+<td>需計算</td>
+<td>需計算</td>
+</tr>
+<tr>
+<td>B</td>
+<td>85 g</td>
+<td>需計算</td>
+<td>需計算</td>
+</tr>
+<tr>
+<td>C</td>
+<td>75 g</td>
+<td>需計算</td>
+<td>需計算</td>
+</tr>
+</tbody>
+</table>
+<p>這裡的重量是示意值，其他結果必須實際求解才能填入。</p>
+<p>最後讓最佳化演算法選擇符合條件的設計。</p>
+<p>這才是 AI + CAD + CAE 真正值得期待的發展。</p>
+<h4><strong>十六、Bos Toys 的限制與值得注意的地方</strong></h4>
+<p>目前不能因為這個專案成功展示了 AI Agent 設計 25 種玩具，就認為 AI 已經能完全取代機械工程師。</p>
+<p>仍有幾個重要限制。</p>
+<h4><strong>16.1 模擬通過不等於實物通過</strong></h4>
+<p>目前專案明確說明，大部分玩具尚未完成實體列印測試。</p>
+<p>因此：</p>
+<ul>
+<li>預估飛行距離不等於實際飛行距離。</li>
+<li>預估列印時間不等於所有印表機都會得到相同結果。</li>
+<li>模擬中的齒輪運轉不等於實際長期運轉壽命。</li>
+<li>幾何干涉通過不等於實際裝配一定順利。</li>
+</ul>
+<p>尤其塑膠材料具有各向異性、蠕變、疲勞及環境敏感性。</p>
+<p>這些問題都需要實物測試。</p>
+<h4><strong>16.2 3D 列印材料不能完全依照理想材料模型處理</strong></h4>
+<p>例如 PLA：</p>
+<ul>
+<li>不同廠牌材料性質不同。</li>
+<li>不同列印溫度會影響層間黏著。</li>
+<li>不同列印方向會影響強度。</li>
+<li>長期受力可能產生蠕變。</li>
+<li>高溫環境會降低剛度。</li>
+</ul>
+<p>所以 AI 不能只根據一個固定的彈性模數，就保證所有列印零件都符合設計要求。</p>
+<h4><strong>16.3 AI Agent 可能產生共同盲點</strong></h4>
+<p>如果設計 Agent 與審查 Agent 使用相同的錯誤假設，即使兩者都認為設計正確，也可能同時犯錯。</p>
+<p>因此真正的工程驗證應該包含：</p>
+<ol>
+<li>不同的計算方法。</li>
+<li>獨立的理論解析。</li>
+<li>實際尺寸測量。</li>
+<li>材料試驗。</li>
+<li>實物運動測試。</li>
+<li>長期耐久測試。</li>
+</ol>
+<h4><strong>16.4 安全設計不可忽視</strong></h4>
+<p>Bos Toys 包含彈射器、空氣火箭及旋轉飛行玩具。</p>
+<p>官方已對部分產品設定年齡及使用警告，例如 Whirlseed 和 Gyrewing 的戶外使用與年齡限制，也提醒不得將發射器瞄準人或動物。</p>
+<p>這些規範應該在列印、組裝及使用前仔細閱讀。</p>
+<h4><strong>十七、最終評價：Bos Toys 代表 AI 從數位內容生成跨入實體工程開發</strong></h4>
+<p>Bos Toys 的意義可以歸納為五個重大轉變。</p>
+<table border="1">
+<thead>
+<tr>
+<th>轉變</th>
+<th>過去的方式</th>
+<th>Bos Toys 展示的方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>設計方式</td>
+<td>人工 CAD 操作</td>
+<td>AI Agent 自動建模</td>
+</tr>
+<tr>
+<td>工程計算</td>
+<td>人工計算</td>
+<td>物理模型與程式計算</td>
+</tr>
+<tr>
+<td>品質檢查</td>
+<td>人工逐項檢查</td>
+<td>自動化工程測試</td>
+</tr>
+<tr>
+<td>產品審查</td>
+<td>人類工程師</td>
+<td>獨立 AI Reviewer 輔助</td>
+</tr>
+<tr>
+<td>製造準備</td>
+<td>人工切片</td>
+<td>自動列印檢查與 3MF 生成</td>
+</tr>
+</tbody>
+</table>
+<p>但最重要的並不是它完成了多少個玩具，而是它建立了一種新的工作方法：</p>
+<p><strong>AI 不再只負責提出設計構想，而是必須交付一個可以被檢查、可以被修改、可以被製造，而且有工程證據支持的產品。</strong></p>
+<p>這種思維可能會延伸到：</p>
+<ul>
+<li>機械零件設計。</li>
+<li>家電替換零件。</li>
+<li>機器人機構。</li>
+<li>自動化設備。</li>
+<li>教育機械教具。</li>
+<li>3D 列印產品。</li>
+<li>小型工業設備。</li>
+<li>個人化製造。</li>
+</ul>
+<p>尤其當 SolidCraft 這類參數化 CAD 工具、FieldCraft 這類 CAE 系統，以及多 Agent AI 結合後，將有機會形成一套新的開源工程開發生態系。</p>
+<p><strong>過去：人類使用 CAD 設計零件，再使用 CAE 驗證零件。</strong></p>
+<p><strong>未來：人類定義工程目標，AI Agent 自動設計、模擬、檢查、修正，再由人類審核並透過實物測試確認。</strong></p>
+<p>這才是 Bos Toys 最值得關注的技術意義。</p>
+<nav class="page-navigation" aria-label="Page navigation">
+<div class="previous">&lt;&lt; <a href="MCP.html">Previous: MCP</a></div>
+<div class="next"><a href="FieldCraft.html">Next: FieldCraft</a> &gt;&gt;</div>
+</nav>
+<script>
+(function(){
+  function restorePreNewlines(){
+    var nodes=document.querySelectorAll('pre');
+    for(var i=0;i<nodes.length;i++){
+      var pre=nodes[i], html=pre.innerHTML;
+      if(!html) continue;
+      var fixed=html.replace(/<br\s*\/?\s*(?:\s[^>]*)?>/gi,'\n').replace(/\r\n/g,'\n').replace(/\r/g,'\n');
+      if(fixed!==html) pre.innerHTML=fixed;
+    }
+  }
+  function run(){
+    restorePreNewlines();
+    if(!window.SyntaxHighlighter) return;
+    try{
+      if(SyntaxHighlighter.config){ SyntaxHighlighter.config.bloggerMode=true; SyntaxHighlighter.config.stripBrs=false; }
+      if(typeof SyntaxHighlighter.all==='function') SyntaxHighlighter.all();
+    }catch(e){}
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run,{once:true});
+  else run();
+})();
+</script>
+</div><!-- /tipue_search_content -->
+
+<div class="container">
+  <div class="row pt-3 mx-auto">
+    <p>
+      Copyright &copy;<script>document.write(new Date().getFullYear());</script>
+      All rights reserved |
+      <i class="icon-heart" aria-hidden="true"></i>
+      by <a href="https://colorlib.com" target="_blank">Colorlib</a>
+    </p>
+  </div>
+</div>
+
+</div><!-- /site-wrap -->
+
+<script src="./../static/chimper/js/jquery-migrate-3.0.1.min.js"></script>
+<script src="./../static/chimper/js/jquery-ui.js"></script>
+<script src="./../static/chimper/js/popper.min.js"></script>
+<script src="./../static/chimper/js/bootstrap.min.js"></script>
+<script src="./../static/chimper/js/owl.carousel.min.js"></script>
+<script src="./../static/chimper/js/jquery.stellar.min.js"></script>
+<script src="./../static/chimper/js/jquery.countdown.min.js"></script>
+<script src="./../static/chimper/js/jquery.magnific-popup.min.js"></script>
+<script src="./../static/chimper/js/bootstrap-datepicker.min.js"></script>
+<script src="./../static/chimper/js/aos.js"></script>
+<script src="./../static/chimper/js/main.js"></script>
+<script>
+async function copyShortUrl(id, button) {
+  const url = new URL('s/' + encodeURIComponent(id) + '/', document.baseURI).href;
+  try {
+    await navigator.clipboard.writeText(url);
+    const old = button.textContent;
+    button.textContent = '已複製';
+    setTimeout(() => button.textContent = old || '複製短網址', 1800);
+  } catch (e) {
+    window.prompt('請複製短網址：', url);
+  }
+}
+</script>
+</body>
+</html>

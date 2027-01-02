@@ -153,5 +153,20 @@
     "file": "MCP.html",
     "status": "active",
     "title": "MCP"
+  },
+  "h000039": {
+    "file": "AI.html",
+    "status": "active",
+    "title": "AI"
+  },
+  "h000040": {
+    "file": "Bos-Toys.html",
+    "status": "active",
+    "title": "Bos-Toys"
+  },
+  "h000041": {
+    "file": "FieldCraft.html",
+    "status": "active",
+    "title": "FieldCraft"
   }
 }

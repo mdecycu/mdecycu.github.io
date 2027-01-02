@@ -1,6 +1,2045 @@
 <h1 id="h000035">About</h1>
 <p>Welcome to the Modern Design &amp; Engineering Studio, Taiwan.<br><br>Where Ideas Take Shape.<br><br>從設計構想到實體製作，結合 3D 列印、數位製造與 DIY 精神，探索設計與工程的無限可能。<br></p>
 <p><a href="https://mde.tw">https://mde.tw</a> </p>
+<h2 id="h000039">AI</h2>
+<!-- MathJax Configuration -->
+<p>
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+    },
+    startup: {
+        typeset: true
+    }
+};
+</script>
+</p>
+<!-- MathJax Loader -->
+<p>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+
+</script>
+</p>
+<h4>Anthropic 推出 Claude Opus 5.6 與 Claude 3D Builds：從生成式 AI 邁向智慧工程、自主設計與實體製造</h4>
+<p>一、AI 正在從「回答問題」走向「創造實體世界」</p>
+<p>Anthropic 在 2026 年 12 月 21 日正式推出 Claude Opus 5.6、Claude Sonnet 5.6，以及 Claude 3D Builds。這次產品更新值得關注的地方，不只是大型語言模型（LLM）的推理能力提升，而是 AI 開始更深入地參與軟體開發、工程設計、空間理解、3D 建模、物理模擬，以及實體產品製造。</p>
+<p>其中，Claude Opus 5.6 是新一代高階 AI 模型，主要強化複雜程式設計、資料分析、視覺理解與空間推理；Claude 3D Builds 則是建立在新模型能力之上的 3D 設計功能，讓使用者可以透過自然語言描述產品構想，產生可以進一步修改、模擬、下載及製造的三維模型。</p>
+<p>這代表 AI 的應用模式正在產生重要轉變：</p>
+<ul>
+<li>過去：人類描述問題，AI 提供文字、程式碼或建議。</li>
+<li>現在：人類提出需求，AI 協助完成分析、設計與原型開發。</li>
+<li>未來方向：人類提出產品構想，AI 參與設計、模擬、驗證與實體製造。</li>
+</ul>
+<p>從產業發展角度來看，這項技術可能對工業設計、智慧製造、機械工程、建築、教育、醫療輔具、機器人、物聯網（IoT）及新創企業產生相當深遠的影響。</p>
+<p>以下將從技術架構、產品功能、實際應用案例、產業影響、商業模式及未來發展等角度進行分析。</p>
+<p>二、Claude Opus 5.6：新一代 AI 推理與工程設計能力</p>
+<p>2.1 Opus 5.6 的核心定位</p>
+<p>Claude Opus 5.6 是 Anthropic 在 Claude 模型系列中推出的高階模型。</p>
+<p>根據 Anthropic 官方公告，其主要發展方向包括：</p>
+<ol>
+<li>複雜問題推理能力。</li>
+<li>長篇文件與資料來源分析。</li>
+<li>程式開發與軟體工程。</li>
+<li>視覺理解與空間推理。</li>
+<li>3D 模型設計及模擬。</li>
+<li>前端介面與互動式視覺化。</li>
+<li>多步驟任務執行及成果檢查。</li>
+</ol>
+<p>其中最值得注意的是 Vision（視覺理解）與 Spatial Awareness（空間感知能力）的提升。</p>
+<p>傳統大型語言模型主要透過文字與程式碼理解世界，但實際工程設計並不只是文字問題。例如：</p>
+<ul>
+<li>一個零件是否能放進另一個零件？</li>
+<li>兩個機構之間是否會產生碰撞？</li>
+<li>某個結構受到外力時，是否可能彎曲？</li>
+<li>機械零件組裝後是否具有足夠的活動空間？</li>
+<li>3D 模型的比例是否符合實際尺寸？</li>
+</ul>
+<p>這些問題涉及幾何關係、空間位置、結構與物理條件。</p>
+<p>Opus 5.6 的改進，使 Claude 更有能力參與這類需要多重條件判斷的工作。</p>
+<p>2.2 從程式碼生成進化到完整工程任務</p>
+<p>過去 AI 程式開發工具的典型使用方式，是讓使用者提出需求，再由 AI 產生一段程式碼。</p>
+<p>但是在真實工程專案中，程式碼只是整體工作的一部分。</p>
+<p>一個完整的工程任務通常包括：</p>
+<ul>
+<li>需求分析。</li>
+<li>系統架構設計。</li>
+<li>技術選型。</li>
+<li>模組設計。</li>
+<li>原型開發。</li>
+<li>測試與除錯。</li>
+<li>效能分析。</li>
+<li>文件製作。</li>
+</ul>
+<p>Opus 5.6 的價值在於能夠更完整地參與上述流程。</p>
+<p>Anthropic 官方展示了一項有代表性的測試：要求模型在瀏覽器內建立可以執行 Linux 桌面環境的虛擬電腦。</p>
+<p>在官方測試中，Opus 5.6 在五次嘗試中有三次於 10 分鐘限制內完成可運作的版本；Opus 5.5 則沒有完成。當測試時間增加至 12 小時，兩者都能完成，但 Opus 5.6 的啟動時間明顯較短。</p>
+<p>這個案例的重要性在於，它顯示 AI 不只是能夠產生局部程式碼，而是逐漸具備整合多個軟體元件、建立完整系統並驗證成果的能力。</p>
+<p>2.3 視覺理解與空間推理</p>
+<p>另一個重要突破是 AI 對圖像、空間及操作介面的理解能力。</p>
+<p>Anthropic 公布的測試包含：</p>
+<ul>
+<li>使用滑鼠及鍵盤完成拼圖。</li>
+<li>操作 Blender 建立 3D 動畫場景。</li>
+<li>根據視覺資訊調整物件的位置與方向。</li>
+<li>建立具有光線、材質與動態效果的視覺模擬。</li>
+</ul>
+<p>例如，在拼圖測試中，Opus 5.6 五次都完成任務，耗時約 13 至 17 分鐘；Opus 5.5 則沒有完成任何一次。</p>
+<p>這類能力對工程應用非常重要，因為未來 AI 不一定只能透過 API 或程式碼操作軟體，也可能直接理解並操作既有的設計工具。</p>
+<p>這將使 AI 更容易融入企業既有的 CAD、CAE、CAM、ERP 及其他專業軟體流程。</p>
+<p>2.4 Opus 5.6 的商業與技術定位</p>
+<p>技術能力 | 主要價值 | 可能應用 深度推理 | 處理複雜需求 | 系統架構、工程規劃 程式開發 | 建立完整軟體 | SaaS、企業系統 視覺理解 | 解讀圖像與介面 | 品質檢測、設計分析 空間推理 | 理解物件與幾何關係 | 3D CAD、機械設計 模擬與視覺化 | 呈現設計結果 | 數位孿生、工程模擬 文件分析 | 整理大量資訊 | 研究、法務、商業分析</p>
+<p>值得注意的是，Opus 5.6 雖然可以透過程式碼產生圖像與影片等視覺內容，但 Anthropic 並沒有將它定位為專門訓練的圖像或影片生成模型。其特色在於能夠撰寫程式、建立模擬環境及利用軟體產生視覺成果。</p>
+<p>三、Claude 3D Builds：讓 AI 從數位設計走向實體產品製造</p>
+<p>3.1 Claude 3D Builds 是什麼？</p>
+<p>Claude 3D Builds 是 Anthropic 在 2026 年 12 月 21 日推出的 3D 設計功能，目前處於 Beta 測試階段。</p>
+<p>它最大的特色是：使用者不需要具備傳統 CAD（Computer-Aided Design，電腦輔助設計）專業知識，就可以透過自然語言描述，建立三維物件。</p>
+<p>例如，使用者可以告訴 Claude：</p>
+<ul>
+<li>給出一個可以放在辦公桌上的多功能收納架。</li>
+<li>設計一個可以自動開合的機械式展示盒。</li>
+<li>設計一個具有齒輪傳動結構的玩具。</li>
+<li>設計一個可以安裝 LED 顯示器的壁掛式外殼。</li>
+<li>設計一個適合 3D Printer 製造的機械零件。</li>
+</ul>
+<p>Claude 可以根據描述產生 3D 模型，再透過對話修改尺寸、結構、零件配置及設計細節。</p>
+<p>更重要的是，它並非只產生一張 3D 外觀圖片，而是朝向可以修改、拆解、模擬及輸出的設計模型發展。</p>
+<p>這使它與一般 AI 圖像生成工具有本質上的差異。</p>
+<p>3.2 Claude 3D Builds 的三個核心階段</p>
+<p>Anthropic 將整體流程概括為：</p>
+<p><box border="" radius="xl" padding="{3}" gap="{3}"> <box gap="{1}"> <row align="center" gap="{2}"> <badge color="info">STEP 01</badge> <strong>Design it — 設計</strong> </row> <asyncimage query="3D CAD conceptual product design parametric model workstation" aspectratio="16:9" width="100%"></asyncimage> 使用者輸入文字、照片、草圖或既有 CAD 檔案，並提供尺寸、材料及製造方式。</box></box></p>
+<p>Claude 根據需求建立初始 3D 模型，並允許使用者透過對話或直接標註模型進行修改。</p>
+<p><divider color="subtle"></divider> <box gap="{1}"> <row align="center" gap="{2}"> <badge color="info">STEP 02</badge> <strong>Try it — 模擬與測試</strong> </row> <asyncimage query="3D mechanical product physics simulation stress analysis finite element visualization" aspectratio="16:9" width="100%"></asyncimage> 使用者可以在製造前觀察產品的運動方式，並進行初步物理模擬。</box></p>
+<p>例如：</p>
+<ul>
+<li>測試活動機構是否能正常運作。</li>
+<li>觀察物件受力後的變形情況。</li>
+<li>初步估算零件可能彎曲或斷裂的位置。</li>
+<li>檢視不同零件之間的組裝關係。</li>
+</ul>
+<p><divider color="subtle"></divider> <box gap="{1}"> <row align="center" gap="{2}"> <badge color="success">STEP 03</badge> <strong>Build it — 製造</strong> </row> <asyncimage query="desktop FDM 3D printer printing functional mechanical plastic parts" aspectratio="16:9" width="100%"></asyncimage> Claude 協助整理零件、製造方式及組裝步驟，並提供可下載的設計檔案。</box></p>
+<p>使用者可以進一步透過 3D Printer 製造，或匯入其他 CAD 軟體繼續設計，也可以採用紙板、剪裁模板等方式製作。</p>
+<p>這三個階段的重要性，在於它把傳統產品開發中彼此分離的工作，整合成一個連續的 AI 輔助流程。</p>
+<p>傳統產品開發可能需要：</p>
+<ol>
+<li>工業設計師製作草圖。</li>
+<li>CAD 工程師建立 3D 模型。</li>
+<li>機械工程師進行結構分析。</li>
+<li>工程師建立原型。</li>
+<li>製造部門進行試產。</li>
+<li>設計團隊根據測試結果重新修改。</li>
+</ol>
+<p>Claude 3D Builds 則試圖讓這些步驟可以透過自然語言與互動式設計工具，更快速地完成初步版本。</p>
+<p>3.3 代表性實際展示案例</p>
+<p>Anthropic 公布的案例中，有幾個特別值得注意。</p>
+<p><box gap="{3}"> <row align="start" gap="{3}"> <asyncimage query="3D printed wall mounted LED smart display enclosure exploded view" aspectratio="1:1" maxwidth="116px"></asyncimage> <box flex="1" gap="{1}"> <strong>案例一：壁掛式 LED 智慧資訊顯示器</strong></box></row></box></p>
+<p>Claude 協助設計 LED 顯示器外殼，並呈現拆解後的零件配置與初步受力測試。</p>
+<p><strong>應用價值：</strong> IoT 裝置外殼、智慧家庭產品、資訊顯示終端。</p>
+<p><divider color="subtle"></divider> <row align="start" gap="{3}"> <asyncimage query="3D printed mechanical winged unicorn walking gear toy mechanism" aspectratio="1:1" maxwidth="116px"></asyncimage> <box flex="1" gap="{1}"> <strong>案例二：具有齒輪機構的機械玩具</strong></box></row></p>
+<p>設計一個推動後可以讓腳部行走、翅膀擺動的獨角獸玩具，透過機械齒輪實現動作，不依賴馬達。</p>
+<p><strong>應用價值：</strong> 機構設計、機械教育、玩具開發、創客教育。</p>
+<p><divider color="subtle"></divider> <row align="start" gap="{3}"> <asyncimage query="3D printed custom low bookshelf woodworking product design CAD" aspectratio="1:1" maxwidth="116px"></asyncimage> <box flex="1" gap="{1}"> <strong>案例三：客製化家具</strong></box></row></p>
+<p>使用者提供家具尺寸、使用環境與現有工具，Claude 協助建立書架設計，並整理材料清單與組裝步驟。</p>
+<p><strong>應用價值：</strong> 客製化家具、室內設計、木工、居家裝修。</p>
+<p>以上案例說明，Claude 3D Builds 並不只是面向專業工程師，也希望讓沒有 CAD 經驗的一般使用者參與產品設計。</p>
+<p>3.4 Claude 3D Builds 與傳統 CAD 軟體的差異</p>
+<p>目前市場上已有相當成熟的 CAD 與 3D 建模工具，例如：</p>
+<ul>
+<li><entity value="Autodesk Fusion" category="software" disambig="CAD CAM CAE product design software"></entity>：機械設計、產品開發及製造。</li>
+<li><entity value="SOLIDWORKS" category="software" disambig="Mechanical CAD and engineering software"></entity>：機械工程、參數化設計及工程圖。</li>
+<li><entity value="Blender" category="software" disambig="Open-source 3D modeling and animation software"></entity>：3D 建模、動畫及視覺化。</li>
+</ul>
+<p>Claude 3D Builds 與這些工具的差異如下：</p>
+<table border="1">
+<thead>
+<tr>
+<th><strong>比較項目</strong></th>
+<th><strong>Claude 3D Builds</strong></th>
+<th><strong>傳統 CAD 操作方式</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>操作方式</strong></td>
+<td>自然語言、對話</td>
+<td>專業工具與操作流程</td>
+</tr>
+<tr>
+<td><strong>學習門檻</strong></td>
+<td>較低</td>
+<td>通常較高</td>
+</tr>
+<tr>
+<td><strong>初步模型</strong></td>
+<td>AI 協助生成</td>
+<td>使用者操作建構</td>
+</tr>
+<tr>
+<td><strong>設計修改</strong></td>
+<td>對話式修改</td>
+<td>參數及幾何操作</td>
+</tr>
+<tr>
+<td><strong>物理測試</strong></td>
+<td>初步互動模擬與受力估算</td>
+<td>依軟體與模組提供工程分析</td>
+</tr>
+<tr>
+<td><strong>精密工程</strong></td>
+<td>仍需專業驗證</td>
+<td>專業功能較成熟</td>
+</tr>
+<tr>
+<td><strong>製造流程</strong></td>
+<td>可輸出並接續其他工具</td>
+<td>通常有成熟的 CAD/CAM 整合</td>
+</tr>
+</tbody>
+</table>
+<p>這裡有一個重要觀念：</p>
+<p>Claude 3D Builds 並不代表傳統 CAD 將立即被淘汰，而是有機會成為 CAD 之前的 AI 設計入口。</p>
+<p>例如，使用者先透過 Claude 建立初步設計，再交由 Fusion 或 SOLIDWORKS 進行尺寸、公差、材料、結構與製造驗證。</p>
+<p>這種 AI + CAD 的混合模式，可能比完全依賴 AI 直接進行精密工程設計更具實際可行性。</p>
+<p>四、Opus 5.6 與 Claude 3D Builds 的結合：真正值得關注的技術架構</p>
+<p>這兩項產品如果分開來看，分別是 AI 模型與 3D 設計工具；但如果將它們整合來看，就會發現其真正的戰略意義。</p>
+<p>它們共同形成一個從「理解需求」到「產生數位產品」，再到「實體製造」的技術鏈。</p>
+<p>4.1 AI 驅動的產品開發流程</p>
+<p>可以將整體架構分成六個層次：</p>
+<table border="1">
+<thead>
+<tr>
+<th><strong>層次</strong></th>
+<th><strong>技術功能</strong></th>
+<th><strong>主要工具或能力</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 需求理解</td>
+<td>理解人類的產品構想</td>
+<td>Claude Opus 5.6</td>
+</tr>
+<tr>
+<td>2. 設計生成</td>
+<td>建立三維模型</td>
+<td>Claude 3D Builds</td>
+</tr>
+<tr>
+<td>3. 設計修改</td>
+<td>依需求調整幾何與零件</td>
+<td>AI 對話及互動</td>
+</tr>
+<tr>
+<td>4. 模擬驗證</td>
+<td>初步運動與受力分析</td>
+<td>物理模擬</td>
+</tr>
+<tr>
+<td>5. 工程深化</td>
+<td>精密 CAD、CAE、CAM</td>
+<td>Fusion、SOLIDWORKS 等</td>
+</tr>
+<tr>
+<td>6. 實體製造</td>
+<td>3D 列印及加工</td>
+<td>3D Printer、CNC</td>
+</tr>
+</tbody>
+</table>
+<p>這種架構可以視為一種 AI-assisted Engineering（AI 輔助工程）模式。</p>
+<p>4.2 從生成式 AI 進化到 Generative Engineering</p>
+<p>傳統 Generative AI 主要強調：</p>
+<ul>
+<li>生成文字。</li>
+<li>生成圖片。</li>
+<li>生成影片。</li>
+<li>生成程式碼。</li>
+</ul>
+<p>而 Generative Engineering 更進一步強調：</p>
+<ul>
+<li>生成具有幾何結構的物件。</li>
+<li>生成可以組裝的機構。</li>
+<li>生成具有尺寸條件的零件。</li>
+<li>生成可以模擬的設計。</li>
+<li>生成可以進一步製造的產品。</li>
+</ul>
+<p>這是兩者在產業價值上的重要差異。</p>
+<p>如果 AI 能夠穩定理解產品需求、建立模型、處理尺寸限制並與製造工具整合，那麼產品設計的部分工作將有機會從傳統人工建模轉向 AI 輔助生成。</p>
+<p>不過，真正的工程設計還涉及材料特性、公差、疲勞壽命、熱應力、製程限制與法規驗證，這些工作不能僅依靠模型外觀或初步模擬結果來判定。</p>
+<p>五、Claude Opus 5.6 與 3D Builds 可以應用在哪些產業？</p>
+<p>這是整項技術最值得深入研究的部分。</p>
+<p>其商業價值不只在於讓設計師更快完成 3D 模型，而是可能降低產品開發門檻，讓更多企業、研究機構、教育單位及個人開發者具備自行設計產品的能力。</p>
+<p>以下從十個產業領域分析。</p>
+<p>5.1 智慧製造與工業 4.0</p>
+<p>智慧製造是最具有長期商業價值的應用領域之一。</p>
+<p>傳統製造業面臨的問題包括：</p>
+<ul>
+<li>客製化產品開發成本高。</li>
+<li>工程師需要大量時間建立 3D 模型。</li>
+<li>設備零件修改流程繁瑣。</li>
+<li>中小企業缺乏專業 CAD 人力。</li>
+<li>設計與生產部門之間存在資訊落差。</li>
+</ul>
+<p>導入 Claude 之後，可以發展以下專案。</p>
+<p>專案 A：AI 客製化機械零件設計平台</p>
+<p>使用者輸入零件需求，例如：</p>
+<p>「設計一個用於固定工業感測器的支架，尺寸為 120 × 80 mm，必須可以固定在鋁擠型上，並預留三個螺絲孔。」</p>
+<p>AI 協助完成：</p>
+<ol>
+<li>需求解析。</li>
+<li>3D 模型建立。</li>
+<li>尺寸調整。</li>
+<li>初步組裝檢查。</li>
+<li>輸出製造檔案。</li>
+<li>交由工程師進行正式驗證。</li>
+</ol>
+<p>商業模式可以採用 SaaS 訂閱、單次設計收費或企業授權。</p>
+<p>專案 B：設備維修零件快速重製</p>
+<p>當工廠設備中的塑膠支架或非關鍵外殼損壞時，可以拍攝零件照片、提供測量尺寸，讓 AI 協助建立初步模型，再由工程師完成精確尺寸與材料驗證。</p>
+<p>這對老舊設備維修、停產零件替代及少量客製化生產特別有價值。</p>
+<p>但涉及承重、旋轉、高速運動或高溫環境的零件，必須經過完整工程驗證，不能直接以照片重建結果取代原廠規格。</p>
+<p>5.2 物聯網（IoT）與智慧家庭</p>
+<p>這個領域與 Claude 3D Builds 的應用非常契合。</p>
+<p>IoT 專案通常包含三個部分：</p>
+<ol>
+<li>電子電路與感測器。</li>
+<li>韌體及軟體。</li>
+<li>外殼、支架與實體機構。</li>
+</ol>
+<p>過去，許多軟體工程師能夠完成 ESP32、Arduino 或 Raspberry Pi 的程式設計，卻不一定具有機構設計能力。</p>
+<p>Claude 可以協助把這三個部分串聯起來。</p>
+<p>值得開發的專案：</p>
+<table border="1">
+<thead>
+<tr>
+<th><strong>專案</strong></th>
+<th><strong>技術組合</strong></th>
+<th><strong>商業價值</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>智慧環境監測器</strong></td>
+<td>ESP32、溫濕度感測器、3D 外殼</td>
+<td>家庭及辦公室監測</td>
+</tr>
+<tr>
+<td><strong>智慧能源顯示器</strong></td>
+<td>電力監測、LCD、Wi-Fi</td>
+<td>節能管理</td>
+</tr>
+<tr>
+<td><strong>智慧植物照護設備</strong></td>
+<td>土壤感測、控制器、水泵</td>
+<td>智慧農業</td>
+</tr>
+<tr>
+<td><strong>智慧門禁裝置</strong></td>
+<td>RFID、ESP32、外殼設計</td>
+<td>門禁與安全管理</td>
+</tr>
+<tr>
+<td><strong>智慧空氣品質監測站</strong></td>
+<td>PM2.5、CO₂、環境感測器</td>
+<td>健康建築</td>
+</tr>
+</tbody>
+</table>
+<p>特別值得注意的是，AI 不只可以設計外殼，也可以協助開發整個 IoT 系統的程式、網頁介面、資料庫及雲端儀表板。</p>
+<p>這代表一個小型開發團隊，未來可能利用 AI 更快速地完成過去需要不同專業人員協作的工作。</p>
+<p>5.3 機器人與自動化設備</p>
+<p>機器人設計需要整合：</p>
+<ul>
+<li>機械結構。</li>
+<li>動力系統。</li>
+<li>感測器。</li>
+<li>控制系統。</li>
+<li>軟體與演算法。</li>
+<li>空間及運動學。</li>
+</ul>
+<p>Opus 5.6 在視覺推理、空間理解及程式開發方面的改進，使其具有參與機器人開發流程的潛力。</p>
+<p>可以考慮的專案：</p>
+<p>第一，教育型機器人。</p>
+<p>利用 AI 設計機器人底盤、輪組、感測器支架與外殼，再透過 Arduino 或 Raspberry Pi 控制機器人。</p>
+<p>第二，機械手臂末端夾具。</p>
+<p>根據物品尺寸及抓取需求，設計不同形狀的夾具，並以 3D 列印製作初步原型。</p>
+<p>第三，AGV／AMR 自動搬運車。</p>
+<p>利用 AI 協助設計車體外殼、感測器安裝架、電池固定座與電子設備配置。</p>
+<p>這些應用特別適合大學機器人研究室、工業自動化公司及教育機構。</p>
+<p>必須注意，真正投入工廠使用的機器人，仍需專業的運動學、控制理論、碰撞安全與可靠度測試。</p>
+<p>5.4 建築、室內設計與智慧空間</p>
+<p>建築與室內設計的工作流程，通常涉及平面圖、立面圖、空間配置、家具設計及 3D 視覺化。</p>
+<p>Claude 的自然語言及空間理解能力，可以協助進行初步空間設計與模型建立。</p>
+<p>可能的專案包括：</p>
+<ul>
+<li>客製化家具設計。</li>
+<li>小型住宅空間配置。</li>
+<li>模組化辦公家具。</li>
+<li>商店展示架。</li>
+<li>建築模型。</li>
+<li>室內裝潢零件。</li>
+<li>智慧建築感測器安裝配置。</li>
+</ul>
+<p>例如，使用者可以描述：</p>
+<p>「設計一個適合 5 坪房間使用的模組化工作桌，需要電腦主機空間、雙螢幕支架、抽屜及電線管理結構。」</p>
+<p>AI 可以先建立初步設計，後續再由室內設計師及家具工程師檢查尺寸、動線、材料與承重條件。</p>
+<p>這種模式特別適合中小型室內設計工作室及客製化家具業者。</p>
+<p>5.5 醫療輔具與復健設備</p>
+<p>這是值得重視的社會創新應用。</p>
+<p>許多醫療輔具具有高度個人化需求，例如：</p>
+<ul>
+<li>輔助握持器。</li>
+<li>特殊餐具握把。</li>
+<li>復健訓練器材。</li>
+<li>輪椅配件。</li>
+<li>個人化支撐架。</li>
+<li>教學用人體解剖模型。</li>
+</ul>
+<p>例如，某位使用者因手部活動能力受限，無法正常握住餐具。</p>
+<p>開發團隊可以先測量使用者需求，再利用 AI 協助設計符合手掌形狀的握把，透過 3D 列印製作初步樣品。</p>
+<p>其優點是可以快速進行不同版本測試，降低少量客製化產品的開發成本。</p>
+<p>不過，這類產品若涉及患者身體接觸、負重、關節支撐或醫療用途，必須由相關專業人員評估人體工學、材料安全、感染控制與醫療器材法規。</p>
+<p>5.6 教育、創客及 STEM 教學</p>
+<p>這是最容易快速普及的應用之一。</p>
+<p>傳統工程教育通常把設計、程式及製造分成不同課程。</p>
+<p>例如：</p>
+<ul>
+<li>機械系學習 CAD。</li>
+<li>電機系學習電子電路。</li>
+<li>資訊系學習程式設計。</li>
+<li>工業設計系學習產品外觀。</li>
+</ul>
+<p>AI 可以讓學生以一個完整專案整合不同領域。</p>
+<p>建議的教育專案：</p>
+<table border="1">
+<thead>
+<tr>
+<th><strong>專案</strong></th>
+<th><strong>學習內容</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>自動澆水裝置</strong></td>
+<td>IoT、感測器、機構設計</td>
+</tr>
+<tr>
+<td><strong>太陽能追日系統</strong></td>
+<td>機械結構、控制、能源</td>
+</tr>
+<tr>
+<td><strong>自走車</strong></td>
+<td>機器人、程式、3D 建模</td>
+</tr>
+<tr>
+<td><strong>智慧垃圾分類裝置</strong></td>
+<td>AI 視覺、機構設計</td>
+</tr>
+<tr>
+<td><strong>互動式機械玩具</strong></td>
+<td>齒輪、連桿、3D 列印</td>
+</tr>
+<tr>
+<td><strong>微型智慧農場</strong></td>
+<td>感測、控制、資料分析</td>
+</tr>
+</tbody>
+</table>
+<p>最重要的改變，是學生可以將想法直接轉換成實體原型，而不需要先花費大量時間學習複雜的設計軟體。</p>
+<p>這可能提高學生對工程、科學及創新實作的興趣。</p>
+<p>5.7 電子產品與消費性產品開發</p>
+<p>電子產品開發通常需要工業設計、機構設計、電子工程及韌體開發共同合作。</p>
+<p>Claude 可以協助建立產品開發初期的原型。</p>
+<p>例如：</p>
+<ul>
+<li>智慧手環外殼。</li>
+<li>無線感測器。</li>
+<li>智慧遙控器。</li>
+<li>桌上型電子設備。</li>
+<li>客製化鍵盤外殼。</li>
+<li>電子儀器保護盒。</li>
+<li>小型環境監測裝置。</li>
+</ul>
+<p>如果再結合 Opus 5.6 的程式開發能力，就可以將產品的外觀、電子設備、韌體及操作介面一起規劃。</p>
+<p>對新創公司來說，這有機會降低 MVP（Minimum Viable Product，最小可行產品）的初期開發成本。</p>
+<p>5.8 農業科技與智慧農業</p>
+<p>智慧農業通常需要在戶外環境部署各種感測器與控制設備。</p>
+<p>例如：</p>
+<ul>
+<li>土壤濕度感測器。</li>
+<li>溫濕度監測器。</li>
+<li>自動灌溉系統。</li>
+<li>溫室控制器。</li>
+<li>農業氣象站。</li>
+<li>智慧養殖感測設備。</li>
+</ul>
+<p>這些裝置經常需要客製化外殼及安裝結構。</p>
+<p>Claude 3D Builds 可以協助建立符合安裝位置的外殼與支架，而 Opus 5.6 則可以協助開發資料收集程式、管理系統及資料視覺化介面。</p>
+<p>例如，建立一套「AI 智慧農業環境監控系統」：</p>
+<p><box border="" radius="lg" padding="{3}" gap="{2}"> 
+<title size="lg">智慧農業系統概念架構</title>
+<box background="rgba(45,150,95,0.10)" radius="md" padding="{3}" align="center"> <icon name="sprout" size="2xl" color="success"></icon> <strong>農業現場</strong> <text color="secondary" size="xs">土壤、氣候、作物與灌溉設備</text> </box> <box align="center"> <icon name="arrow-down" color="secondary" size="lg"></icon> </box> <grid columns="{2}" gap="{2}"> <grid-item> <box background="surface-secondary" radius="md" padding="{2}" align="center"> <strong>感測器</strong> <text color="secondary" size="xs">溫度、濕度、土壤水分</text> </box> </grid-item> <grid-item> <box background="surface-secondary" radius="md" padding="{2}" align="center"> <strong>控制設備</strong> <text color="secondary" size="xs">ESP32、水泵、閥門</text> </box> </grid-item> </grid> <box align="center"> <icon name="arrow-down" color="secondary" size="lg"></icon> </box> <box background="rgba(50,120,200,0.10)" radius="md" padding="{3}" align="center"> <strong>AI 分析與雲端管理</strong> <text color="secondary" size="xs">Opus 5.6 協助開發資料分析及控制系統</text> </box> <box align="center"> <icon name="arrow-down" color="secondary" size="lg"></icon> </box> <box background="rgba(45,150,95,0.10)" radius="md" padding="{3}" align="center"> <strong>智慧農業儀表板</strong> <text color="secondary" size="xs">環境監測、異常警示、灌溉管理</text> </box>概念架構示意，非 Anthropic 官方產品架構。</box></p>
+<p>5.9 電商、客製化商品與個人化製造</p>
+<p>這個領域可能產生新的商業模式。</p>
+<p>傳統電商的模式是：</p>
+<p>產品設計 → 生產 → 庫存 → 銷售 → 出貨。</p>
+<p>未來可以發展成：</p>
+<p>客戶描述需求 → AI 建立模型 → 客戶確認 → 3D 列印 → 出貨。</p>
+<p>例如：</p>
+<ul>
+<li>客製化手機支架。</li>
+<li>個人化桌面收納用品。</li>
+<li>客製化家具配件。</li>
+<li>個人化禮品。</li>
+<li>特殊尺寸的生活用品。</li>
+<li>小型機械模型。</li>
+</ul>
+<p>這種模式的優勢在於可以減少大量庫存與前期模具投資，特別適合少量、多樣及高度客製化商品。</p>
+<p>5.10 數位孿生與工業模擬</p>
+<p>數位孿生（Digital Twin）是另一個值得關注的長期發展方向。</p>
+<p>數位孿生是指在數位環境中建立實體設備或系統的對應模型，並結合感測器與即時資料，觀察及分析實際運作狀況。</p>
+<p>Opus 5.6 與 3D Builds 可以在這類專案中協助：</p>
+<ul>
+<li>建立初步設備模型。</li>
+<li>製作設備視覺化介面。</li>
+<li>撰寫資料處理程式。</li>
+<li>建立模擬展示。</li>
+<li>分析設備狀態資料。</li>
+<li>開發操作及監控儀表板。</li>
+</ul>
+<p>不過，3D Builds 目前的互動模擬不能直接等同於完整工業數位孿生。後者還需要感測器資料、設備通訊、物理模型、時間同步及系統驗證。</p>
+<p>六、最值得開發的 10 個具體 AI 專案</p>
+<p>如果從技術可行性、商業價值及實際落地角度來評估，可將以下專案列為值得優先研究的方向。</p>
+<p><text color="secondary" size="xs">以下是根據產品能力提出的應用構想，並非 Anthropic 已發布的現成產品。</text></p>
+<table border="1">
+<thead>
+<tr>
+<th>專案</th>
+<th>核心功能</th>
+<th>技術組合</th>
+<th>發展潛力</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 3D 設計平台</td>
+<td>文字轉 3D 產品</td>
+<td>Opus、3D Builds</td>
+<td>高</td>
+</tr>
+<tr>
+<td>IoT 外殼設計系統</td>
+<td>電子設備外殼自動設計</td>
+<td>ESP32、CAD、3D 列印</td>
+<td>高</td>
+</tr>
+<tr>
+<td>AI 機械零件設計</td>
+<td>客製化機構零件</td>
+<td>CAD、CAE</td>
+<td>高</td>
+</tr>
+<tr>
+<td>智慧農業設備</td>
+<td>感測器及控制裝置</td>
+<td>IoT、AI、3D 列印</td>
+<td>高</td>
+</tr>
+<tr>
+<td>AI 教育機器人</td>
+<td>自走車及機構教學</td>
+<td>Arduino、機器人</td>
+<td>高</td>
+</tr>
+<tr>
+<td>客製化醫療輔具</td>
+<td>個人化輔助裝置</td>
+<td>3D 建模、生物力學</td>
+<td>高</td>
+</tr>
+<tr>
+<td>AI 家具設計</td>
+<td>客製化家具</td>
+<td>3D Builds、木工</td>
+<td>中高</td>
+</tr>
+<tr>
+<td>AI 產品電商</td>
+<td>客製化商品生成</td>
+<td>AI、電商、3D 列印</td>
+<td>高</td>
+</tr>
+<tr>
+<td>工業數位孿生</td>
+<td>設備視覺化及監控</td>
+<td>IoT、3D、資料分析</td>
+<td>高</td>
+</tr>
+<tr>
+<td>AI 產品原型工作室</td>
+<td>快速產品開發服務</td>
+<td>Claude、CAD、3D Printer</td>
+<td>高</td>
+</tr>
+</tbody>
+</table>
+<p>最值得優先發展的三個方向</p>
+<p>第一：AI + IoT + 3D Printing 整合平台</p>
+<p>原因是 IoT 產品通常需要電子、軟體及外殼設計，而 Claude 能夠協助跨領域整合。</p>
+<p>從一個簡單的智慧感測器開始，就能逐步建立產品、雲端服務與商業模式。</p>
+<p>第二：AI 客製化產品設計服務</p>
+<p>這個方向比較容易從小規模開始。</p>
+<p>例如，先提供客製化支架、外殼、收納配件及小型機械零件的設計服務，再逐漸發展成線上平台。</p>
+<p>第三：AI 智慧製造與工程設計平台</p>
+<p>長期商業價值可能最大，但也需要比較多專業工程知識及企業整合能力。</p>
+<p>七、Claude 3D Builds 與 AI + 3D Printer 的商業模式</p>
+<p>如果從創業及商業化角度分析，可以發展五種商業模式。</p>
+<p>7.1 AI 3D 設計代工服務</p>
+<p>客戶提出產品構想，由服務提供者使用 Claude 協助建立初步 3D 模型，再由專業設計人員修正並交付。</p>
+<p>收入來源：</p>
+<ul>
+<li>設計服務費。</li>
+<li>模型修改費。</li>
+<li>專業 CAD 轉檔費。</li>
+<li>工程驗證費。</li>
+</ul>
+<p>7.2 AI + 3D Printing 一站式製造</p>
+<p>這個模式更接近傳統製造服務。</p>
+<p><box border="" radius="lg" padding="{3}" gap="{2}"> 
+<title size="lg">一站式產品開發服務</title>
+<list connector="solid" marker="number" gap="{2}"> <list-item><strong>客戶提出需求</strong></list-item></list></box></p>
+<p>透過網站上傳照片、草圖或文字描述。 <list-item><strong>AI 協助設計</strong></list-item></p>
+<p>Claude 建立初步 3D 模型。 <list-item><strong>工程師確認</strong></list-item></p>
+<p>檢查尺寸、材料及製造可行性。 <list-item><strong>3D 列印</strong></list-item></p>
+<p>製作實體原型。 <list-item><strong>交付與售後</strong></list-item></p>
+<p>提供成品、設計檔案及後續修改服務。</p>
+<p>7.3 AI 產品設計 SaaS</p>
+<p>建立線上平台，讓使用者透過對話生成產品模型。</p>
+<p>例如：</p>
+<ul>
+<li>個人化家具設計。</li>
+<li>智慧設備外殼設計。</li>
+<li>產品展示模型。</li>
+<li>教育用機械模型。</li>
+</ul>
+<p>採用月費、點數或依模型複雜度收費。</p>
+<p>7.4 企業 AI 工程顧問</p>
+<p>針對製造業提供：</p>
+<ul>
+<li>AI 工程流程導入。</li>
+<li>CAD 工作流程整合。</li>
+<li>工程文件自動化。</li>
+<li>原型設計自動化。</li>
+<li>產品資料管理。</li>
+<li>AI 輔助品質管理。</li>
+</ul>
+<p>這類服務不只是提供 AI 工具，而是幫助企業改善整體產品開發流程。</p>
+<p>7.5 教育與創客空間</p>
+<p>結合：</p>
+<ul>
+<li>Claude 訂閱服務。</li>
+<li>3D Printer。</li>
+<li>Arduino、ESP32。</li>
+<li>機器人套件。</li>
+<li>工程實作課程。</li>
+</ul>
+<p>建立 AI Engineering Maker Space，讓學生或創業者可以從構想、設計、模擬到實體製作，完成完整專案。</p>
+<p>這種模式也可以發展成學校、企業及社區創客中心的合作方案。</p>
+<p>八、Claude Opus 5.6 與 Sonnet 5.6：如何選擇？</p>
+<p>Anthropic 這次也推出 Sonnet 5.6，因此企業導入時不一定所有工作都需要使用 Opus。</p>
+<p>兩者的定位有所不同。</p>
+<p>比較項目 | Opus 5.6 | Sonnet 5.6 核心定位 | 高階複雜任務 | 日常與大量工作 複雜推理 | 強 | 良好 程式開發 | 適合複雜系統 | 適合一般開發 視覺推理 | 高 | 有明顯提升 3D 設計 | 適合高複雜度任務 | 適合一般設計任務 工作量 | 高價值複雜任務 | 大量重複任務 API 價格 | 較高 | 較低</p>
+<p>8.1 官方公布的部分 Benchmark</p>
+<p>其中：</p>
+<ul>
+<li>AutomationBench 1.5：63% 對 27%。</li>
+<li>FrontierCode 2.0：57.6% 對 47.3%。</li>
+<li>BenchCAD 2.1：91.4% 對 65.3%。</li>
+<li>RoboDojo Sim：82.2% 對 39.4%。</li>
+</ul>
+<p>這些數據顯示 Opus 5.6 在相關測試中有明顯提升，但需要注意，這些是 Anthropic 公布的測試結果，尤其部分項目採用內部評估環境，不能直接等同於企業導入後的實際生產效益。</p>
+<p>8.2 API 成本與使用策略</p>
+<p>Anthropic 公布的標準 API 定價如下：</p>
+<table border="1">
+<thead>
+<tr>
+<th>模型</th>
+<th>Input</th>
+<th>Output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Opus 5.6</td>
+<td>US$4／百萬 tokens</td>
+<td>US$20／百萬 tokens</td>
+</tr>
+<tr>
+<td>Sonnet 5.6</td>
+<td>US$2／百萬 tokens</td>
+<td>US$10／百萬 tokens</td>
+</tr>
+</tbody>
+</table>
+<p>因此，實務上可以採用混合模型架構：</p>
+<ul>
+<li>Opus 5.6：負責複雜設計、工程分析及重要決策。</li>
+<li>Sonnet 5.6：負責一般程式開發、文件處理、資料整理及大量任務。</li>
+</ul>
+<p>例如，一個 AI 3D 設計平台，可以讓 Sonnet 處理一般使用者需求，而當任務涉及複雜機構或多重設計限制時，再使用 Opus。</p>
+<p>如此可以兼顧品質與成本。</p>
+<p>九、技術限制與企業導入時必須注意的問題</p>
+<p>雖然 Claude Opus 5.6 和 3D Builds 的發展值得期待，但不能因此認為 AI 已經能夠完全取代專業工程師。</p>
+<p>有六項限制需要特別注意。</p>
+<p>9.1 AI 產生的 3D 模型不等於合格的工程設計</p>
+<p>模型可以看起來正確，不代表實際製造後一定能正常運作。</p>
+<p>例如：</p>
+<ul>
+<li>螺絲孔尺寸可能不符合實際加工條件。</li>
+<li>零件間隙可能不足。</li>
+<li>材料可能無法承受預期負荷。</li>
+<li>機構可能發生碰撞。</li>
+<li>3D 列印後可能產生變形。</li>
+</ul>
+<p>因此，AI 產生的模型仍需專業檢查。</p>
+<p>9.2 物理模擬不能代替正式工程驗證</p>
+<p>Claude 3D Builds 提供的互動及受力模擬，有助於早期設計判斷，但不應直接視為經認證的有限元素分析（FEA）。</p>
+<p>正式產品仍應使用適當的工程工具進行：</p>
+<ul>
+<li>結構強度分析。</li>
+<li>材料疲勞分析。</li>
+<li>熱分析。</li>
+<li>動態負載分析。</li>
+<li>公差分析。</li>
+<li>實體測試。</li>
+</ul>
+<p>尤其是醫療器材、建築承重、工業機械及交通工具相關產品，必須採取更嚴格的驗證流程。</p>
+<p>9.3 與既有 CAD 系統的整合</p>
+<p>企業通常已有自己的設計資料庫、CAD 軟體、PLM 系統及製造流程。</p>
+<p>因此，AI 生成模型能否正確輸出企業需要的格式，以及保留可編輯的幾何結構、參數和工程資訊，是商業化的重要關鍵。</p>
+<p>不能只看模型是否可以在畫面上旋轉。</p>
+<p>9.4 尺寸與材料資訊必須可靠</p>
+<p>自然語言容易產生模糊需求。</p>
+<p>例如：</p>
+<p>「設計一個可以承受 20 公斤的支架。」</p>
+<p>這還不足以進行正式設計。</p>
+<p>還需要知道：</p>
+<ul>
+<li>負荷是靜態還是動態？</li>
+<li>固定方式為何？</li>
+<li>材料為何？</li>
+<li>使用環境溫度？</li>
+<li>預期使用壽命？</li>
+<li>安全係數要求？</li>
+</ul>
+<p>AI 必須能夠引導使用者提供必要條件，而不是自行猜測。</p>
+<p>9.5 資料安全與智慧財產權</p>
+<p>企業若將內部設計圖、客戶產品圖或機密工程文件交由 AI 處理，必須先確認：</p>
+<ul>
+<li>資料保存政策。</li>
+<li>存取權限。</li>
+<li>企業資料隔離。</li>
+<li>智慧財產權歸屬。</li>
+<li>外部 API 的使用條款。</li>
+<li>供應鏈及資安風險。</li>
+</ul>
+<p>此外，Anthropic 的 3D Builds 使用政策目前不允許製作武器或受著作權保護的角色。</p>
+<p>9.6 使用量及產品成熟度</p>
+<p>Claude 3D Builds 目前是 Beta 功能，官方公布的初期開放對象為 Pro、Max 和 Ultra 計畫。</p>
+<p>官方也指出，3D Builds 的使用量會計入訂閱方案額度，而且單次設計比一般對話消耗更多資源。</p>
+<p>因此，企業若要大規模部署，還需要評估使用額度、模型生成速度、服務穩定性及成本。</p>
+<p>十、如何實際導入？建議的六個月專案發展路線</p>
+<p>如果企業或研發團隊想要開始導入這套技術，不建議一開始就建立大型 AI 工程平台。</p>
+<p>比較好的方式是先選擇一個具體產品，從原型開發開始。</p>
+<p>以下以「AI 智慧 IoT 設備設計平台」為例。</p>
+<p><box border="" radius="xl" padding="{3}" gap="{3}"> 
+<title size="xl">六個月開發藍圖</title>
+<list connector="solid" marker="number" gap="{3}"> <list-item> <strong>第一個月：需求與技術驗證</strong></list-item></list></box></p>
+<ul>
+<li>研究 Claude Opus 5.6。</li>
+<li>測試 Claude 3D Builds。</li>
+<li>選擇 ESP32 與感測器。</li>
+<li>建立第一個產品需求文件。</li>
+</ul>
+<p><badge color="success">預期成果：完成技術可行性評估</badge> <list-item> <strong>第二個月：3D 外殼設計</strong></list-item></p>
+<ul>
+<li>使用 3D Builds 設計外殼。</li>
+<li>調整尺寸及安裝孔。</li>
+<li>檢查電路板配置。</li>
+<li>匯出模型並進行列印。</li>
+</ul>
+<p><badge color="success">預期成果：完成實體外殼原型</badge> <list-item> <strong>第三個月：IoT 系統開發</strong></list-item></p>
+<ul>
+<li>開發 ESP32 韌體。</li>
+<li>整合溫濕度感測器。</li>
+<li>建立 Wi-Fi 通訊。</li>
+<li>建立資料收集功能。</li>
+</ul>
+<p><badge color="success">預期成果：感測器正常運作</badge> <list-item> <strong>第四個月：AI 與雲端整合</strong></list-item></p>
+<ul>
+<li>建立 AI 資料分析服務。</li>
+<li>開發 Web Dashboard。</li>
+<li>建立資料庫。</li>
+<li>建立異常通知機制。</li>
+</ul>
+<p><badge color="success">預期成果：完成智慧監控系統</badge> <list-item> <strong>第五個月：產品測試</strong></list-item></p>
+<ul>
+<li>測試外殼強度。</li>
+<li>測試散熱與防水需求。</li>
+<li>測試感測器準確度。</li>
+<li>優化外觀與使用介面。</li>
+</ul>
+<p><badge color="success">預期成果：完成可測試產品</badge> <list-item> <strong>第六個月：商業化驗證</strong></list-item></p>
+<ul>
+<li>尋找第一批測試客戶。</li>
+<li>收集使用者意見。</li>
+<li>評估生產成本。</li>
+<li>建立產品售價及商業模式。</li>
+</ul>
+<p><badge color="success">預期成果：完成 MVP 與市場驗證</badge></p>
+<p>建議採用的技術架構</p>
+<table border="1">
+<thead>
+<tr>
+<th>項目</th>
+<th>工具／技術</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>使用者需求與 AI Agent</td>
+<td>Claude Opus 5.6 / Sonnet 5.6</td>
+</tr>
+<tr>
+<td>3D 設計</td>
+<td>Claude 3D Builds</td>
+</tr>
+<tr>
+<td>軟體開發</td>
+<td>Claude Code、Python</td>
+</tr>
+<tr>
+<td>工程驗證</td>
+<td>CAD、CAE</td>
+</tr>
+<tr>
+<td>資料管理</td>
+<td>Database、Cloud</td>
+</tr>
+<tr>
+<td>實體產品</td>
+<td>ESP32、感測器、3D Printer、IoT 設備</td>
+</tr>
+</tbody>
+</table>
+<p><box border="" radius="lg" padding="{3}" gap="{2}"> 
+<title size="lg">AI + IoT + 3D 製造技術架構</title>
+</box></p>
+<p>這套架構的好處是可以逐步擴展，不需要一開始就建立完整製造工廠。</p>
+<p>十一、未來三至五年的產業發展趨勢</p>
+<p>從技術發展的角度來看，Claude Opus 5.6 與 Claude 3D Builds 代表五個重要趨勢。</p>
+<p>11.1 AI 將逐漸成為產品設計入口</p>
+<p>未來一般使用者可能不需要先學習複雜的 CAD 軟體。</p>
+<p>使用者只需要描述：</p>
+<p>「給出一個可以放在廚房牆壁上，能夠固定平板電腦並且可以調整角度的支架。」</p>
+<p>AI 就可以先建立設計，再由使用者調整。</p>
+<p>專業 CAD 軟體仍然重要，但使用者與 CAD 之間可能多出一層 AI 介面。</p>
+<p>11.2 個人化製造可能逐漸普及</p>
+<p>過去工廠需要大量生產才能降低成本。</p>
+<p>但是 3D 列印與 AI 設計結合後，少量、多樣及客製化產品可能更容易獲利。</p>
+<p>未來有機會出現：</p>
+<ul>
+<li>個人化產品設計網站。</li>
+<li>AI 客製化家具平台。</li>
+<li>AI 3D 列印商品市場。</li>
+<li>個人化機械零件服務。</li>
+<li>線上產品原型工作室。</li>
+</ul>
+<p>11.3 AI 將改變工程師的工作方式</p>
+<p>未來工程師的價值可能不再只來自於操作軟體的熟練程度。</p>
+<p>更重要的是：</p>
+<ul>
+<li>是否能正確定義工程需求。</li>
+<li>是否理解材料與物理限制。</li>
+<li>是否能驗證 AI 的設計。</li>
+<li>是否能整合軟體、硬體及製造。</li>
+<li>是否能把技術轉化為商業產品。</li>
+</ul>
+<p>亦即，AI 不一定消除工程專業，而可能提高工程師的工作範圍與產出效率。</p>
+<p>11.4 AI Agent 將從數位世界進入物理世界</p>
+<p>目前 AI Agent 多半用於：</p>
+<ul>
+<li>寫程式。</li>
+<li>處理文件。</li>
+<li>搜尋資料。</li>
+<li>管理工作流程。</li>
+<li>執行企業任務。</li>
+</ul>
+<p>但隨著空間推理、3D 設計及機器人能力提升，未來 AI Agent 可能逐漸參與：</p>
+<ul>
+<li>產品設計。</li>
+<li>設備維護。</li>
+<li>自動化生產。</li>
+<li>機器人控制。</li>
+<li>智慧工廠管理。</li>
+</ul>
+<p>這是一個非常重要的發展方向。</p>
+<p>11.5 AI 與實體製造將形成新的產業生態系</p>
+<p>未來的競爭不會只發生在大型語言模型之間。</p>
+<p>更重要的競爭可能是誰能夠建立完整的 AI Engineering Ecosystem，整合：</p>
+<ol>
+<li>AI 模型。</li>
+<li>3D 設計工具。</li>
+<li>CAD／CAE 系統。</li>
+<li>電子與 IoT 平台。</li>
+<li>機器人與自動化設備。</li>
+<li>3D 列印及 CNC 製造。</li>
+<li>雲端資料與企業管理系統。</li>
+</ol>
+<p>誰能夠把這些環節串聯起來，誰就更有機會掌握下一代智慧製造的商業價值。</p>
+<p>十二、總結：Claude Opus 5.6 與 3D Builds 的真正戰略意義</p>
+<p>從整體技術與產業發展來看，Anthropic 這次推出的產品具有三個層次的意義。</p>
+<p>第一個層次：AI 推理能力的提升。</p>
+<p>Opus 5.6 不只是改善文字生成，而是加強複雜程式開發、視覺理解、空間推理及多步驟工作能力。這使 AI 能夠參與更多過去需要專業技術人員完成的工作。</p>
+<p>第二個層次：AI 開始參與實體產品設計。</p>
+<p>Claude 3D Builds 讓自然語言與 3D 模型產生連結，並嘗試整合設計、模擬與製造流程。</p>
+<p>這可能降低產品原型開發的初期門檻，讓更多非專業 CAD 使用者也能參與產品創新。</p>
+<p>第三個層次：AI 從數位生產力工具轉變為實體產業的輔助引擎。</p>
+<p>這是最重要的長期趨勢。</p>
+<p>當 AI 可以理解產品需求、建立模型、協助開發軟體、分析資料，再與 3D 列印、IoT、機器人及自動化設備整合時，它的應用就不再局限於辦公室或電腦螢幕。</p>
+<p>它開始有機會影響真實世界中的產品、設備與生產方式。</p>
+<p>最終評估:</p>
+<p><box border="" radius="lg" padding="{3}" gap="{3}"> 
+<title size="lg">技術與產業價值評估</title>
+</box></p>
+<p>真正值得關注的不是 Claude 能不能取代設計師，而是未來一個小型團隊，能不能透過 AI 同時完成過去需要軟體工程師、機械工程師、工業設計師及產品開發人員共同完成的初期工作。</p>
+<p>如果這個方向持續成熟，未來企業競爭力將不只是擁有多少工程師或設備，而是能否建立一套有效的 AI 輔助研發、設計、驗證與製造流程。</p>
+<p>對新創企業而言，這是降低產品開發門檻的機會；對傳統製造業而言，這是重新設計研發流程的機會；對教育機構而言，這則是培養跨領域工程人才的重要契機。</p>
+<hr>
+<h4><strong>Anthropic ShapeKit 與 Partdown：AI 驅動的新世代 3D CAD 架構、功能及工程應用</strong></h4>
+<h4><strong>一、Anthropic 為什麼要發展 ShapeKit 與 Partdown？</strong></h4>
+<p>Anthropic 在 2026 年 12 月推出 Claude 3D Builds Beta，展現了一個值得機械設計與 CAD 產業關注的新方向：<strong>讓大型語言模型（LLM）不只是協助工程師操作 CAD，而是直接透過程式化的方式描述、建立、修改及組合三維機械零件。</strong></p>
+<p>這項技術的重要性，不只是讓 AI 可以從文字產生 3D 模型，而是將原本分屬不同領域的三種能力整合起來：</p>
+<ol>
+<li><strong>AI 語意理解與設計推理：</strong> 理解人類對機械結構、尺寸、材料及功能的描述。</li>
+<li><strong>Partdown：</strong> 將設計意圖轉換為可以讀取、修改及重建的文字化零件描述。</li>
+<li><strong>ShapeKit：</strong> 將 Partdown 描述轉換為實際的三維幾何實體。</li>
+</ol>
+<p>這代表 CAD 的設計流程可能逐漸從傳統的「人操作 CAD 軟體建立幾何」，轉變成「人描述設計需求、AI 撰寫設計定義、幾何核心負責精確計算」。</p>
+<p>這裡必須先釐清一點：ShapeKit 與 Partdown 是從 Claude 3D Builds 的技術產物及公開設計檔案中辨識出的名稱。目前可取得的資料，包含第三方對輸出檔案、幾何引擎及執行環境的逆向分析；並沒有完整公開的 Anthropic 官方技術規格。因此，以下會區分已觀察到的功能與尚未獲得官方完整證實的底層實作細節。</p>
+<h4><strong>二、整體技術架構：ShapeKit 與 Partdown 如何合作？</strong></h4>
+<p>首先理解兩者的分工，是掌握這套技術的關鍵。</p>
+<p>傳統 CAD 軟體通常將使用者的操作、幾何建構、尺寸參數、零件歷史及組立關係整合在一個軟體環境中。</p>
+<p>Anthropic 的新架構則採取較明確的分層方式：</p>
+<h4><strong>Claude 3D Builds 技術架構</strong></h4>
+<p><strong>使用者設計需求</strong></p>
+<p>文字、照片、草圖、既有 CAD 檔案</p>
+<p><strong>Claude AI 模型</strong></p>
+<p>理解需求、推理尺寸、選擇幾何特徵、建立零件與組立定義</p>
+<p>設計描述層</p>
+<p><strong>Partdown</strong></p>
+<p>文字化零件、尺寸參數、草圖、特徵及組立關係</p>
+<p>幾何計算層</p>
+<p><strong>ShapeKit</strong></p>
+<p>解析設計定義、建立精確幾何、布林運算及曲面計算</p>
+<p><strong>3D Viewer</strong></p>
+<p>三維視覺化及互動編輯</p>
+<p><strong>Physics / Stress</strong></p>
+<p>運動及受力評估</p>
+<p><strong>Assembly</strong></p>
+<p>零件組立及關節</p>
+<p><strong>Export</strong></p>
+<p>STEP、STL、3MF 等</p>
+<p>這個架構最重要的設計思想是：</p>
+<p><strong>AI 不必親自計算所有三維幾何數學，而是負責產生設計描述，再由專門的幾何引擎執行精確計算。</strong></p>
+<p>這種分工可以降低 LLM 直接生成複雜幾何時常見的錯誤，例如圓孔不圓、曲面不連續、零件互相穿透、尺寸不一致等問題。</p>
+<h4><strong>2.1 傳統 CAD 與新架構的差異</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>傳統 MCAD</th>
+<th>Claude 3D Builds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>設計入口</td>
+<td>CAD 指令及滑鼠操作</td>
+<td>自然語言、圖片及檔案</td>
+</tr>
+<tr>
+<td>設計描述</td>
+<td>軟體內部模型及特徵樹</td>
+<td>Partdown 文字描述</td>
+</tr>
+<tr>
+<td>幾何計算</td>
+<td>CAD 幾何核心</td>
+<td>ShapeKit</td>
+</tr>
+<tr>
+<td>參數修改</td>
+<td>修改尺寸及特徵</td>
+<td>修改命名參數或要求 AI 修改</td>
+</tr>
+<tr>
+<td>零件組立</td>
+<td>Mate、Joint 等</td>
+<td>組立描述及關節定義</td>
+</tr>
+<tr>
+<td>AI 角色</td>
+<td>外掛或輔助工具</td>
+<td>設計流程的主要介面</td>
+</tr>
+<tr>
+<td>輸出</td>
+<td>STEP、IGES、STL 等</td>
+<td>STEP、STL、3MF 等</td>
+</tr>
+</tbody>
+</table>
+<p>必須注意，這並不表示傳統 CAD 沒有參數化設計，也不表示 Claude 已經完整取代傳統 CAD 的草圖約束、特徵歷史、工程圖及製造資訊管理。</p>
+<p>真正的差異在於：設計描述的入口與資料組織方式。</p>
+<h4><strong>三、Partdown：AI 專用的文字化 3D 機械設計語言</strong></h4>
+<p>設計描述層</p>
+<h4><strong>3.1 Partdown 是什麼？</strong></h4>
+<p>Partdown 可以理解為一種專門描述三維機械零件的文字化設計語言（Text-based CAD Description Language）。</p>
+<p>它與一般 Markdown 不同，也不是單純的 3D 模型檔案格式。</p>
+<p>它的主要目的，是用結構化文字描述：</p>
+<ul>
+<li>零件名稱。</li>
+<li>材料及外觀。</li>
+<li>可以調整的尺寸參數。</li>
+<li>二維草圖及其所在平面。</li>
+<li>拉伸、旋轉、切除、鑽孔等幾何特徵。</li>
+<li>不同零件之間的組立關係。</li>
+<li>零件與組立的相關設定。</li>
+</ul>
+<p>這種方式有一個很重要的優點：AI 可以直接閱讀、撰寫及修改設計定義，不必完全依賴滑鼠操作 CAD 軟體。</p>
+<p>根據公開設計檔案的觀察，Partdown 的零件檔案使用 <code>.part</code>，並可以看到 <code>partdown 2</code> 這類版本宣告。相關語法目前主要來自公開檔案分析，而非 Anthropic 發布的正式語言規格。</p>
+<h4><strong>3.2 Partdown 的基本結構</strong></h4>
+<p>以下是一個依據公開觀察到的語法整理的教學示意，並非 Anthropic 官方發布的完整範例：</p>
+<pre class="brush:js;auto-links:false;toolbar:false" contenteditable="false">partdown 2
+
+part "Mounting Plate" {
+
+    material "PLA"
+
+    param width: length = 60 in 40..100
+        "Plate width"
+
+    param thickness: length = 5 in 2..10
+        "Plate thickness"
+
+    param hole_d: length = 4.5 in 3..6
+        "Hole diameter"
+
+    sketch outline on xy {
+        plate = rect(width, 30, corner: 4)
+    }
+
+    base = extrude(outline, thickness)
+
+    screws = hole(
+        base.top,
+        at: grid(
+            center: [0, 0],
+            count: [2, 2],
+            step: [width - 20, 18]
+        ),
+        d: hole_d
+    )
+}</pre>
+<p>這個範例描述一個具有四個螺絲孔的長方形安裝板。</p>
+<p>可以將它拆解成以下幾個部分。</p>
+<table border="1">
+<thead>
+<tr>
+<th>Partdown 語法</th>
+<th>功能</th>
+<th>對應的 CAD 概念</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>part</code></td>
+<td>宣告零件</td>
+<td>Part</td>
+</tr>
+<tr>
+<td><code>material</code></td>
+<td>指定材料</td>
+<td>Material</td>
+</tr>
+<tr>
+<td><code>param</code></td>
+<td>定義可修改參數</td>
+<td>Parameter</td>
+</tr>
+<tr>
+<td><code>sketch</code></td>
+<td>建立二維輪廓</td>
+<td>Sketch</td>
+</tr>
+<tr>
+<td><code>rect</code></td>
+<td>建立矩形</td>
+<td>Rectangle</td>
+</tr>
+<tr>
+<td><code>extrude</code></td>
+<td>將草圖拉伸</td>
+<td>Extrusion</td>
+</tr>
+<tr>
+<td><code>hole</code></td>
+<td>建立孔洞</td>
+<td>Hole</td>
+</tr>
+<tr>
+<td><code>grid</code></td>
+<td>建立規則排列</td>
+<td>Pattern</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>3.3 最重要的設計概念：參數之間的關聯</strong></h4>
+<p>假設安裝板的寬度是 60 mm，左右兩側各有一個螺絲孔。</p>
+<p>一般人使用 CAD 時，可能會先畫出矩形，再畫出四個孔，接著利用尺寸約束或陣列功能定位。</p>
+<p>Partdown 則可以透過數學關係描述：</p>
+<p>\[ X_{\text{hole}}=\frac{W}{2}-10 \]</p>
+<p>其中：</p>
+<ul>
+<li>\(W\)：安裝板寬度。</li>
+<li>10：孔中心距離板邊的距離。</li>
+<li>\(X_{\text{hole}}\)：孔中心相對於中心線的位置。</li>
+</ul>
+<p>當寬度從 60 mm 改成 80 mm，孔的位置就會自動重新計算。</p>
+<p>這正是參數化設計的價值。</p>
+<p>它不是單純把原來的零件放大，而是保留設計者對尺寸之間關係的定義。</p>
+<h4><strong>3.4 Partdown 與傳統 Feature Tree 的差異</strong></h4>
+<p>傳統 MCAD 的 Feature Tree 通常是：</p>
+<pre><code class="language-plaintext">Part
+ ├── Sketch001
+ ├── Pad001
+ ├── Sketch002
+ ├── Pocket001
+ ├── Fillet001
+ └── Hole001
+</code></pre>
+<p>Partdown 則傾向將這些步驟直接以文字表示：</p>
+<pre class="brush:js;auto-links:false;toolbar:false" contenteditable="false">part "Housing" {
+
+    sketch base_profile on xy {
+        outline = rect(80, 50)
+    }
+
+    base = extrude(base_profile, 8)
+
+    sketch hole_profile on base.top {
+        ...
+    }
+
+    holes = hole(...)
+}</pre>
+<p>兩者有相似之處，但不應直接視為完全相同。</p>
+<p>傳統 Feature Tree 通常與 CAD 軟體的拓樸識別、草圖幾何約束、特徵依賴關係及編輯歷史密切整合。</p>
+<p>Partdown 公開案例則顯示，它可以依序描述草圖與幾何特徵，並透過參數及運算式建立關聯；目前沒有足夠證據證明它已具備傳統 MCAD 全套的草圖約束及特徵歷史能力。</p>
+<p>這也是評估它是否能真正取代傳統參數化 CAD 時，必須注意的地方。</p>
+<h4><strong>3.5 Partdown 對 AI 有什麼特別價值？</strong></h4>
+<p>對 LLM 而言，文字化設計比直接操控三維視窗容易許多。</p>
+<p>例如使用者提出：</p>
+<blockquote>
+<p>請將這個支架的長度增加 20 mm，保留兩端螺絲孔與中心孔的相對位置，厚度維持 5 mm。</p>
+</blockquote>
+<p>AI 不必重新從頭建模，而可以：</p>
+<ol>
+<li>找到支架的長度參數。</li>
+<li>修改長度數值。</li>
+<li>檢查相關孔洞的定位公式。</li>
+<li>保留厚度參數。</li>
+<li>重新產生幾何模型。</li>
+<li>檢查修改後的零件。</li>
+</ol>
+<p>這種方式也讓設計檔案更適合：</p>
+<ul>
+<li>Git 版本控制。</li>
+<li>AI 程式碼審查。</li>
+<li>設計差異比較。</li>
+<li>自動化零件生成。</li>
+<li>批次參數修改。</li>
+<li>自動化 CAD 測試。</li>
+</ul>
+<h4><strong>四、ShapeKit：負責建立三維幾何的核心引擎</strong></h4>
+<p>Geometry Kernel</p>
+<h4><strong>4.1 ShapeKit 的定位</strong></h4>
+<p>如果 Partdown 是設計圖說，那麼 ShapeKit 就是負責將圖說轉換成真正三維幾何的數學引擎。</p>
+<p>它不是 AI 模型，也不是單純的 3D Viewer。</p>
+<p>從公開的授權資訊及技術觀察來看，ShapeKit 使用 Rust 開發，並以 WebAssembly（WASM）形式供瀏覽器執行。這項資訊是從第三方對 Claude 3D Builds 附帶檔案的分析取得，而不是 Anthropic 公開的完整技術白皮書。</p>
+<p>其概念流程如下：</p>
+<h4><strong>ShapeKit 幾何處理流程</strong></h4>
+<p><strong>Partdown Source</strong></p>
+<p>文字化零件定義</p>
+<p><strong>Parser / Interpreter</strong></p>
+<p>解析語法、尺寸及幾何指令</p>
+<p><strong>Geometric Operations</strong></p>
+<p>草圖、拉伸、旋轉、切除、布林運算</p>
+<p><strong>3D Solid / Surface</strong></p>
+<p>精確幾何表示及拓樸結構</p>
+<p><strong>B-rep</strong></p>
+<p>幾何及拓樸實體</p>
+<p><strong>Mesh</strong></p>
+<p>三角形顯示模型</p>
+<h4><strong>4.2 為什麼幾何核心如此重要？</strong></h4>
+<p>三維模型並不一定都是相同類型的資料。</p>
+<p>以一個圓柱形零件為例，可以有兩種表示方式。</p>
+<p><strong>第一種：Mesh（三角網格）</strong></p>
+<p>圓柱表面由許多三角形構成。</p>
+<p>例如，一個圓柱可能由數百個甚至數千個三角形拼接而成。</p>
+<p>優點：</p>
+<ul>
+<li>適合顯示。</li>
+<li>適合 3D 列印。</li>
+<li>適合遊戲及即時圖形。</li>
+<li>容易與掃描資料結合。</li>
+</ul>
+<p>缺點：</p>
+<ul>
+<li>圓形是多邊形近似。</li>
+<li>修改孔徑可能需要重新處理網格。</li>
+<li>不容易保留原始設計特徵。</li>
+<li>工業 CAD 的精確幾何操作較不方便。</li>
+</ul>
+<p><strong>第二種：B-rep（Boundary Representation）</strong></p>
+<p>B-rep 是以邊界表示法描述實體。</p>
+<p>它會保存：</p>
+<ul>
+<li>Vertex：頂點。</li>
+<li>Edge：邊。</li>
+<li>Face：面。</li>
+<li>Surface：數學曲面。</li>
+<li>Shell：封閉或開放的表面集合。</li>
+<li>Solid：實體。</li>
+</ul>
+<p>圓柱的側面可以由真正的圓柱數學曲面表示，而不是用三角形近似。</p>
+<p>例如：</p>
+<p>\[ x^2+y^2=r^2 \]</p>
+<p>這個方程式可以直接描述圓柱的橫截面。</p>
+<p>對機械設計而言，B-rep 的價值非常大，因為圓孔、圓柱、圓弧、圓角及複雜曲面都能保留其幾何定義。</p>
+<h4><strong>4.3 ShapeKit 與 WebAssembly 的意義</strong></h4>
+<p>Rust 與 WASM 的結合，是這個架構值得注意的技術選擇。</p>
+<p>Rust 主要負責：</p>
+<ul>
+<li>幾何計算。</li>
+<li>記憶體安全。</li>
+<li>高效能數學運算。</li>
+<li>幾何資料結構管理。</li>
+</ul>
+<p>WebAssembly 則讓這些運算可以在瀏覽器環境執行。</p>
+<p>這樣的架構具有幾個優勢：</p>
+<table border="1">
+<thead>
+<tr>
+<th>優勢</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>跨平台</td>
+<td>不必為 Windows、Linux、macOS 各自重新開發整套幾何核心</td>
+</tr>
+<tr>
+<td>執行效率</td>
+<td>WASM 適合執行大量數學運算</td>
+</tr>
+<tr>
+<td>瀏覽器整合</td>
+<td>可以直接與網頁 3D 編輯器結合</td>
+</tr>
+<tr>
+<td>本機計算</td>
+<td>部分幾何運算不必每次呼叫雲端 AI</td>
+</tr>
+<tr>
+<td>安全性</td>
+<td>Rust 的記憶體安全特性有助於降低部分系統錯誤</td>
+</tr>
+</tbody>
+</table>
+<p>這裡尤其值得注意的是 AI 的計算成本。</p>
+<p>假設使用者連續調整一個支架的寬度 20 次，如果每次都必須呼叫大型語言模型重新生成模型，會產生額外的延遲及模型使用額度消耗。</p>
+<p>若設計定義已經存在，後續尺寸更新可以由本地幾何引擎重新計算。</p>
+<p>因此可以形成：</p>
+<p><strong>AI 負責設計意圖，ShapeKit 負責幾何計算，使用者負責確認結果。</strong></p>
+<p>不過，這不代表整個 3D Builds 系統都能離線運作，也不能將本地幾何運算與雲端 AI 的使用成本混為一談。</p>
+<h4><strong>4.4 ShapeKit 與傳統幾何核心的比較</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>ShapeKit</th>
+<th>Open CASCADE</th>
+<th>CGAL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>技術定位</td>
+<td>AI CAD 幾何引擎</td>
+<td>工業 CAD 幾何核心</td>
+<td>計算幾何函式庫</td>
+</tr>
+<tr>
+<td>語言</td>
+<td>Rust</td>
+<td>C++</td>
+<td>C++</td>
+</tr>
+<tr>
+<td>WASM 整合</td>
+<td>公開案例顯示支援</td>
+<td>可透過特定建置方式整合</td>
+<td>視模組及建置方式而定</td>
+</tr>
+<tr>
+<td>精確曲面</td>
+<td>有公開輸出案例支持</td>
+<td>支援</td>
+<td>依模組而定</td>
+</tr>
+<tr>
+<td>B-rep</td>
+<td>有公開輸出案例支持</td>
+<td>完整支援</td>
+<td>相關幾何結構視模組而定</td>
+</tr>
+<tr>
+<td>主要用途</td>
+<td>Claude 3D Builds</td>
+<td>FreeCAD、工業 CAD</td>
+<td>幾何演算法、研究及工程應用</td>
+</tr>
+<tr>
+<td>公開程度</td>
+<td>未見完整官方規格</td>
+<td>開源</td>
+<td>開源</td>
+</tr>
+</tbody>
+</table>
+<p>要特別強調：ShapeKit 目前不應被認定為已經具備 Open CASCADE 所有成熟的拓樸處理、曲面修復、布林運算及工程應用能力。兩者的功能完整度，不能只根據可以匯出 STEP 便判定相同。</p>
+<h4><strong>五、Partdown 與 ShapeKit 如何處理組立？</strong></h4>
+<p>這部分對機械設計尤其重要。</p>
+<p>傳統 MCAD 大致有兩個主要工作層次：</p>
+<ol>
+<li>Part：個別零件。</li>
+<li>Assembly：將多個零件組合起來。</li>
+</ol>
+<p>例如設計一個簡單的齒輪減速機：</p>
+<ul>
+<li>主動齒輪。</li>
+<li>從動齒輪。</li>
+<li>軸。</li>
+<li>軸承。</li>
+<li>外殼。</li>
+<li>固定螺絲。</li>
+</ul>
+<p>每個零件可以分別建模，再透過 Assembly 加入位置及約束。</p>
+<p>Claude 3D Builds 的公開案例也呈現零件檔案與組立檔案分開的概念。</p>
+<h4><strong>5.1 Part 與 Assembly 的資料分工</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>資料類型</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>.part</code></td>
+<td>描述個別零件</td>
+</tr>
+<tr>
+<td><code>.asm</code></td>
+<td>描述零件之間的組立關係</td>
+</tr>
+<tr>
+<td>Scene JSON</td>
+<td>描述互動場景及相關設定</td>
+</tr>
+</tbody>
+</table>
+<p>這種架構可以讓單一零件被重複使用，不必在每一個組立中重新建立。</p>
+<h4><strong>5.2 Joint：讓零件產生機械運動</strong></h4>
+<p>Assembly 不只是把零件放在一起，更重要的是定義它們之間的運動自由度。</p>
+<p>常見的機械關節包括：</p>
+<table border="1">
+<thead>
+<tr>
+<th>Joint 類型</th>
+<th>中文</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fixed</td>
+<td>固定關節</td>
+<td>零件相對位置不變</td>
+</tr>
+<tr>
+<td>Revolute</td>
+<td>旋轉關節</td>
+<td>允許繞指定軸旋轉</td>
+</tr>
+<tr>
+<td>Prismatic</td>
+<td>移動關節</td>
+<td>允許沿指定方向平移</td>
+</tr>
+<tr>
+<td>Cylindrical</td>
+<td>圓柱關節</td>
+<td>允許旋轉與軸向平移</td>
+</tr>
+<tr>
+<td>Ball</td>
+<td>球形關節</td>
+<td>允許多方向旋轉</td>
+</tr>
+</tbody>
+</table>
+<p>公開的 Partdown 組立案例已觀察到固定關節與旋轉關節等定義。至於完整關節種類及其限制條件，仍應以實際軟體版本為準。</p>
+<p><a href="https://www.google.com/s2/favicons?domain=https://compilecad.com&amp;sz=32">image</a></p>
+<p>CompileCAD+1</p>
+<p>例如：</p>
+<p>一個微波爐的爐門機構，可以將：</p>
+<ul>
+<li>爐體設定為固定零件。</li>
+<li>爐門設定為旋轉零件。</li>
+<li>轉軸設定為旋轉中心。</li>
+<li>彈簧或連桿設定為相關機構。</li>
+</ul>
+<p>如此便可以將原本靜態的三維模型，轉換成具有運動關係的組立。</p>
+<h4><strong>5.3 Try it：互動式物理模擬</strong></h4>
+<p>Claude 3D Builds 的 Try it 功能，讓使用者可以透過互動方式觀察機械零件運動。</p>
+<p>公開案例包括行星齒輪減速機。</p>
+<p>例如：</p>
+<p>假設中央太陽齒輪帶動三個行星齒輪，外側再透過齒圈及行星架形成減速機構。</p>
+<p>使用者可以拖動輸入端，觀察其他齒輪及輸出端的運動。</p>
+<p>但必須區分：</p>
+<ul>
+<li>幾何動畫：讓零件按照預設關係運動。</li>
+<li>運動學：計算零件的位置、速度及加速度。</li>
+<li>動力學：考慮質量、慣性、外力及扭矩。</li>
+<li>真正的機械性能驗證：還要考慮摩擦、材料、製造誤差、接觸應力及疲勞等。</li>
+</ul>
+<p>能夠動起來，不代表它已經通過工程驗證。</p>
+<h4><strong>六、ShapeKit 與 Partdown 的實際應用範圍</strong></h4>
+<p>這套架構最有潛力的地方，是將機械設計與 AI 連接起來。</p>
+<p>以下列出幾種重要的應用方向。</p>
+<h4><strong>6.1 3D 列印與 DIY 機構設計</strong></h4>
+<p>這可能是最直接的應用。</p>
+<p>例如使用者只需要描述：</p>
+<blockquote>
+<p>設計一個可以固定在 40 mm 方管上的支架，具有兩個 M5 螺絲孔，支架厚度 5 mm，外側增加 3 mm 圓角。</p>
+</blockquote>
+<p>AI 可以：</p>
+<ol>
+<li>理解支架的結構。</li>
+<li>建立 Partdown 零件描述。</li>
+<li>使用 ShapeKit 建立三維模型。</li>
+<li>讓使用者調整尺寸。</li>
+<li>輸出 STL 或 3MF。</li>
+<li>交由切片軟體進行 3D 列印。</li>
+</ol>
+<p>這對個人工作室、Maker、學校實驗室及小型製造業非常有幫助。</p>
+<h4><strong>6.2 舊零件逆向工程與替換零件</strong></h4>
+<p>這是很有價值的應用。</p>
+<p>例如某個已停產的家電零件損壞：</p>
+<ol>
+<li>拍攝零件照片。</li>
+<li>量測長度、寬度、高度及孔徑。</li>
+<li>提供原始 STL、OBJ 或其他支援格式。</li>
+<li>要求 AI 建立可修改的設計模型。</li>
+<li>調整尺寸及機構細節。</li>
+<li>輸出可供列印或後續加工的檔案。</li>
+</ol>
+<p>與單純使用圖片生成 3D Mesh 相比，若能轉換成具有明確尺寸與幾何特徵的實體模型，實用性將大幅提高。</p>
+<p>不過，照片本身通常無法確定零件背面、內部結構、配合尺寸及公差，仍須實際量測或掃描。</p>
+<h4><strong>6.3 機械連桿與運動機構</strong></h4>
+<p>例如：</p>
+<ul>
+<li>四連桿機構。</li>
+<li>曲柄滑塊機構。</li>
+<li>凸輪機構。</li>
+<li>齒輪傳動機構。</li>
+<li>彈簧與連桿機構。</li>
+<li>機械式門鎖。</li>
+</ul>
+<p>AI 可以協助建立零件、組立及關節描述，並讓使用者測試基本運動。</p>
+<p>但若需要計算實際機構的碰撞、接觸、疲勞或動態負載，仍須使用適當的工程分析軟體。</p>
+<h4><strong>6.4 教育與機械工程教材</strong></h4>
+<p>這套架構也適合教育用途。</p>
+<p>例如讓學生透過自然語言學習：</p>
+<ul>
+<li>齒輪比。</li>
+<li>軸承安裝。</li>
+<li>機械連桿。</li>
+<li>螺絲及螺帽。</li>
+<li>材料與強度。</li>
+<li>3D 列印。</li>
+<li>三維座標系統。</li>
+</ul>
+<p>教師可以要求學生修改 Partdown 參數，直接觀察模型變化。</p>
+<p>這使得 CAD 教學不必從大量繁瑣的軟體操作開始，而可以先從工程概念與機構設計入門。</p>
+<h4><strong>七、工程分析：材料、受力與強度測試</strong></h4>
+<p>AI CAD 若要從視覺模型走向真正的機械設計，不能只有幾何建模，還必須考慮材料與受力。</p>
+<p>Claude 3D Builds 也提供 Stress Test 類型的分析功能。</p>
+<h4><strong>7.1 基本應力分析</strong></h4>
+<p>例如一個懸臂支架：</p>
+<p>當支架受到外力時，可以利用基本力學公式理解其受力情況。</p>
+<p>拉伸或壓縮的平均應力：</p>
+<p>\[ \sigma=\frac{F}{A} \]</p>
+<p>其中：</p>
+<ul>
+<li>\(\sigma\)：應力。</li>
+<li>\(F\)：施加的力量。</li>
+<li>\(A\)：受力截面積。</li>
+</ul>
+<p>若是懸臂梁，末端受到集中力 \(F\)，最大彎矩為：</p>
+<p>\[ M_{\max}=FL \]</p>
+<p>矩形截面梁的最大彎曲應力：</p>
+<p>\[ \sigma_{\max}=\frac{Mc}{I} \]</p>
+<p>這些公式可以用來理解零件厚度、長度及材料對強度的影響。</p>
+<h4><strong>7.2 有限元素分析（FEA）</strong></h4>
+<p>對複雜零件，單純使用基本公式可能不夠。</p>
+<p>FEA（Finite Element Analysis）會將零件切分成許多小型元素，再利用數值方法估算各位置的應力及變形。</p>
+<p>基本流程：</p>
+<ol>
+<li>建立幾何模型。</li>
+<li>指定材料。</li>
+<li>設定固定位置。</li>
+<li>設定外力。</li>
+<li>建立有限元素網格。</li>
+<li>計算位移及應力。</li>
+<li>檢查結果。</li>
+</ol>
+<p>不過，Claude 3D Builds 的受力測試應視為初步估算工具，而非成熟的工業級 CAE 分析系統。</p>
+<p>公開技術分析指出，其應力分析偏向單一零件的線性靜態分析，並不完整涵蓋組立接觸、衝擊、疲勞、焊接接頭及複雜材料行為。Anthropic 也提醒，測試結果通過並不代表實際零件一定不會損壞。</p>
+<h4><strong>7.3 真正工程應用仍需要哪些驗證？</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>驗證項目</th>
+<th>重要性</th>
+<th>ShapeKit / 3D Builds 的定位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>幾何正確性</td>
+<td>非常高</td>
+<td>幾何建立及檢查</td>
+</tr>
+<tr>
+<td>材料選擇</td>
+<td>非常高</td>
+<td>可提供材料描述</td>
+</tr>
+<tr>
+<td>靜態應力</td>
+<td>高</td>
+<td>初步估算</td>
+</tr>
+<tr>
+<td>動態負載</td>
+<td>高</td>
+<td>不能只依賴基本互動模擬</td>
+</tr>
+<tr>
+<td>疲勞壽命</td>
+<td>高</td>
+<td>需專業分析</td>
+</tr>
+<tr>
+<td>接觸應力</td>
+<td>高</td>
+<td>需進一步驗證</td>
+</tr>
+<tr>
+<td>尺寸公差</td>
+<td>非常高</td>
+<td>需工程圖及量測</td>
+</tr>
+<tr>
+<td>製造可行性</td>
+<td>非常高</td>
+<td>需製程及實際加工驗證</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>八、輸出格式與其他 CAD 軟體的整合</strong></h4>
+<p>ShapeKit 與 Partdown 的另一個重要價值，是可以將 AI 產生的設計轉換成其他 CAD 及製造軟體可以使用的格式。</p>
+<h4><strong>8.1 常見輸出格式</strong></h4>
+<h4><strong>STEP</strong></h4>
+<p><strong>.STEP / .STP</strong></p>
+<p>工業 CAD 交換格式</p>
+<p>保留精確幾何實體，適合後續機械設計、CNC 加工及其他 CAD 軟體。</p>
+<h4><strong>STL</strong></h4>
+<p><strong>.STL</strong></p>
+<p>三角網格格式</p>
+<p>適合 3D 列印及一般網格處理。</p>
+<h4><strong>3MF</strong></h4>
+<p><strong>.3MF</strong></p>
+<p>3D 列印資料格式</p>
+<p>可以攜帶比 STL 更多的列印相關資訊。</p>
+<h4><strong>OBJ</strong></h4>
+<p><strong>.OBJ</strong></p>
+<p>三維模型交換格式</p>
+<p>適合視覺化及網格模型處理。</p>
+<p>其中最值得注意的是 STEP。</p>
+<p>STEP 可以把 ShapeKit 所建立的精確幾何傳遞給其他 CAD 系統。</p>
+<p>但是：</p>
+<p><strong>STEP 不等於 Partdown。</strong></p>
+<p>假設原始設計是：</p>
+<pre><code class="language-plaintext">width = 60
+thickness = 5
+hole_diameter = 4.5
+</code></pre>
+<p>經過 STEP 匯出後，其他 CAD 軟體通常可以取得幾何形狀，但不一定能取得原始的參數公式、草圖及特徵歷史。</p>
+<p>也就是說：</p>
+<table border="1">
+<thead>
+<tr>
+<th>功能</th>
+<th>Partdown 原始設計</th>
+<th>STEP 匯出</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>零件幾何</td>
+<td>有</td>
+<td>有</td>
+</tr>
+<tr>
+<td>命名尺寸參數</td>
+<td>有</td>
+<td>通常不保留</td>
+</tr>
+<tr>
+<td>尺寸間數學關係</td>
+<td>有</td>
+<td>通常不保留</td>
+</tr>
+<tr>
+<td>原始建模特徵</td>
+<td>有相關描述</td>
+<td>通常不保留</td>
+</tr>
+<tr>
+<td>CAD 曲面</td>
+<td>依幾何定義</td>
+<td>可保留</td>
+</tr>
+<tr>
+<td>Assembly</td>
+<td>可透過組立描述</td>
+<td>視匯出方式及格式而定</td>
+</tr>
+<tr>
+<td>設計歷史</td>
+<td>文字定義可保存</td>
+<td>通常不保留</td>
+</tr>
+</tbody>
+</table>
+<p>這個問題是 AI CAD 與傳統 MCAD 互通時的重要課題。</p>
+<p><a href="https://www.google.com/s2/favicons?domain=https://compilecad.com&amp;sz=32">image</a></p>
+<p>CompileCAD+1</p>
+<h4><strong>九、與 SolidWorks、Fusion、FreeCAD 及 Solidcraft 的技術比較</strong></h4>
+<p>這是理解 ShapeKit 與 Partdown 未來定位時，非常值得研究的一個部分。</p>
+<h4><strong>9.1 傳統 MCAD 的設計哲學</strong></h4>
+<p>以 SolidWorks、Fusion 360、FreeCAD 等為例，通常採用：</p>
+<ul>
+<li>零件建模。</li>
+<li>參數化草圖。</li>
+<li>特徵歷史。</li>
+<li>零件組立。</li>
+<li>工程圖。</li>
+<li>材料及製造資訊。</li>
+<li>CAE 分析。</li>
+</ul>
+<p>這套架構已經發展多年，最大的優勢是工程流程成熟。</p>
+<p>工程師可以從零件、組立、工程圖一路走到加工製造。</p>
+<h4><strong>9.2 ShapeKit / Partdown 的設計哲學</strong></h4>
+<p>Anthropic 的架構更偏向：</p>
+<ul>
+<li>以 AI 理解設計需求。</li>
+<li>以文字定義幾何。</li>
+<li>以參數關聯控制尺寸。</li>
+<li>以獨立幾何核心建立實體。</li>
+<li>以互動場景呈現運動。</li>
+<li>以標準格式輸出。</li>
+</ul>
+<p>兩者的差異不只是功能多少，而是使用者與 CAD 系統的互動方式。</p>
+<h4><strong>9.3 完整比較表</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>技術項目</th>
+<th>SolidWorks</th>
+<th>Fusion 360</th>
+<th>FreeCAD</th>
+<th>ShapeKit / Partdown</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>文字化建模</td>
+<td>非主要方式</td>
+<td>非主要方式</td>
+<td>可透過程式 API</td>
+<td>核心設計方式之一</td>
+</tr>
+<tr>
+<td>自然語言設計</td>
+<td>需外部 AI 整合</td>
+<td>需外部 AI 整合</td>
+<td>可整合 AI</td>
+<td>Claude 原生工作流程</td>
+</tr>
+<tr>
+<td>參數化建模</td>
+<td>成熟</td>
+<td>成熟</td>
+<td>成熟</td>
+<td>已觀察到命名參數及公式</td>
+</tr>
+<tr>
+<td>草圖約束</td>
+<td>完整</td>
+<td>完整</td>
+<td>完整</td>
+<td>完整程度未證實</td>
+</tr>
+<tr>
+<td>Feature Tree</td>
+<td>完整</td>
+<td>Timeline</td>
+<td>完整</td>
+<td>與傳統特徵歷史不同</td>
+</tr>
+<tr>
+<td>Assembly</td>
+<td>成熟</td>
+<td>成熟</td>
+<td>支援</td>
+<td>有組立及關節描述</td>
+</tr>
+<tr>
+<td>B-rep</td>
+<td>支援</td>
+<td>支援</td>
+<td>Open CASCADE</td>
+<td>有公開案例</td>
+</tr>
+<tr>
+<td>WASM 執行</td>
+<td>非主要架構</td>
+<td>非主要架構</td>
+<td>非主要架構</td>
+<td>已觀察到</td>
+</tr>
+<tr>
+<td>工程圖</td>
+<td>完整</td>
+<td>完整</td>
+<td>支援</td>
+<td>能力未證實完整</td>
+</tr>
+<tr>
+<td>FEA</td>
+<td>需相應工具</td>
+<td>有相關工具</td>
+<td>可整合分析工具</td>
+<td>初步應力測試</td>
+</tr>
+<tr>
+<td>3D 列印</td>
+<td>支援</td>
+<td>支援</td>
+<td>支援</td>
+<td>支援輸出</td>
+</tr>
+<tr>
+<td>AI 自動設計</td>
+<td>可透過外部整合</td>
+<td>可透過外部整合</td>
+<td>可透過 API 整合</td>
+<td>核心應用方向</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>9.4 與 Solidcraft 的關係：值得注意的 AI-CAD 發展方向</strong></h4>
+<p>這裡特別值得討論的是 Solidcraft。</p>
+<p>你先前使用 Solidcraft CLI，以 JSON 描述建立零件，並且進行旋轉、鏡射、座標移動及 STL 等模型處理。</p>
+<p>這其實已經具備 AI-CAD 很重要的基礎：<strong>將幾何建模工作轉換成機器可以產生及執行的結構化指令。</strong></p>
+<p>從架構觀點，可以將兩種設計模式對照：</p>
+<table border="1">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>Solidcraft CLI 工作模式</th>
+<th>Partdown 工作模式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>設計輸入</td>
+<td>JSON 指令</td>
+<td>文字化設計語言</td>
+</tr>
+<tr>
+<td>AI 整合</td>
+<td>可由外部 AI 產生 JSON</td>
+<td>Claude 直接產生設計描述</td>
+</tr>
+<tr>
+<td>幾何建立</td>
+<td>CLI 執行建模指令</td>
+<td>ShapeKit 計算幾何</td>
+</tr>
+<tr>
+<td>尺寸修改</td>
+<td>修改 JSON 參數或指令</td>
+<td>修改命名參數</td>
+</tr>
+<tr>
+<td>零件生成</td>
+<td>CLI 建立</td>
+<td>Partdown 定義</td>
+</tr>
+<tr>
+<td>後續交換</td>
+<td>依 CLI 支援格式</td>
+<td>STEP、STL、3MF 等</td>
+</tr>
+</tbody>
+</table>
+<p>這並不是說兩者的內部幾何核心或功能相同，而是它們具有相近的設計理念：讓 AI 可以透過結構化資料驅動 CAD。</p>
+<p>在此最有價值的不是直接將 Solidcraft 換成 ShapeKit，而是思考如何讓兩者互相補足。</p>
+<p>例如：</p>
+<h4><strong>AI × Solidcraft × Partdown 的可能整合架構</strong></h4>
+<p><strong>Claude / GPT / Local AI</strong></p>
+<p>理解需求、產生設計方案、修改參數</p>
+<p><strong>Partdown Adapter</strong></p>
+<p>讀取 Partdown 並轉換設計資料</p>
+<p><strong>JSON Adapter</strong></p>
+<p>產生 Solidcraft CLI JSON</p>
+<p><strong>CAD Geometry Engine</strong></p>
+<p>幾何建立、布林運算、鏡射、旋轉及轉換</p>
+<p><strong>STEP / STL / 3MF</strong></p>
+<p>跨 CAD 軟體與製造流程</p>
+<p>如果能夠建立一個可靠的 Partdown-to-JSON 轉換器，AI 就有機會利用不同 CAD 引擎的優勢。</p>
+<p>但必須注意，不能假設 Partdown 的每一種幾何操作都能一對一對應 Solidcraft JSON 指令；還需要處理幾何運算差異、拓樸識別、參數相依性及單位轉換。</p>
+<h4><strong>十、未來最重要的發展：AI Agent 能否直接成為機械設計工程師？</strong></h4>
+<p>ShapeKit 與 Partdown 的出現，可以進一步思考一個問題：</p>
+<p>如果 AI 不只是產生零件，而是能夠理解整個機械系統，是否可以讓 AI 自動完成從設計到製造的流程？</p>
+<p>至少有五個值得關注的方向。</p>
+<h4><strong>10.1 自然語言直接產生參數化機械零件</strong></h4>
+<p>例如：</p>
+<blockquote>
+<p>設計一個 Panasonic 微波爐的爐門開啟機構，包含旋轉軸、操作槓桿、復位彈簧及門鎖連桿，並保留各零件獨立修改的能力。</p>
+</blockquote>
+<p>AI 可以將需求拆解成：</p>
+<ol>
+<li>機構功能分析。</li>
+<li>零件清單。</li>
+<li>各零件尺寸。</li>
+<li>幾何模型。</li>
+<li>Assembly。</li>
+<li>Joint。</li>
+<li>動作模擬。</li>
+</ol>
+<p>接著再讓工程師確認尺寸及機構可行性。</p>
+<h4><strong>10.2 AI 自動逆向工程</strong></h4>
+<p>未來可以將照片、掃描資料、STL、3MF、STEP 交給 AI。</p>
+<p>AI 自動辨識：</p>
+<ul>
+<li>圓柱。</li>
+<li>圓孔。</li>
+<li>齒輪。</li>
+<li>槽孔。</li>
+<li>螺紋。</li>
+<li>旋轉中心。</li>
+<li>對稱面。</li>
+<li>裝配位置。</li>
+</ul>
+<p>再將原本只有網格的模型，轉換成具有參數的設計模型。</p>
+<p>這將是非常重要的技術突破。</p>
+<p>因為目前許多 3D 掃描資料只有 Mesh，無法直接像原生 CAD 零件一樣修改。</p>
+<h4><strong>10.3 AI 自動機構設計與最佳化</strong></h4>
+<p>例如設計一個支架，AI 可以自動產生不同方案：</p>
+<ul>
+<li>方案 A：重量最輕。</li>
+<li>方案 B：成本最低。</li>
+<li>方案 C：強度最高。</li>
+<li>方案 D：最容易 3D 列印。</li>
+</ul>
+<p>再透過幾何、材料及工程分析比較。</p>
+<p>這將逐漸接近 Generative Design（生成式設計）的概念。</p>
+<h4><strong>10.4 MCP 與 CAD Agent 整合</strong></h4>
+<p>這一點尤其重要。</p>
+<p>如果 CAD 軟體提供 MCP（Model Context Protocol）工具，AI 就可以透過標準化工具介面執行：</p>
+<pre><code class="language-plaintext">AI Agent
+   |
+   v
+MCP Client
+   |
+   v
+CAD MCP Server
+   |
+   +-- create_part
+   |
+   +-- modify_parameter
+   |
+   +-- create_assembly
+   |
+   +-- apply_joint
+   |
+   +-- export_step
+   |
+   v
+CAD Geometry Engine
+</code></pre>
+<p>如此一來，AI 不只是回答「如何畫一個齒輪」，而是可以實際要求 CAD 系統建立齒輪、修改齒數、建立齒輪組立，再輸出 STEP。</p>
+<p>ShapeKit 與 Partdown 的架構，提供了一個值得參考的技術方向：將 AI 的設計意圖與幾何引擎分離。</p>
+<h4><strong>10.5 從 CAD 走向 Digital Twin</strong></h4>
+<p>如果未來將 CAD、感測器、控制系統及物理模擬整合：</p>
+<ul>
+<li>CAD 提供幾何。</li>
+<li>Partdown 提供設計參數。</li>
+<li>ShapeKit 提供幾何計算。</li>
+<li>Physics Engine 提供運動模擬。</li>
+<li>IoT 提供即時感測資料。</li>
+<li>AI Agent 負責分析與控制。</li>
+</ul>
+<p>就可以逐步建立機械設備的 Digital Twin（數位孿生）。</p>
+<p>例如，一個自動澆水設備可以讓 AI 同時理解：</p>
+<ul>
+<li>水箱容量。</li>
+<li>水泵尺寸。</li>
+<li>管路配置。</li>
+<li>閥門機構。</li>
+<li>馬達轉速。</li>
+<li>感測器數值。</li>
+<li>實際耗水量。</li>
+</ul>
+<p>這就不再只是 3D 建模，而是整個產品的數位化工程系統。</p>
+<h4><strong>十一、目前技術的限制與值得注意的問題</strong></h4>
+<p>雖然這套架構相當有發展潛力，但仍有幾個問題不能忽略。</p>
+<table border="1">
+<thead>
+<tr>
+<th>問題</th>
+<th>技術原因</th>
+<th>未來需要的改善</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Partdown 規格未完整公開</td>
+<td>缺乏正式語言規格</td>
+<td>公開完整語法及 API</td>
+</tr>
+<tr>
+<td>幾何複雜度</td>
+<td>特殊曲面及拓樸操作困難</td>
+<td>增加幾何演算法</td>
+</tr>
+<tr>
+<td>草圖約束</td>
+<td>傳統參數 CAD 的重要能力</td>
+<td>完整約束求解器</td>
+</tr>
+<tr>
+<td>特徵歷史</td>
+<td>影響後續修改及設計管理</td>
+<td>完整特徵依賴管理</td>
+</tr>
+<tr>
+<td>組立分析</td>
+<td>需要處理接觸及自由度</td>
+<td>更成熟的機構求解器</td>
+</tr>
+<tr>
+<td>工程驗證</td>
+<td>AI 生成不代表設計安全</td>
+<td>專業 CAE 及實物測試</td>
+</tr>
+<tr>
+<td>跨平台相容性</td>
+<td>不同 CAD 幾何核心有差異</td>
+<td>建立可靠交換標準</td>
+</tr>
+<tr>
+<td>長期維護</td>
+<td>AI 可能改寫原有設計</td>
+<td>版本控制及可重現建模</td>
+</tr>
+</tbody>
+</table>
+<p>另外，公開的逆向分析還指出，Partdown 的文字定義與 STEP 匯出結果之間，存在設計語意流失的問題。對於需要正式工程公差、基準及製造資訊的產品，不能只依賴幾何交換格式。</p>
+<h4><strong>十二、總結：ShapeKit 與 Partdown 真正帶來的技術意義</strong></h4>
+<p>Anthropic 這次發展的價值，不應只用「AI 可以畫 3D 模型」來理解。</p>
+<p>真正值得注意的是，它開始把機械設計拆解成三個可以分別處理的問題：</p>
+<table border="1">
+<thead>
+<tr>
+<th>層次</th>
+<th>技術</th>
+<th>核心任務</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>智慧層</td>
+<td>Claude / LLM</td>
+<td>理解需求、推理及設計</td>
+</tr>
+<tr>
+<td>語意層</td>
+<td>Partdown</td>
+<td>將設計變成結構化文字</td>
+</tr>
+<tr>
+<td>幾何層</td>
+<td>ShapeKit</td>
+<td>將設計轉換成精確幾何</td>
+</tr>
+</tbody>
+</table>
+<p>這三者的結合，可能改變未來 CAD 軟體的操作模式。</p>
+<p>過去工程師必須先熟悉 CAD 指令、草圖、特徵、組立及約束，才能開始完成設計。</p>
+<p>未來則可能由 AI 協助完成大部分初始建模及修改工作，工程師把更多時間放在：</p>
+<ul>
+<li>設計邏輯。</li>
+<li>機構可行性。</li>
+<li>材料選擇。</li>
+<li>製造方法。</li>
+<li>公差與品質。</li>
+<li>安全驗證。</li>
+</ul>
+<p><strong>不過，AI 產生幾何的能力，不等於 AI 已經具備完整的機械工程能力。</strong></p>
+<p>真正成熟的 AI-CAD 系統，必須同時具備精確幾何、參數關聯、工程約束、組立運動、材料分析、製造資訊及可追溯的設計歷史。</p>
+<p>ShapeKit 與 Partdown 最值得關注的地方，就是它們展示了一條不同於傳統桌面 CAD 的發展路線：讓 AI 成為設計介面，讓文字成為設計資料，讓幾何核心成為可獨立執行的工程計算引擎。</p>
 <h1 id="h000037">SolidCraft</h1>
 <p>Docs: <a href="https://docs.solidcraft.io/">https://docs.solidcraft.io/</a> </p>
 <p>Features: <a href="https://docs.solidcraft.io/dev/features.html">https://docs.solidcraft.io/dev/features.html</a>  </p>
@@ -3482,3 +5521,3418 @@ AI 修正模型
 <h4>五、結語</h4>
 <p>SolidCraft 透過 MCP 將參數化 CAD 真正開放給 AI 代理，形成「同一引擎、多種入口」的清晰架構。無論是商用大模型的強大規劃能力，還是近端模型的隱私與可控性，都能在相同的指令與驗證機制下運作。這不僅讓 AI 從「描述設計」進化到「實際執行設計」，也為未來更深度的人機協作（例如 AI 生成骨架、人類精修細節、再由 AI 批次變體）奠定了堅實基礎。</p>
 <p>對使用者而言，最重要的體會是：SolidCraft 並不把 AI 當作黑盒子，而是把完整、可檢查、可回退的建模能力交給 AI，讓「信任但驗證」成為可能。這正是其 MCP 整合最有價值的地方。</p>
+<h2 id="h000040">Bos-Toys</h2>
+<!-- MathJax Configuration -->
+<p>
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+    },
+    startup: {
+        typeset: true
+    }
+};
+</script>
+</p>
+<!-- MathJax Loader -->
+<p>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+
+</script>
+</p>
+<p><a href="https://github.com/wesbos/bos-toys">https://github.com/wesbos/bos-toys</a> </p>
+<p><a href="https://wesbos.github.io/bos-toys/">https://wesbos.github.io/bos-toys/</a> </p>
+<h4><strong>Bos Toys：AI Agent 如何從零開始設計 25 種機械玩具，以及它對 AI、CAD、3D 列印與工程教育造成的影響</strong></h4>
+<p>它最值得注意的地方是：設計者並不是先用 AI 產生一個玩具的外觀，再交給人類工程師修正，而是將整個產品開發工作拆成多個獨立任務，讓 AI Agent 分別負責機構設計、物理計算、CAD 建模、工程測試、列印準備與品質審查。</p>
+<p>最後形成 25 種原創機械玩具，每一種都有：</p>
+<ul>
+<li>參數化 CAD 模型。</li>
+<li>3D 列印檔案。</li>
+<li>零件清單。</li>
+<li>組裝說明。</li>
+<li>機構及物理原理。</li>
+<li>工程檢查資料。</li>
+<li>可供其他人修改的設計內容。</li>
+</ul>
+<p>官方 GitHub：</p>
+<p><a href="https://github.com/wesbos/bos-toys?utm_source=chatgpt.com">Wes Bos / bos-toys</a></p>
+<p>官方展示網站：</p>
+<p><a href="https://wesbos.github.io/bos-toys/?utm_source=chatgpt.com">Bos Toys：25 種可 3D 列印的機械玩具</a></p>
+<p>這個專案最值得探討的問題是：</p>
+<p><strong>AI 是否已經可以從一個簡單的文字需求出發，自動完成一個具有真實機械運動、可製造性及工程驗證的產品？</strong></p>
+<p>Bos Toys 提供了一個很有啟發性的實例。</p>
+<h4><strong>一、Bos Toys 是什麼？它想解決什麼問題？</strong></h4>
+<p>一般人想到 AI 與 3D 列印，可能會想到以下流程：</p>
+<ol>
+<li>用文字描述想要的玩具。</li>
+<li>AI 產生一張圖片。</li>
+<li>使用 3D 生成工具將圖片轉成模型。</li>
+<li>匯出 STL。</li>
+<li>使用 3D 印表機列印。</li>
+</ol>
+<p>這種流程確實可以快速產生具有視覺效果的物件，但問題是：</p>
+<p><strong>看起來像玩具的 3D 模型，不一定是真正能夠運作的機械玩具。</strong></p>
+<p>例如，要求 AI 設計一台可以行走的恐龍。</p>
+<p>AI 可能產生一隻外觀漂亮的恐龍，但要讓它真的能夠行走，必須處理：</p>
+<ul>
+<li>腿部連桿長度。</li>
+<li>旋轉軸位置。</li>
+<li>左右腿的相位差。</li>
+<li>重心位置。</li>
+<li>腳掌與地面接觸。</li>
+<li>摩擦力。</li>
+<li>齒輪傳動比。</li>
+<li>各零件之間的間隙。</li>
+<li>3D 列印後的尺寸誤差。</li>
+</ul>
+<p>這已經不是單純的 3D 造型問題，而是機械工程問題。</p>
+<p>Bos Toys 選擇了一條不同的路：</p>
+<p>先確定玩具的物理及機械原理，再建立 CAD 模型，接著進行工程檢查，最後才進入切片與列印準備。</p>
+<h4><strong>1.1 專案的實際規模</strong></h4>
+<p>根據官方 README，目前展示的成果如下：</p>
+<h4><strong>Bos Toys 專案統計</strong></h4>
+<h4><strong>25</strong></h4>
+<p>原創機械玩具</p>
+<h4><strong>499</strong></h4>
+<p>3D 列印零件</p>
+<h4><strong>8,542</strong></h4>
+<p>CAD 建模特徵</p>
+<h4><strong>238</strong></h4>
+<p>機構 Joint</p>
+<h4><strong>1,820</strong></h4>
+<p>工程檢查項目</p>
+<h4><strong>112</strong></h4>
+<p>列印工作平台</p>
+<p>官方另列出約 176 小時列印時間、5.2 kg 材料用量，以及 0 支撐結構的設計目標。以上為專案文件中的統計，不代表 25 種玩具均已完成實體列印測試。</p>
+<p>這些數字顯示，它不是一次性生成幾個模型，而是試圖建立一套可以重複使用的產品開發流程。</p>
+<p>不過，官方也特別說明：這批設計雖然已經經過模擬、碰撞檢查、切片及獨立審查，但大部分尚未完成實際列印，因此列印時間、飛行距離及實際運動表現仍屬預估值。這是評估專案時非常重要的界線。</p>
+<h4><strong>二、Bos Toys 是如何建立的？核心是多個 AI Agent 平行協作</strong></h4>
+<p>Bos Toys 的建立方式與傳統一位工程師從頭到尾設計一個產品不同。</p>
+<p>根據 README 的說明，整個專案是由一組 AI Agent 平行設計完成，每個玩具分配一個 Agent。</p>
+<p>每個 Agent 一開始只取得一段簡短的設計需求（One-paragraph brief），但最終必須交付一個完整產品。</p>
+<p>這代表 AI Agent 不只是執行某一段程式碼，而是承擔一個相對完整的工程任務。</p>
+<h4><strong>2.1 傳統設計方式與 Agent 協作方式的差異</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>傳統產品開發</th>
+<th>Bos Toys 的方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>需求</td>
+<td>工程師撰寫規格</td>
+<td>每個玩具提供一段設計簡報</td>
+</tr>
+<tr>
+<td>機構設計</td>
+<td>工程師規劃</td>
+<td>AI Agent 研究並規劃</td>
+</tr>
+<tr>
+<td>物理計算</td>
+<td>工程師計算</td>
+<td>Agent 建立物理或運動學模型</td>
+</tr>
+<tr>
+<td>CAD 建模</td>
+<td>工程師操作 CAD</td>
+<td>Python 自動操作 SolidCraft</td>
+</tr>
+<tr>
+<td>工程檢查</td>
+<td>工程師逐項檢查</td>
+<td>自動執行大量測試</td>
+</tr>
+<tr>
+<td>3D 列印</td>
+<td>工程師設定切片</td>
+<td>printkit 自動化準備</td>
+</tr>
+<tr>
+<td>品質審查</td>
+<td>其他工程師審查</td>
+<td>獨立 AI Reviewer 重新檢查</td>
+</tr>
+<tr>
+<td>修正</td>
+<td>人工修改</td>
+<td>Agent 依據問題修正並重測</td>
+</tr>
+</tbody>
+</table>
+<p>這種架構有一個重要概念：</p>
+<p><strong>將產品開發工作拆成可以獨立執行、可以檢查、可以重複的工程任務。</strong></p>
+<p>例如，設計一個可以投擲小球的彈射器，可以將工作分成：</p>
+<ul>
+<li>機構原理研究。</li>
+<li>四連桿運動學計算。</li>
+<li>投射角度及速度估算。</li>
+<li>CAD 零件生成。</li>
+<li>零件干涉檢查。</li>
+<li>列印尺寸及裝配間隙檢查。</li>
+<li>審查與修正。</li>
+</ul>
+<p>不同 Agent 可以負責不同玩具，而每個玩具的工程工作又可以依照相同的流程執行。</p>
+<h4><strong>2.2 為什麼要採用一個玩具一個 Agent？</strong></h4>
+<p>這種安排具有幾個好處。</p>
+<p><strong>第一，降低單一 Agent 的工作複雜度。</strong></p>
+<p>如果要求一個 AI 同時設計 25 種玩具，它必須處理大量不同的機構、材料及設計條件。</p>
+<p>拆成 25 個任務後，每個 Agent 可以專注於一個產品。</p>
+<p><strong>第二，可以平行進行。</strong></p>
+<p>例如：</p>
+<ul>
+<li>Agent A 設計齒輪機構。</li>
+<li>Agent B 設計彈射器。</li>
+<li>Agent C 設計步行機構。</li>
+<li>Agent D 設計天文儀。</li>
+<li>Agent E 設計繪圖機。</li>
+</ul>
+<p>這些工作不一定需要依序等待完成。</p>
+<p><strong>第三，可以採用一致的交付規格。</strong></p>
+<p>每個 Agent 都必須交付 CAD、列印檔案、說明及測試證據。</p>
+<p>這使得最後整合成一個產品系列時，不會只得到 25 個格式各異的模型。</p>
+<p>但要注意，README 並沒有完整公開所有 Agent 的模型版本、提示詞、上下文配置、執行時間及成本，因此不能據此推定每個 Agent 完全獨立，也不能將其視為已經公開一套可原封不動複製的多 Agent 平台。</p>
+<h4><strong>三、第一階段：先做工程研究，而不是直接畫 CAD</strong></h4>
+<p>這是 Bos Toys 與一般 AI 生成 3D 模型最大的不同。</p>
+<p>每個 Agent 在建立 CAD 之前，必須先研究玩具所涉及的機械原理。</p>
+<p>官方把這個階段稱為 Research。</p>
+<h4><strong>3.1 建立共用工程手冊 Engineering Handbook</strong></h4>
+<p>專案建立了一份共用的工程手冊：</p>
+<p>這份手冊非常值得研究，因為它不是一般的設計說明，而是將機械工程與 3D 列印經驗整理成可供 AI Agent 使用的數值規則。</p>
+<p>主要內容包括：</p>
+<table border="1">
+<thead>
+<tr>
+<th>工程知識</th>
+<th>研究內容</th>
+<th>目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>材料性質</td>
+<td>PLA、PETG 的彈性模數及強度</td>
+<td>確保材料適用</td>
+</tr>
+<tr>
+<td>尺寸公差</td>
+<td>旋轉、滑動及壓入配合</td>
+<td>避免零件卡死</td>
+</tr>
+<tr>
+<td>齒輪</td>
+<td>模數、壓力角、齒數及側隙</td>
+<td>確保傳動</td>
+</tr>
+<tr>
+<td>彈簧</td>
+<td>彎曲應變及彈性儲能</td>
+<td>避免疲勞及斷裂</td>
+</tr>
+<tr>
+<td>橡皮筋</td>
+<td>拉伸倍率及儲存能量</td>
+<td>計算動力來源</td>
+</tr>
+<tr>
+<td>機構接頭</td>
+<td>樞軸、鉸鏈及定位</td>
+<td>確保運動</td>
+</tr>
+<tr>
+<td>列印方向</td>
+<td>懸垂、橋接及壁厚</td>
+<td>提高可製造性</td>
+</tr>
+<tr>
+<td>安全性</td>
+<td>投射物能量及尖端半徑</td>
+<td>降低使用風險</td>
+</tr>
+</tbody>
+</table>
+<p>這些知識不是只存在於人類工程師的腦袋中，而是成為 Agent 設計時可以查閱的共用資料。</p>
+<h4><strong>3.2 最值得注意的是列印公差</strong></h4>
+<p>以 3D 列印齒輪為例。</p>
+<p>理論上，兩個齒輪只要齒形正確、中心距正確，就可以相互嚙合。</p>
+<p>但實際列印時，會受到：</p>
+<ul>
+<li>噴嘴直徑。</li>
+<li>層高。</li>
+<li>材料收縮。</li>
+<li>列印精度。</li>
+<li>表面粗糙度。</li>
+<li>軸孔尺寸誤差。</li>
+</ul>
+<p>影響。</p>
+<p>因此，CAD 模型必須預留適當的間隙。</p>
+<p>Bos Toys 的工程手冊提供了不同配合方式的建議：</p>
+<table border="1">
+<thead>
+<tr>
+<th>配合類型</th>
+<th>PLA 建議間隙</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Print-in-place XY</td>
+<td>0.30 mm</td>
+<td>一體列印活動關節</td>
+</tr>
+<tr>
+<td>Print-in-place Z</td>
+<td>0.40 mm</td>
+<td>上下活動間隙</td>
+</tr>
+<tr>
+<td>旋轉配合</td>
+<td>0.20 mm</td>
+<td>軸與軸孔</td>
+</tr>
+<tr>
+<td>滑動配合</td>
+<td>0.20 mm</td>
+<td>滑軌與滑塊</td>
+</tr>
+<tr>
+<td>壓入配合</td>
+<td>依尺寸及實測調整</td>
+<td>固定軸或定位銷</td>
+</tr>
+<tr>
+<td>Snap-fit</td>
+<td>約 0.2–0.3 mm</td>
+<td>塑膠卡扣</td>
+</tr>
+</tbody>
+</table>
+<p>這裡要注意，手冊所說的間隙是依特定配合情境定義的每側間隙，不應直接將所有數字當成直徑公差使用。</p>
+<p>例如一根直徑 5 mm 的軸，如果需要每側 0.2 mm 的旋轉間隙，理想化孔徑就是：</p>
+<p>\[ D_{\text{hole}}=5+2(0.2)=5.4\text{ mm} \]</p>
+<p>這個設計還需要考慮實際印表機的孔洞尺寸誤差。</p>
+<h4><strong>3.3 齒輪設計不是靠 AI 猜測</strong></h4>
+<p>Bos Toys 的工程手冊採用標準漸開線齒輪設計。</p>
+<p>主要參數包括：</p>
+<ul>
+<li>Module（模數）。</li>
+<li>Pressure Angle（壓力角）。</li>
+<li>Number of Teeth（齒數）。</li>
+<li>Backlash（齒隙）。</li>
+<li>Center Distance（中心距）。</li>
+</ul>
+<p>例如兩個標準外齒輪的中心距：</p>
+<p>\[ a=\frac{m(z_1+z_2)}{2} \]</p>
+<p>其中：</p>
+<ul>
+<li>\(m\)：齒輪模數。</li>
+<li>\(z_1\)：第一個齒輪的齒數。</li>
+<li>\(z_2\)：第二個齒輪的齒數。</li>
+</ul>
+<p>如果採用模數 1.5、齒數 14 與 28：</p>
+<p>\[ a=\frac{1.5(14+28)}{2}=31.5\text{ mm} \]</p>
+<p>這個數值可以直接提供給 CAD 建模程式。</p>
+<p>AI 不需要憑感覺猜測齒輪位置，而是透過公式計算中心距，再將結果交給 CAD。</p>
+<h4><strong>3.4 彈性零件也需要數學模型</strong></h4>
+<p>對於塑膠彈片，工程手冊整理了懸臂梁的基本公式。</p>
+<p>在簡化的小變形線性彈性條件下：</p>
+<p>\[ k=\frac{Ewt^3}{4L^3} \]</p>
+<p>其中：</p>
+<ul>
+<li>\(E\)：材料彈性模數。</li>
+<li>\(w\)：彈片寬度。</li>
+<li>\(t\)：彈片厚度。</li>
+<li>\(L\)：彈片長度。</li>
+</ul>
+<p>這表示彈片的厚度對剛度有三次方影響。</p>
+<p>如果厚度增加一倍，理論剛度會增加八倍。</p>
+<p>因此，設計塑膠彈片不能只是任意增加厚度，否則可能使操作力量變得過大，甚至讓零件失去彈性。</p>
+<h4><strong>3.5 研究成果如何提供給 Agent？</strong></h4>
+<p>專案將研究整理成共用資料：</p>
+<pre><code class="language-plaintext">toys/
+  _shared/
+    research/
+      handbook.md
+      ...
+</code></pre>
+<p>並建立七個不同類別的研究報告。</p>
+<p>這種設計很重要：</p>
+<p>如果每個 Agent 都自行研究齒輪、材料及列印公差，就會產生不同的假設與設計標準。</p>
+<p>有了共用手冊後，所有 Agent 可以使用相同的基本工程規則。</p>
+<p>這相當於建立一個團隊共用的 Engineering Knowledge Base。</p>
+<h4><strong>四、第二階段：Physics First——先模擬物理，再進行 CAD</strong></h4>
+<p>Bos Toys 的第二個重要特色是 Physics First。</p>
+<p>這個名稱代表：</p>
+<p><strong>先確定玩具的物理行為，再決定零件幾何尺寸。</strong></p>
+<p>例如設計一個滑翔機，如果先畫出外型，再猜測它能飛多遠，通常會有很大的不確定性。</p>
+<p>正確的方法是先建立飛行模型，研究：</p>
+<ul>
+<li>重量。</li>
+<li>翼面積。</li>
+<li>重心。</li>
+<li>升力。</li>
+<li>阻力。</li>
+<li>發射速度。</li>
+<li>發射角度。</li>
+<li>空氣阻力。</li>
+</ul>
+<p>再根據計算結果決定機翼及機身尺寸。</p>
+<h4><strong>4.1 不同玩具使用不同的數學模型</strong></h4>
+<p>Bos Toys 並不是使用一套通用公式解決全部問題，而是依照每種玩具的物理特性建立不同模型。</p>
+<table border="1">
+<thead>
+<tr>
+<th>玩具</th>
+<th>物理或數學模型</th>
+<th>主要研究問題</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fledge 滑翔機</td>
+<td>飛行模型</td>
+<td>滑翔距離與姿態</td>
+</tr>
+<tr>
+<td>Swoop 口哨</td>
+<td>聲學模型</td>
+<td>音高及音階</td>
+</tr>
+<tr>
+<td>Almanac 天文儀</td>
+<td>齒輪組合搜尋</td>
+<td>行星相對運動</td>
+</tr>
+<tr>
+<td>Rogue Moons 陀螺</td>
+<td>剛體動力學</td>
+<td>自翻轉及穩定性</td>
+</tr>
+<tr>
+<td>Mosey 行走恐龍</td>
+<td>多連桿運動學</td>
+<td>腳部運動軌跡</td>
+</tr>
+<tr>
+<td>Twistjack 挖土機</td>
+<td>連桿幾何搜尋</td>
+<td>工作範圍與關節間隙</td>
+</tr>
+<tr>
+<td>Rosework 繪圖機</td>
+<td>齒輪及曲線模型</td>
+<td>花瓣曲線形狀</td>
+</tr>
+</tbody>
+</table>
+<p>這表示每個玩具都有自己的工程模型，而不是全部依賴 AI 的語言推理能力。</p>
+<h4><strong>4.2 例子一：Mosey 行走恐龍</strong></h4>
+<p>Mosey 是一個非常好的案例。</p>
+<p>它使用六連桿機構（Six-bar Linkage）驅動恐龍腿部。</p>
+<p>為什麼不直接使用四根腿，每根腿分別安裝馬達？</p>
+<p>因為這個玩具希望：</p>
+<ul>
+<li>只用一個手動曲柄。</li>
+<li>同時驅動多組腿部。</li>
+<li>產生交替步態。</li>
+<li>讓恐龍可以穩定向前行走。</li>
+<li>不需要電子控制器。</li>
+</ul>
+<p>設計的核心是連桿幾何。</p>
+<p>每個連桿的長度及旋轉中心都會影響腳掌的運動軌跡。</p>
+<p>簡化來說：</p>
+<p>\[ \theta_{\text{crank}} \rightarrow \theta_1,\theta_2,\ldots \rightarrow (x_{\text{foot}},y_{\text{foot}}) \]</p>
+<p>其中曲柄旋轉角度會透過連桿約束，決定腿部各關節位置。</p>
+<p>專案特別指出，Mosey 採用自行設計的六連桿腿部機構，相較於原始 Klann linkage，將機身上下起伏（Bob）降低約一半。</p>
+<p>這是機構最佳化的實際例子，而不是單純的外觀設計。</p>
+<h4><strong>4.3 例子二：Almanac 天文儀</strong></h4>
+<p>Almanac 是一個以齒輪傳動呈現天體相對運動的機械模型。</p>
+<p>它有 14 個正齒輪，共 391 個齒。</p>
+<p>使用者轉動曲柄 12 圈，完成一個機械年。</p>
+<p>設計的挑戰在於：</p>
+<ul>
+<li>太陽、地球及月球的相對速度。</li>
+<li>齒輪齒數配置。</li>
+<li>傳動比。</li>
+<li>齒輪相位。</li>
+<li>各個行星模型的空間干涉。</li>
+<li>支撐臂的重量及剛度。</li>
+</ul>
+<p>這不是簡單地把三個球體放在不同高度。</p>
+<p>它需要設計一組能夠正確運轉的齒輪傳動系統。</p>
+<h4><strong>4.4 例子三：Rosework 繪圖機</strong></h4>
+<p>Rosework 是一台可以使用普通筆繪製花瓣曲線的機械繪圖機。</p>
+<p>它利用四個可以更換的齒輪，產生不同的曲線。</p>
+<p>例如類似玫瑰曲線的數學表示：</p>
+<p>\[ r=a\cos(k\theta) \]</p>
+<p>當 \(k\) 改變時，會產生不同數量的花瓣。</p>
+<p>它將：</p>
+<ul>
+<li>齒輪傳動。</li>
+<li>旋轉運動。</li>
+<li>曲線數學。</li>
+<li>機械繪圖。</li>
+</ul>
+<p>整合成一個可以實際操作的教育玩具。</p>
+<h4><strong>4.5 Physics First 的真正價值</strong></h4>
+<p>傳統產品設計有時是：</p>
+<p>外觀設計 → CAD → 發現機構無法運動 → 修改。</p>
+<p>Bos Toys 採取：</p>
+<p>物理模型 → 參數計算 → CAD → 工程檢查。</p>
+<p>這種方法能夠在建模之前就排除許多不合理的設計。</p>
+<p>它也讓 AI 的工作有了更明確的數學依據。</p>
+<h4><strong>五、第三階段：使用 SolidCraft 與 MCP 自動建立 CAD</strong></h4>
+<p>這是整個 Bos Toys 最值得深入研究的軟體工程部分。</p>
+<p>官方明確指出：</p>
+<p>每一個玩具的零件，都是透過 Python 程式操作 SolidCraft 建立，而且使用 SolidCraft 的 MCP Server。</p>
+<p>SolidCraft：</p>
+<p><a href="https://github.com/tangency-labs/solidcraft?utm_source=chatgpt.com">Tangency Labs / SolidCraft</a></p>
+<h4><strong>5.1 為什麼使用 SolidCraft？</strong></h4>
+<p>傳統 CAD 軟體通常需要使用者：</p>
+<ol>
+<li>建立 Sketch。</li>
+<li>指定基準面。</li>
+<li>繪製輪廓。</li>
+<li>執行 Extrude。</li>
+<li>建立孔洞。</li>
+<li>建立圓角。</li>
+<li>建立其他特徵。</li>
+<li>組裝零件。</li>
+<li>設定旋轉或滑動關節。</li>
+</ol>
+<p>這些工作可以由人類操作，也可以透過程式控制。</p>
+<p>SolidCraft 的特色是提供參數化 CAD 與 MCP 介面，讓 AI Agent 可以直接呼叫 CAD 功能。</p>
+<p>Bos Toys 利用這個介面，將建模過程轉成 Python 程式。</p>
+<h4><strong>5.2 實際 CAD 建模流程</strong></h4>
+<p>假設要建立一個齒輪傳動玩具。</p>
+<p>Agent 可以依序執行：</p>
+<h4><strong>SolidCraft 自動建模流程</strong></h4>
+<ol>
+<li>建立 Toy 專案及參數。</li>
+<li>建立第一個齒輪的參數化草圖。</li>
+<li>產生漸開線齒輪幾何。</li>
+<li>建立第二個齒輪及中心距。</li>
+<li>建立軸、支架及外殼。</li>
+<li>建立旋轉軸與 Joint。</li>
+<li>建立整體組立關係。</li>
+<li>執行干涉檢查與運動模擬。</li>
+<li>輸出 CAD 模型及工程檢查資料。</li>
+</ol>
+<p>這裡有一個重要的差異：</p>
+<p>一般 AI 3D 生成工具的輸出，可能只是一個沒有設計歷史的三角網格。</p>
+<p>SolidCraft 則能保留參數化特徵與機構關係。</p>
+<p>例如：</p>
+<ul>
+<li>齒輪模數。</li>
+<li>齒數。</li>
+<li>軸孔直徑。</li>
+<li>中心距。</li>
+<li>零件厚度。</li>
+<li>配合間隙。</li>
+</ul>
+<p>這些都可以成為可修改的設計參數。</p>
+<h4><strong>5.3 Python 是整個設計流程的控制層</strong></h4>
+<p>Bos Toys 的每個玩具都有自己的 <code>build.py</code>。</p>
+<p>例如：</p>
+<pre><code class="language-plaintext">toys/
+  03-flick-catapult/
+    src/
+      build.py
+      sim.py
+</code></pre>
+<p>其中：</p>
+<ul>
+<li><code>build.py</code>：負責建立 CAD、執行檢查及產生運動資料。</li>
+<li><code>sim.py</code>：負責物理或運動學模擬。</li>
+</ul>
+<p>Python 在這裡扮演自動化控制器。</p>
+<p>它可以：</p>
+<ol>
+<li>計算設計參數。</li>
+<li>呼叫 SolidCraft。</li>
+<li>建立幾何。</li>
+<li>設定關節。</li>
+<li>執行檢查。</li>
+<li>產生輸出檔案。</li>
+</ol>
+<h4><strong>5.4 MCP 為什麼重要？</strong></h4>
+<p>MCP（Model Context Protocol）讓 AI 可以使用標準化的工具介面與外部程式互動。</p>
+<p>在這個案例中：</p>
+<pre><code class="language-plaintext">AI Agent
+    |
+    v
+Python build.py
+    |
+    v
+SolidCraft MCP Server
+    |
+    v
+CAD Geometry Engine
+    |
+    v
+3D Model + Assembly + Joints
+</code></pre>
+<p>這代表 AI 不需要靠截圖辨識 CAD 軟體的按鈕，再模仿滑鼠操作。</p>
+<p>它可以透過工具呼叫執行 CAD 命令。</p>
+<p>這種方式的好處是：</p>
+<ul>
+<li>可重複。</li>
+<li>可追蹤。</li>
+<li>可自動化。</li>
+<li>可測試。</li>
+<li>可修改。</li>
+<li>可在不同產品之間重用程式。</li>
+</ul>
+<h4><strong>5.5 8,542 個 CAD Features 代表什麼？</strong></h4>
+<p>官方列出的 8,542 個 CAD Features，代表這 25 個玩具的模型建構過程累積了大量 CAD 特徵。</p>
+<p>這些特徵可能包括：</p>
+<ul>
+<li>Sketch。</li>
+<li>Extrude。</li>
+<li>Revolve。</li>
+<li>Hole。</li>
+<li>Fillet。</li>
+<li>Pattern。</li>
+<li>Gear。</li>
+<li>Joint 相關幾何。</li>
+</ul>
+<p>另外有 238 個 working joints。</p>
+<p>這表示這個專案不只是把 499 個 STL 零件放在一起，而是建立了包含幾何及運動關係的 CAD 組立模型。</p>
+<p>這是 AI 能夠參與真正機械設計的一個重要里程碑。</p>
+<h4><strong>六、第四階段：Engineering Checks——讓 AI 自動檢查自己設計的產品</strong></h4>
+<p>這是 Bos Toys 最重要的工程品質控制設計之一。</p>
+<p>AI 產生 CAD 並不代表設計正確。</p>
+<p>因此，Bos Toys 為每個玩具建立自己的工程檢查程式。</p>
+<p>官方共列出 1,820 項檢查，每個玩具約有 44 至 127 項。</p>
+<h4><strong>6.1 檢查不只是看模型是否能建立</strong></h4>
+<p>例如，一台機械挖土機即使成功建立所有零件，也可能發生：</p>
+<ul>
+<li>手臂無法伸展到預定位置。</li>
+<li>旋轉關節互相碰撞。</li>
+<li>螺桿無法保持角度。</li>
+<li>活動零件穿過外殼。</li>
+<li>齒輪傳動失效。</li>
+<li>組裝時零件被其他結構擋住。</li>
+</ul>
+<p>這些都需要不同的檢查。</p>
+<h4><strong>6.2 官方實際檢查案例</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>玩具</th>
+<th>檢查項目</th>
+<th>預期條件</th>
+<th>結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Longshot</td>
+<td>發射時前軸負載比例</td>
+<td>5–45%</td>
+<td>14%</td>
+</tr>
+<tr>
+<td>Almanac</td>
+<td>曲柄轉動一年的圈數</td>
+<td>正好 12 圈</td>
+<td>12.000000</td>
+</tr>
+<tr>
+<td>Almanac</td>
+<td>各組裝步驟是否有通道</td>
+<td>26 步皆可組裝</td>
+<td>通過</td>
+</tr>
+<tr>
+<td>Kittiwake</td>
+<td>發射槓桿能否正常卡住</td>
+<td>162 次模擬至少 97%</td>
+<td>162/162</td>
+</tr>
+<tr>
+<td>Carillon</td>
+<td>彈珠能否從頂端返回入口</td>
+<td>6 條路徑全部通過</td>
+<td>6/6</td>
+</tr>
+<tr>
+<td>Tancho</td>
+<td>翼部外側落後角</td>
+<td>26–42°</td>
+<td>35.8°</td>
+</tr>
+<tr>
+<td>Twistjack</td>
+<td>螺桿承載安全餘裕</td>
+<td>至少 2 倍</td>
+<td>3.1 倍</td>
+</tr>
+</tbody>
+</table>
+<p>這些檢查的意義是：</p>
+<p>AI 必須拿出可以測量的證據，而不是只說「已經設計完成」。</p>
+<h4><strong>6.3 直接從 Mesh 檢查幾何</strong></h4>
+<p>這是另一個非常重要的技術細節。</p>
+<p>官方指出，很多檢查是在匯出的 3D Mesh 上執行。</p>
+<p>為什麼這麼做？</p>
+<p>因為 CAD 模型理論上正確，不代表最後匯出的 STL 一定正確。</p>
+<p>例如：</p>
+<ul>
+<li>齒輪軸孔在 CAD 中有鍵槽。</li>
+<li>匯出 STL 時卻意外變成圓孔。</li>
+<li>CAD 模型仍然看起來合理。</li>
+<li>實際列印後齒輪就會在軸上空轉。</li>
+</ul>
+<p>直接檢查 Mesh，可以確認最終準備列印的幾何是否保留預期特徵。</p>
+<p>這是一種非常實用的設計驗證方法。</p>
+<h4><strong>6.4 一個非常重要的工程觀念：測試必須能夠防止錯誤再次發生</strong></h4>
+<p>Bos Toys 的流程不是只在發現錯誤時手動修改。</p>
+<p>而是：</p>
+<pre><code class="language-plaintext">發現錯誤
+   |
+   v
+修改 CAD 或程式
+   |
+   v
+新增或修正測試
+   |
+   v
+重新執行所有檢查
+   |
+   v
+確認問題不再發生
+</code></pre>
+<p>這種方法就是軟體工程中的 Regression Testing（回歸測試）。</p>
+<p>例如 Longshot 曾經發生一個問題：工具程式錯誤地將帶有鍵槽的孔洞轉成普通圓孔。</p>
+<p>修正之後，專案不只修好這個玩具，還為整個系列加入相關鍵連接的扭矩測試。</p>
+<p>這就是將一次錯誤轉化為整體工程品質改善的典型做法。</p>
+<h4><strong>七、第五階段：printkit——自動化 3D 列印準備</strong></h4>
+<p>Bos Toys 不只需要生成 CAD，還必須確保每個零件能夠實際列印。</p>
+<p>這個工作交給專案的 <code>printkit</code>。</p>
+<p>官方文件：</p>
+<p><a href="https://github.com/wesbos/bos-toys/blob/main/toys/_shared/PRINTKIT.md?utm_source=chatgpt.com">Bos Toys PRINTKIT 技術文件</a></p>
+<h4><strong>7.1 printkit 的主要工作</strong></h4>
+<p>官方的 printkit 會：</p>
+<ol>
+<li>讀取每個玩具的 <code>manifest.json</code>。</li>
+<li>讀取零件 Mesh。</li>
+<li>決定列印方向。</li>
+<li>檢查幾何可列印性。</li>
+<li>將零件排列在列印平台上。</li>
+<li>設定材料及列印參數。</li>
+<li>呼叫 Bambu Studio 進行切片。</li>
+<li>產生列印報告。</li>
+</ol>
+<p>這是一個自動化的製造前處理系統。</p>
+<h4><strong>7.2 為什麼列印方向如此重要？</strong></h4>
+<p>FDM 3D 列印是逐層堆疊材料。</p>
+<p>因此零件並不是完全等向性的材料。</p>
+<p>例如一根塑膠連桿：</p>
+<ul>
+<li>如果主要拉力方向沿著列印層的平面，可能具有較好的強度。</li>
+<li>如果拉力方向垂直於層間接合面，可能更容易分層破裂。</li>
+</ul>
+<p>所以零件在 CAD 中的方向，與列印平台上的方向，並不是無關緊要的事。</p>
+<p>Bos Toys 的工程手冊也針對彈性件、彈簧及承載結構，規定建議的列印方向。</p>
+<h4><strong>7.3 自動檢查項目</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>檢查項目</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mesh / Shells</td>
+<td>是否存在破損網格或多重殼體</td>
+</tr>
+<tr>
+<td>Fit</td>
+<td>是否超出列印平台</td>
+</tr>
+<tr>
+<td>Bed Contact</td>
+<td>是否有足夠的平台接觸面</td>
+</tr>
+<tr>
+<td>Overhang</td>
+<td>是否存在過大的懸垂</td>
+</tr>
+<tr>
+<td>Bridge</td>
+<td>是否存在過長橋接</td>
+</tr>
+<tr>
+<td>Floating Island</td>
+<td>是否有懸空列印區域</td>
+</tr>
+<tr>
+<td>Thin Wall</td>
+<td>是否有過薄的壁面</td>
+</tr>
+<tr>
+<td>Slicer</td>
+<td>切片軟體是否發出警告</td>
+</tr>
+</tbody>
+</table>
+<p>這些項目會產生警告或失敗結果。</p>
+<p>特別值得注意的是，printkit 不只是使用幾何規則判斷。</p>
+<p>它還會實際呼叫切片軟體，確認零件能否正常切片。</p>
+<h4><strong>7.4 為什麼採用 3MF，而不是只提供 STL？</strong></h4>
+<p>STL 主要描述三角網格幾何。</p>
+<p>但 3MF 可以保存更多製造相關資訊，例如：</p>
+<ul>
+<li>多個零件。</li>
+<li>列印平台配置。</li>
+<li>零件位置。</li>
+<li>材料資訊。</li>
+<li>顏色。</li>
+<li>部分切片設定。</li>
+</ul>
+<p>因此 Bos Toys 同時提供：</p>
+<table style="width: 174px;" border="1">
+<thead>
+<tr>
+<th style="width: 27.5px;">格式</th>
+<th style="width: 132.5px;">主要用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="width: 27.5px;"><code>.sc</code></td>
+<td style="width: 132.5px;">SolidCraft 原生 CAD 模型</td>
+</tr>
+<tr>
+<td style="width: 27.5px;"><code>.stl</code></td>
+<td style="width: 132.5px;">個別零件的三角網格</td>
+</tr>
+<tr>
+<td style="width: 27.5px;"><code>.3mf</code></td>
+<td style="width: 132.5px;">列印平台及切片專案</td>
+</tr>
+<tr>
+<td style="width: 27.5px;"><code>.json</code></td>
+<td style="width: 132.5px;">零件、檢查及製造資料</td>
+</tr>
+<tr>
+<td style="width: 27.5px;"><code>.md</code></td>
+<td style="width: 132.5px;">設計與組裝說明</td>
+</tr>
+</tbody>
+</table>
+<p>這樣使用者不必從頭排列 499 個零件，而可以直接開啟已經安排好的列印專案。</p>
+<p>官方目前以 Bambu Lab X1 Carbon、0.4 mm 噴嘴及 Textured PEI 平台作為主要設計目標，並指出也可以使用 OrcaSlicer 或其他印表機設定重新切片。</p>
+<h4><strong>7.5 一個非常值得注意的限制</strong></h4>
+<p>官方文件明確說明：</p>
+<p><code>printkit</code> 的某些檢查屬於啟發式估算。</p>
+<p>例如：</p>
+<ul>
+<li>薄壁取樣。</li>
+<li>橋接長度判斷。</li>
+<li>材料重量估算。</li>
+<li>不同零件間的配合間隙。</li>
+<li>層間方向的實際強度。</li>
+</ul>
+<p>因此，通過 printkit 並不等於實際列印一定成功，更不等於零件一定能承受預期負載。</p>
+<p>另外，官方的 112 個列印平台都不需要支撐結構，是專案所設定的設計成果，不是所有 3D 列印機械產品都能達成的通用規則。</p>
+<h4><strong>八、第六階段：Independent Review——讓另一個 AI Agent 挑戰原始設計</strong></h4>
+<p>這是 Bos Toys 非常值得學習的品質控制架構。</p>
+<p>一般 AI Agent 的問題是：</p>
+<p>它可能對自己產生的答案過度自信。</p>
+<p>如果同一個 Agent 設計模型，又由自己判斷模型正確，很可能忽略最初設計時所犯的錯誤。</p>
+<p>Bos Toys 因此增加獨立審查 Agent。</p>
+<p>這個 Agent 沒有參與原始設計，而是重新測量幾何及計算數學結果。</p>
+<h4><strong>8.1 22 個玩具在第一輪被退回修改</strong></h4>
+<p>這是整個專案最值得注意的數字之一。</p>
+<p>22 / 25 需要修正</p>
+<p>官方表示，25 個設計中有 22 個在第一次審查時被要求修改，其中兩個還需要第三輪修正。</p>
+<p>這代表：</p>
+<p>AI 第一次產生的設計並不等於正確設計。</p>
+<p>更重要的是，這些錯誤並非單純的外觀問題，而是真正會影響產品功能的工程問題。</p>
+<h4><strong>8.2 五個具體錯誤案例</strong></h4>
+<p><strong>Skylark R5：組裝通道被堵住</strong></p>
+<p>支架銷孔本身尺寸正確，但兩個汽缸擋住唯一的插入方向。</p>
+<p>修正：將銷改成從背面插入。</p>
+<p><strong>Swoop：卡扣齒形方向錯誤</strong></p>
+<p>卡扣的圓角方向不正確，導致它跨過所有音階凹槽，無法正常定位。</p>
+<p>修正：重新建立齒形，並逐一測試八個音階。</p>
+<p><strong>Longshot：鍵槽消失</strong></p>
+<p>CAD 工具程式錯誤地將鍵槽孔變成圓孔，齒輪可能在軸上空轉。</p>
+<p>修正：修復工具並加入扭矩測試。</p>
+<p><strong>Almanac：月球支臂下垂</strong></p>
+<p>原本只檢查幾何間隙，卻忽略支臂受到自重後會產生變形。</p>
+<p>修正：加高並強化支臂，並加入滑動離合器保護齒輪。</p>
+<p><strong>Rogue Moons：列印層紋影響旋轉</strong></p>
+<p>原本的穩定性模擬沒有充分反映 0.2 mm 列印層高所造成的表面階梯，結果使旋轉時間縮短約 60%。</p>
+<p>修正：將層紋納入模擬，重新設計旋轉場地。</p>
+<p>這些案例說明了一個重要觀念：</p>
+<p><strong>幾何正確、數學正確、模擬正確，並不一定代表實際製造及使用結果正確。</strong></p>
+<p>例如 Almanac 的支臂，在 CAD 中與螺絲頭有足夠間隙，但實際上受到自重後可能下垂。</p>
+<p>這就必須把材料剛度、重量及結構變形一起納入設計。</p>
+<h4><strong>8.3 Review、Fix、Recheck 的閉環</strong></h4>
+<p>Bos Toys 的品質控制流程可以表示為：</p>
+<pre><code class="language-plaintext">AI Agent 建立設計
+        |
+        v
+Engineering Checks
+        |
+        v
+Independent Reviewer
+        |
+        v
+發現工程問題？
+   /          \
+  是           否
+  |            |
+  v            v
+Fix Agent     通過審查
+  |
+  v
+修改模型
+  |
+  v
+增加或修改測試
+  |
+  v
+重新執行全部檢查
+  |
+  v
+Reviewer 再次審查
+</code></pre>
+<p>這是一種非常值得應用在其他 AI 工程專案的設計方式。</p>
+<p>它不要求 AI 第一次就完美，而是要求每次修改都有可以追蹤及驗證的結果。</p>
+<h4><strong>九、Bos Toys 的軟體架構：每個玩具都是一個獨立、可重建的工程專案</strong></h4>
+<p>這是 Bos Toys 最有長期價值的設計。</p>
+<p>它不是將所有 CAD 模型、測試程式及列印檔案混在一起，而是採用模組化專案結構。</p>
+<h4><strong>9.1 GitHub Repository 的目錄架構</strong></h4>
+<p>官方專案的主要目錄如下：</p>
+<pre><code class="language-plaintext">bos-toys/
+│
+├── .agents/
+│   └── skills/
+│       └── bos-toy/
+│
+├── tools/
+│
+└── toys/
+    │
+    ├── 01-repeating-disc-launcher/
+    ├── 02-arcade-basketball/
+    ├── 03-flick-catapult/
+    ├── ...
+    ├── 25-extending-grabber/
+    │
+    └── _shared/
+        ├── research/
+        │   ├── handbook.md
+        │   └── category reports
+        │
+        ├── printkit.py
+        ├── renderkit.py
+        ├── toykit.py
+        ├── requirements.txt
+        └── example_build.py
+</code></pre>
+<p>每個玩具都有自己的工程資料夾。</p>
+<h4><strong>9.2 每個玩具的內部結構</strong></h4>
+<p>以 Almanac 天文儀為例：</p>
+<pre><code class="language-plaintext">13-orrery/
+│
+├── README.md
+├── DESIGN.md
+├── REVIEW.md
+├── BRIEF.md
+├── toy.json
+│
+├── src/
+│   ├── build.py
+│   └── sim.py
+│
+├── build/
+│   ├── checks.json
+│   └── motion.json
+│
+├── print/
+│   ├── stl/
+│   ├── orrery-plates.3mf
+│   └── report.md
+│
+└── media/
+    ├── renders
+    ├── animations
+    └── engineering plots
+</code></pre>
+<p>這種結構將產品開發的不同階段清楚分開。</p>
+<table border="1">
+<thead>
+<tr>
+<th>檔案</th>
+<th>功能</th>
+<th>工程意義</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BRIEF.md</td>
+<td>初始設計需求</td>
+<td>確定產品目標</td>
+</tr>
+<tr>
+<td>DESIGN.md</td>
+<td>設計計算及決策</td>
+<td>保留工程依據</td>
+</tr>
+<tr>
+<td>build.py</td>
+<td>CAD 生成程式</td>
+<td>可重新建立模型</td>
+</tr>
+<tr>
+<td>sim.py</td>
+<td>物理及運動學模型</td>
+<td>模擬真實行為</td>
+</tr>
+<tr>
+<td>checks.json</td>
+<td>工程檢查結果</td>
+<td>驗證設計</td>
+</tr>
+<tr>
+<td>motion.json</td>
+<td>零件運動資料</td>
+<td>動態展示</td>
+</tr>
+<tr>
+<td>REVIEW.md</td>
+<td>獨立審查紀錄</td>
+<td>追蹤問題與修正</td>
+</tr>
+<tr>
+<td>README.md</td>
+<td>組裝及操作說明</td>
+<td>讓使用者製造及使用</td>
+</tr>
+<tr>
+<td>print/report.md</td>
+<td>列印品質報告</td>
+<td>製造前檢查</td>
+</tr>
+<tr>
+<td>3MF</td>
+<td>列印平台專案</td>
+<td>直接進入切片流程</td>
+</tr>
+<tr>
+<td>STL</td>
+<td>個別零件</td>
+<td>通用製造交換</td>
+</tr>
+</tbody>
+</table>
+<p>這個架構有一個非常重要的特性：</p>
+<p><strong>產品的設計歷史、工程計算、測試結果及製造資料，都能夠彼此對應。</strong></p>
+<h4><strong>9.3 為什麼這比單純提供 STL 更有價值？</strong></h4>
+<p>假設有人下載一個 STL，想要把玩具的齒輪直徑增加 20%。</p>
+<p>如果只有 STL，通常必須重新建模，或者使用 Mesh 編輯工具修改。</p>
+<p>但 Bos Toys 提供 Python 參數化建模程式。</p>
+<p>例如官方文件展示 Huck 的參數：</p>
+<pre><code class="language-python">FIT_RUN = 0.20
+FIT_KEY = 0.15
+FIT_AXIAL = 0.40
+</code></pre>
+<p>這些參數分別代表：</p>
+<ul>
+<li>旋轉軸配合間隙。</li>
+<li>軸鍵配合間隙。</li>
+<li>軸向間隙。</li>
+</ul>
+<p>修改參數後重新執行：</p>
+<pre><code class="language-bash">python src/build.py
+</code></pre>
+<p>就能重新建立 CAD 模型、執行檢查並產生運動資料。</p>
+<p>這種方式已經接近真正的程式化產品設計（Programmatic Product Design）。</p>
+<p>它不是只讓使用者下載一個結果，而是讓使用者取得產生這個結果的方法。</p>
+<h4><strong>十、25 種機械玩具：其實是一套完整的機械工程教材</strong></h4>
+<p>Bos Toys 的 25 種玩具不是隨機集合，而是涵蓋許多不同的機械工程原理。</p>
+<p>可以將它們分成七大類。</p>
+<h4><strong>10.1 發射與投射機構（Launch）</strong></h4>
+<p><strong>Huck</strong></p>
+<p>四連桿彈射器。</p>
+<p><strong>Ducat</strong></p>
+<p>配重式投石機。</p>
+<p><strong>Saucerama</strong></p>
+<p>連續圓盤發射器。</p>
+<p><strong>Skyhop</strong></p>
+<p>空氣推進火箭。</p>
+<p>這類玩具可以教授：</p>
+<ul>
+<li>力矩。</li>
+<li>槓桿原理。</li>
+<li>能量轉換。</li>
+<li>彈性勢能。</li>
+<li>發射角度。</li>
+<li>空氣阻力。</li>
+<li>四連桿機構。</li>
+</ul>
+<p>例如彈射器將手指施加的力，透過槓桿機構放大末端速度。</p>
+<h4><strong>10.2 飛行機構（Fly）</strong></h4>
+<p><strong>Fledge</strong></p>
+<p>彈射滑翔機。</p>
+<p><strong>Gyrewing</strong></p>
+<p>旋轉環形滑翔機。</p>
+<p><strong>Whirlseed</strong></p>
+<p>自旋下降直升機。</p>
+<p>涉及：</p>
+<ul>
+<li>升力。</li>
+<li>阻力。</li>
+<li>重心。</li>
+<li>角動量。</li>
+<li>陀螺穩定。</li>
+<li>自動旋轉。</li>
+</ul>
+<p>這些玩具非常適合搭配物理課程。</p>
+<h4><strong>10.3 旋轉與動力機構（Spin）</strong></h4>
+<p><strong>Rogue Moons</strong></p>
+<p>自翻轉陀螺。</p>
+<p><strong>Rondo</strong></p>
+<p>泵式陀螺。</p>
+<p><strong>Moonhop</strong></p>
+<p>3D 活動影像轉盤。</p>
+<p>這類產品可以教學：</p>
+<ul>
+<li>角動量。</li>
+<li>轉動慣量。</li>
+<li>摩擦力。</li>
+<li>離合器。</li>
+<li>棘輪。</li>
+<li>旋轉穩定性。</li>
+<li>視覺暫留及動畫原理。</li>
+</ul>
+<h4><strong>10.4 齒輪與機械傳動（Gears）</strong></h4>
+<p><strong>Almanac</strong></p>
+<p>天文儀。</p>
+<p><strong>Twofold</strong></p>
+<p>差速器。</p>
+<p><strong>Aperta</strong></p>
+<p>光圈機構。</p>
+<p><strong>Longshot</strong></p>
+<p>發條動力賽車。</p>
+<p>這類玩具非常適合教授：</p>
+<ul>
+<li>齒輪比。</li>
+<li>行星齒輪。</li>
+<li>差速器。</li>
+<li>單向離合器。</li>
+<li>齒條與齒輪。</li>
+<li>動力傳遞。</li>
+<li>機械能儲存。</li>
+</ul>
+<p>其中 Twofold 尤其有教育價值。</p>
+<p>它是一個差速器模型，可以讓學生理解為什麼汽車轉彎時，左右輪必須以不同速度旋轉。</p>
+<h4><strong>10.5 連桿與運動機構（Kinetic）</strong></h4>
+<p><strong>Mosey</strong></p>
+<p>六連桿行走恐龍。</p>
+<p><strong>Tancho</strong></p>
+<p>仿生飛鳥翅膀。</p>
+<p><strong>Twistjack</strong></p>
+<p>螺旋式挖土機。</p>
+<p><strong>Pounce</strong></p>
+<p>伸縮式夾取器。</p>
+<p>這類玩具可以教授：</p>
+<ul>
+<li>四連桿。</li>
+<li>六連桿。</li>
+<li>曲柄搖桿。</li>
+<li>螺旋傳動。</li>
+<li>機械夾爪。</li>
+<li>仿生機構。</li>
+<li>連桿軌跡。</li>
+</ul>
+<p>尤其 Tancho 是以真實鶴鳥的翼拍數據作為設計參考，專案表示其翼部外側相對延遲角與 NASA 研究資料的差異控制在 1.8° 以內。</p>
+<p>這是仿生機械設計與 AI 輔助建模結合的例子。</p>
+<h4><strong>10.6 機械繪圖及聲學（Puzzle &amp; Play）</strong></h4>
+<p><strong>Rosework</strong></p>
+<p>齒輪繪圖機。</p>
+<p><strong>Swoop</strong></p>
+<p>可調音滑管口哨。</p>
+<p><strong>Castellan</strong></p>
+<p>十位數字轉盤密碼鎖。</p>
+<p>這類產品可以將數學、聲學、機構與遊戲結合。</p>
+<p>例如 Swoop 的設計需要研究管內空氣柱的共振長度，並透過機械定位機構，讓使用者可以準確選擇不同音高。</p>
+<h4><strong>10.7 其他機械應用</strong></h4>
+<p><strong>Carillon</strong></p>
+<p>彈珠循環機。</p>
+<p><strong>Kittiwake</strong></p>
+<p>橡皮筋動力槳船。</p>
+<p><strong>Tallyhoop</strong></p>
+<p>機械計分籃球遊戲。</p>
+<p>這些產品可以讓學生理解：</p>
+<ul>
+<li>重力位能。</li>
+<li>動能。</li>
+<li>流體阻力。</li>
+<li>棘輪機構。</li>
+<li>橡皮筋儲能。</li>
+<li>機械計數。</li>
+<li>連續運動機構。</li>
+</ul>
+<p>完整 25 種玩具與每個產品的設計檔案，可以在 <a href="https://github.com/wesbos/bos-toys?utm_source=chatgpt.com">GitHub 專案首頁</a> 查閱。</p>
+<h4><strong>十一、Bos Toys 對 AI 工程開發的真正意義</strong></h4>
+<p>這裡開始進入整個專案最值得重視的部分。</p>
+<p>Bos Toys 不應只被視為 25 種玩具的集合，而應該視為一個 AI 驅動的產品工程實驗。</p>
+<p>它展示了 AI Agent 從「產生內容」逐漸走向「完成實體產品開發」的可能性。</p>
+<h4><strong>11.1 從生成圖片進化到生成可製造的產品</strong></h4>
+<p>目前許多生成式 AI 的成果集中在：</p>
+<ul>
+<li>圖片。</li>
+<li>影片。</li>
+<li>文字。</li>
+<li>程式碼。</li>
+<li>3D 外觀模型。</li>
+</ul>
+<p>但真正的產品需要符合更多條件。</p>
+<p>例如一個齒輪：</p>
+<ul>
+<li>外觀必須正確。</li>
+<li>齒形必須正確。</li>
+<li>中心距必須正確。</li>
+<li>齒輪必須能夠嚙合。</li>
+<li>軸孔必須符合公差。</li>
+<li>材料必須能承受負載。</li>
+<li>列印方向必須合理。</li>
+</ul>
+<p>這些條件使得產品開發遠比生成一張圖片困難。</p>
+<p>Bos Toys 的貢獻，在於展示了如何讓 AI 將這些條件轉化為明確的工程計算及檢查。</p>
+<h4><strong>11.2 AI Agent 開始具備工程任務的自主性</strong></h4>
+<p>以前 AI 通常需要人類一步一步指示：</p>
+<p>「畫一個齒輪。」</p>
+<p>「增加一個孔。」</p>
+<p>「建立一個軸。」</p>
+<p>「再建立一個支架。」</p>
+<p>Bos Toys 則讓 Agent 從一段產品需求開始，自己研究、計算、建模、檢查及修正。</p>
+<p>這種模式更接近 Autonomous Engineering（自主工程）。</p>
+<p>當然，這裡的自主性是指在明確工具、規則及任務範圍內完成工作，並不代表 AI 已經能完全獨立承擔產品安全與工程責任。</p>
+<h4><strong>11.3 將工程知識轉換成可執行的規則</strong></h4>
+<p>這可能是最值得其他開發者學習的地方。</p>
+<p>傳統工程知識常常存在於：</p>
+<ul>
+<li>教科書。</li>
+<li>設計手冊。</li>
+<li>工程師經驗。</li>
+<li>CAD 操作習慣。</li>
+<li>製造規範。</li>
+</ul>
+<p>Bos Toys 把這些知識轉成：</p>
+<ul>
+<li>公式。</li>
+<li>Python 函式。</li>
+<li>設計參數。</li>
+<li>測試條件。</li>
+<li>自動化檢查。</li>
+<li>工程報告。</li>
+</ul>
+<p>例如「這個齒輪不能太小」是一種模糊描述。</p>
+<p>但如果轉成：</p>
+<p>\[ z\geq z_{\min} \]</p>
+<p>以及模數、壓力角、齒隙與齒面強度的計算，就變成可以由電腦執行的工程條件。</p>
+<p>這種轉換，是 AI 工程化的重要基礎。</p>
+<h4><strong>11.4 AI 之間可以互相審查</strong></h4>
+<p>這個專案還展示另一個重要概念：</p>
+<p>AI 不應只負責產生答案，也應該有另一個 Agent 負責質疑答案。</p>
+<p>例如：</p>
+<ul>
+<li>設計 Agent：建立齒輪。</li>
+<li>驗證 Agent：重新計算齒輪中心距。</li>
+<li>審查 Agent：檢查是否有干涉。</li>
+<li>修正 Agent：修改 CAD。</li>
+<li>測試 Agent：重新執行檢查。</li>
+</ul>
+<p>這種多 Agent 協作模式，可以降低單一模型的盲點。</p>
+<p>但真正可靠的驗證仍然必須依賴獨立的計算方法、實測數據及適當的工程標準，而不是只讓另一個 AI 再說一次「看起來正確」。</p>
+<h4><strong>十二、對 3D 列印產業的重大影響</strong></h4>
+<p>Bos Toys 也展示了 AI 與桌上型 3D 列印機結合後可能出現的產品開發模式。</p>
+<h4><strong>12.1 從零件製造走向完整機械產品</strong></h4>
+<p>過去很多 3D 列印作品是：</p>
+<ul>
+<li>外殼。</li>
+<li>裝飾品。</li>
+<li>模型。</li>
+<li>展示品。</li>
+<li>簡單支架。</li>
+</ul>
+<p>Bos Toys 則將重點放在具有運動功能的完整產品。</p>
+<p>例如：</p>
+<ul>
+<li>行走恐龍。</li>
+<li>差速器。</li>
+<li>齒輪天文儀。</li>
+<li>機械繪圖機。</li>
+<li>槳船。</li>
+<li>彈珠循環機。</li>
+</ul>
+<p>這意味著桌上型 3D 印表機不再只是製造零件的工具，也可以成為小型機械產品的製造平台。</p>
+<h4><strong>12.2 Print-in-place 的重要性</strong></h4>
+<p>Print-in-place 是將活動零件以適當間隙設計在同一個列印工作中，列印完成後不需要再逐一組裝所有活動關節。</p>
+<p>例如：</p>
+<ul>
+<li>旋轉接頭。</li>
+<li>鉸鏈。</li>
+<li>活動齒輪。</li>
+<li>卡扣。</li>
+<li>彈性結構。</li>
+</ul>
+<p>這可以降低組裝工作量。</p>
+<p>但它對設計的要求更高，必須確保：</p>
+<ol>
+<li>活動零件沒有相互融合。</li>
+<li>間隙足夠。</li>
+<li>零件沒有列印支撐殘留。</li>
+<li>列印後可以順利解除黏結。</li>
+<li>活動結構有足夠的耐久性。</li>
+</ol>
+<p>Bos Toys 的工程手冊特別整理了 Print-in-place 的間隙及設計原則。</p>
+<h4><strong>12.3 個人化製造的可能性</strong></h4>
+<p>假設一個使用者希望製作一台特殊尺寸的挖土機。</p>
+<p>傳統方式可能需要：</p>
+<ol>
+<li>找到類似 CAD 模型。</li>
+<li>下載模型。</li>
+<li>使用 CAD 軟體修改。</li>
+<li>重新調整機構。</li>
+<li>重新輸出 STL。</li>
+<li>重新切片。</li>
+</ol>
+<p>Bos Toys 的參數化架構則讓使用者可以修改設計參數，再由程式重新生成模型。</p>
+<p>例如：</p>
+<pre><code class="language-python">ARM_LENGTH = 120
+BUCKET_WIDTH = 45
+JOINT_CLEARANCE = 0.20
+</code></pre>
+<p>這只是示意參數，實際應以各玩具的設計程式為準。</p>
+<p>未來如果再加入 AI，使用者就可以直接提出：</p>
+<p>「請將挖土機的手臂加長 20%，但保持原本的關節活動範圍。」</p>
+<p>AI 可以調整參數、重建模型，再執行工程檢查。</p>
+<p>這就是從標準化產品走向個人化產品製造的可能方向。</p>
+<h4><strong>十三、對工程教育的意義：讓學生透過實體產品理解物理</strong></h4>
+<p>Bos Toys 對教育的價值，甚至可能比它對一般玩具產業的價值更大。</p>
+<p>因為它把原本分散在不同學科的知識，整合到可以實際操作的機械產品中。</p>
+<h4><strong>13.1 一個玩具就可以連結多個學科</strong></h4>
+<p>例如 Almanac 天文儀：</p>
+<table border="1">
+<thead>
+<tr>
+<th>學科</th>
+<th>涉及知識</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>數學</td>
+<td>比例、齒數、傳動比</td>
+</tr>
+<tr>
+<td>物理</td>
+<td>角速度、旋轉運動</td>
+</tr>
+<tr>
+<td>機械</td>
+<td>齒輪、軸承、支架</td>
+</tr>
+<tr>
+<td>天文</td>
+<td>地球、月球及行星運動</td>
+</tr>
+<tr>
+<td>材料</td>
+<td>PLA、PETG</td>
+</tr>
+<tr>
+<td>製造</td>
+<td>3D 列印及組裝</td>
+</tr>
+<tr>
+<td>資訊</td>
+<td>Python、CAD 自動化</td>
+</tr>
+</tbody>
+</table>
+<p>學生不必只從課本閱讀齒輪比，而可以親手轉動曲柄，觀察行星模型的相對運動。</p>
+<h4><strong>13.2 透過 AI 讓學生進行工程實驗</strong></h4>
+<p>假設學生想知道：</p>
+<p>「如果把齒輪模數從 1.5 改成 2.0，會發生什麼事？」</p>
+<p>AI 可以協助：</p>
+<ol>
+<li>修改齒輪參數。</li>
+<li>重新計算齒輪直徑。</li>
+<li>調整中心距。</li>
+<li>重新建立 CAD。</li>
+<li>檢查齒輪嚙合。</li>
+<li>產生新的列印模型。</li>
+</ol>
+<p>學生可以直接比較兩種設計。</p>
+<p>這比單純背誦齒輪公式更容易理解。</p>
+<h4><strong>13.3 從 STEM 進入 STEAM</strong></h4>
+<p>Bos Toys 也具有藝術與創意教育的價值。</p>
+<p>例如 Rosework：</p>
+<ul>
+<li>數學：極座標曲線。</li>
+<li>機械：齒輪傳動。</li>
+<li>工程：機構設計。</li>
+<li>藝術：圖案創作。</li>
+<li>科技：CAD 與 3D 列印。</li>
+</ul>
+<p>這種整合方式，能讓學生理解科學並不是孤立的學科，而是可以共同創造一個實體作品。</p>
+<h4><strong>十四、如果要自行建立類似 Bos Toys 的 AI 機械設計平台，應該如何實作？</strong></h4>
+<p>這是 Bos Toys 最值得其他開發者複製的部分。</p>
+<p>它的技術不必侷限於玩具，也可以應用於機械零件、教具、家電替換零件、機構原型及小型自動化設備。</p>
+<h4><strong>14.1 建議的整體系統架構</strong></h4>
+<h4><strong>AI Mechanical Product Factory</strong></h4>
+<p><strong>Product Specification Agent</strong></p>
+<p>自然語言需求、產品規格、設計目標</p>
+<p><strong>Research Agent</strong></p>
+<p>材料、機構、公式及專利研究</p>
+<p><strong>Physics Agent</strong></p>
+<p>力學、運動學及物理模擬</p>
+<p><strong>CAD Agent</strong></p>
+<p>Python + SolidCraft CLI / MCP</p>
+<p>參數化零件、組立、關節及動畫</p>
+<p><strong>CAE Agent</strong></p>
+<p>FieldCraft 結構、熱及流體分析</p>
+<p><strong>Print Agent</strong></p>
+<p>網格、方向、公差及切片</p>
+<p><strong>Independent Review Agent</strong></p>
+<p>獨立重新計算、檢查及修正</p>
+<p><strong>Manufacturing Package</strong></p>
+<p>CAD / STEP / STL / 3MF / BOM / Assembly Guide</p>
+<p>這套架構與 Bos Toys 的實際流程非常接近，但進一步加入 FieldCraft 作為 CAE 分析工具。</p>
+<h4><strong>14.2 建議使用的技術</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>系統層級</th>
+<th>建議工具</th>
+<th>工作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI Agent</td>
+<td>Claude / GPT / Local LLM</td>
+<td>需求理解與工作分配</td>
+</tr>
+<tr>
+<td>Agent 協作</td>
+<td>多 Agent Framework</td>
+<td>平行任務及審查</td>
+</tr>
+<tr>
+<td>工具通訊</td>
+<td>MCP</td>
+<td>控制外部工程工具</td>
+</tr>
+<tr>
+<td>CAD</td>
+<td>SolidCraft</td>
+<td>參數化幾何及組立</td>
+</tr>
+<tr>
+<td>CAD 自動化</td>
+<td>Python / Rust</td>
+<td>建模及批次操作</td>
+</tr>
+<tr>
+<td>CAE</td>
+<td>FieldCraft</td>
+<td>結構、熱、流體分析</td>
+</tr>
+<tr>
+<td>幾何檢查</td>
+<td>SolidCraft / FieldCraft</td>
+<td>幾何及網格品質</td>
+</tr>
+<tr>
+<td>列印</td>
+<td>Bambu Studio / OrcaSlicer</td>
+<td>切片及列印準備</td>
+</tr>
+<tr>
+<td>測試</td>
+<td>Python / pytest</td>
+<td>工程自動化測試</td>
+</tr>
+<tr>
+<td>專案管理</td>
+<td>Git</td>
+<td>版本及設計歷史</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>14.3 如何取得 Bos Toys 並重新建置？</strong></h4>
+<p>官方提供了相當完整的重建方式。</p>
+<p>專案需要 Python 3.12，以及已安裝並能從命令列呼叫的 SolidCraft CLI。</p>
+<p>官方文件指出，這套工具鏈是在 macOS 環境使用 SolidCraft 0.65 建置及測試；Windows 使用者需要另外確認 CLI 路徑、字型及切片軟體設定。</p>
+<p>下載：</p>
+<pre><code class="language-bash">git clone https://github.com/wesbos/bos-toys.git
+
+cd bos-toys/toys
+</code></pre>
+<p>建立 Python 環境：</p>
+<pre><code class="language-bash">python3.12 -m venv _shared/.venv
+</code></pre>
+<p>安裝相依套件：</p>
+<pre><code class="language-bash">_shared/.venv/bin/pip install -r _shared/requirements.txt
+</code></pre>
+<p>指定 Python：</p>
+<pre><code class="language-bash">PY=_shared/.venv/bin/python
+</code></pre>
+<p>重新建立 Huck 彈射器：</p>
+<pre><code class="language-bash">$PY 03-flick-catapult/src/build.py
+</code></pre>
+<p>執行列印準備：</p>
+<pre><code class="language-bash">$PY _shared/printkit.py 03-flick-catapult
+</code></pre>
+<p>產生圖片及動畫：</p>
+<pre><code class="language-bash">$PY _shared/renderkit.py 03-flick-catapult
+</code></pre>
+<p>以上是官方文件提供的重建流程。不同玩具可能使用不同參數檔或額外的列印前處理程式。</p>
+<h4><strong>14.4 最值得學習的是 toykit</strong></h4>
+<p>官方還提供共用工具庫：</p>
+<p><code>toys/_shared/toykit.py</code></p>
+<p>它將 SolidCraft 的操作包裝成更容易使用的工程功能。</p>
+<p>包括：</p>
+<ul>
+<li>Sketch。</li>
+<li>齒輪生成。</li>
+<li>Joint 建立。</li>
+<li>碰撞檢查。</li>
+<li>運動動畫。</li>
+</ul>
+<p>官方提供的 <code>example_build.py</code> 是研究如何建立新玩具的重要入口。</p>
+<p><a href="https://github.com/wesbos/bos-toys/blob/main/toys/_shared/example_build.py?utm_source=chatgpt.com">查看 toykit 的建模範例</a></p>
+<p>這個工具庫的意義是：開發者不必每次都從頭撰寫 CAD 建模程式，可以重用既有的機構及幾何功能。</p>
+<h4><strong>十五、Bos Toys 與 SolidCraft、FieldCraft 的結合，可能帶來什麼新突破？</strong></h4>
+<p>這裡值得進一步思考。</p>
+<p>Bos Toys 已經證明：</p>
+<p>AI Agent 可以透過 SolidCraft 自動建立具有機構關係的 CAD 模型，並透過程式進行大量幾何及運動檢查。</p>
+<p>但如果進一步加入 FieldCraft，就可以將設計驗證擴展到材料及物理性能。</p>
+<h4><strong>15.1 三個專案的技術角色</strong></h4>
+<p><strong>SolidCraft</strong></p>
+<p>負責產品幾何、零件、組立及機構設計。</p>
+<p><strong>FieldCraft</strong></p>
+<p>負責結構、熱、動態及流體工程分析。</p>
+<p><strong>Bos Toys</strong></p>
+<p>展示多 Agent 設計、驗證、列印及產品交付流程。</p>
+<p>三者的關係可以理解為：</p>
+<ul>
+<li>SolidCraft：設計產品。</li>
+<li>FieldCraft：驗證產品。</li>
+<li>Bos Toys：展示如何用 AI Agent 將設計及製造串連起來。</li>
+</ul>
+<h4><strong>15.2 以微波爐門開啟機構作為實驗</strong></h4>
+<p>這是一個很適合的實際研究案例。</p>
+<p>假設要設計一個微波爐門開啟機構，包括：</p>
+<ul>
+<li>Door Lever。</li>
+<li>Rotating Shaft。</li>
+<li>Return Spring。</li>
+<li>Door Latch。</li>
+<li>Supporting Bracket。</li>
+</ul>
+<p>可以建立以下工作流程：</p>
+<table border="1">
+<thead>
+<tr>
+<th>階段</th>
+<th>AI 工作</th>
+<th>工程結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>分析 STL 或原始尺寸</td>
+<td>逆向工程資料</td>
+</tr>
+<tr>
+<td>2</td>
+<td>建立參數化 CAD</td>
+<td>SolidCraft 零件</td>
+</tr>
+<tr>
+<td>3</td>
+<td>建立旋轉與連桿關係</td>
+<td>機構組立</td>
+</tr>
+<tr>
+<td>4</td>
+<td>模擬門把操作</td>
+<td>旋轉及位移</td>
+</tr>
+<tr>
+<td>5</td>
+<td>計算槓桿受力</td>
+<td>理論力學結果</td>
+</tr>
+<tr>
+<td>6</td>
+<td>FieldCraft 結構分析</td>
+<td>應力與變形</td>
+</tr>
+<tr>
+<td>7</td>
+<td>比較 PLA、PETG 及其他材料</td>
+<td>材料選擇</td>
+</tr>
+<tr>
+<td>8</td>
+<td>進行列印方向及公差檢查</td>
+<td>製造條件</td>
+</tr>
+<tr>
+<td>9</td>
+<td>產生 STL / 3MF</td>
+<td>實體製造</td>
+</tr>
+<tr>
+<td>10</td>
+<td>實物測試與修正</td>
+<td>最終產品</td>
+</tr>
+</tbody>
+</table>
+<p>其中有一個非常重要的技術問題：</p>
+<p>微波爐門鎖機構涉及安全聯鎖，不能只以一般塑膠零件的結構分析取代原廠安全設計及實際可靠度測試。這個例子適合研究機構及逆向工程，不應直接將未經驗證的列印件用於實際微波爐安全系統。</p>
+<h4><strong>15.3 下一步：讓 AI 進行真正的設計最佳化</strong></h4>
+<p>例如設計一個支架。</p>
+<p>設計參數：</p>
+<p>\[ X=[t,w,h,r] \]</p>
+<p>分別代表：</p>
+<ul>
+<li>\(t\)：厚度。</li>
+<li>\(w\)：寬度。</li>
+<li>\(h\)：肋骨高度。</li>
+<li>\(r\)：圓角半徑。</li>
+</ul>
+<p>希望達到：</p>
+<p>\[ \min_X \; m(X) \]</p>
+<p>並滿足：</p>
+<p>\[ \sigma_{\max}(X)\leq \sigma_{\text{allow}} \]</p>
+<p>\[ \delta_{\max}(X)\leq \delta_{\text{allow}} \]</p>
+<p>AI 可以反覆修改設計，再透過 FieldCraft 計算應力及位移。</p>
+<p>接著比較：</p>
+<table border="1">
+<thead>
+<tr>
+<th>設計</th>
+<th>重量</th>
+<th>最大應力</th>
+<th>最大變形</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>100 g</td>
+<td>需計算</td>
+<td>需計算</td>
+</tr>
+<tr>
+<td>B</td>
+<td>85 g</td>
+<td>需計算</td>
+<td>需計算</td>
+</tr>
+<tr>
+<td>C</td>
+<td>75 g</td>
+<td>需計算</td>
+<td>需計算</td>
+</tr>
+</tbody>
+</table>
+<p>這裡的重量是示意值，其他結果必須實際求解才能填入。</p>
+<p>最後讓最佳化演算法選擇符合條件的設計。</p>
+<p>這才是 AI + CAD + CAE 真正值得期待的發展。</p>
+<h4><strong>十六、Bos Toys 的限制與值得注意的地方</strong></h4>
+<p>目前不能因為這個專案成功展示了 AI Agent 設計 25 種玩具，就認為 AI 已經能完全取代機械工程師。</p>
+<p>仍有幾個重要限制。</p>
+<h4><strong>16.1 模擬通過不等於實物通過</strong></h4>
+<p>目前專案明確說明，大部分玩具尚未完成實體列印測試。</p>
+<p>因此：</p>
+<ul>
+<li>預估飛行距離不等於實際飛行距離。</li>
+<li>預估列印時間不等於所有印表機都會得到相同結果。</li>
+<li>模擬中的齒輪運轉不等於實際長期運轉壽命。</li>
+<li>幾何干涉通過不等於實際裝配一定順利。</li>
+</ul>
+<p>尤其塑膠材料具有各向異性、蠕變、疲勞及環境敏感性。</p>
+<p>這些問題都需要實物測試。</p>
+<h4><strong>16.2 3D 列印材料不能完全依照理想材料模型處理</strong></h4>
+<p>例如 PLA：</p>
+<ul>
+<li>不同廠牌材料性質不同。</li>
+<li>不同列印溫度會影響層間黏著。</li>
+<li>不同列印方向會影響強度。</li>
+<li>長期受力可能產生蠕變。</li>
+<li>高溫環境會降低剛度。</li>
+</ul>
+<p>所以 AI 不能只根據一個固定的彈性模數，就保證所有列印零件都符合設計要求。</p>
+<h4><strong>16.3 AI Agent 可能產生共同盲點</strong></h4>
+<p>如果設計 Agent 與審查 Agent 使用相同的錯誤假設，即使兩者都認為設計正確，也可能同時犯錯。</p>
+<p>因此真正的工程驗證應該包含：</p>
+<ol>
+<li>不同的計算方法。</li>
+<li>獨立的理論解析。</li>
+<li>實際尺寸測量。</li>
+<li>材料試驗。</li>
+<li>實物運動測試。</li>
+<li>長期耐久測試。</li>
+</ol>
+<h4><strong>16.4 安全設計不可忽視</strong></h4>
+<p>Bos Toys 包含彈射器、空氣火箭及旋轉飛行玩具。</p>
+<p>官方已對部分產品設定年齡及使用警告，例如 Whirlseed 和 Gyrewing 的戶外使用與年齡限制，也提醒不得將發射器瞄準人或動物。</p>
+<p>這些規範應該在列印、組裝及使用前仔細閱讀。</p>
+<h4><strong>十七、最終評價：Bos Toys 代表 AI 從數位內容生成跨入實體工程開發</strong></h4>
+<p>Bos Toys 的意義可以歸納為五個重大轉變。</p>
+<table border="1">
+<thead>
+<tr>
+<th>轉變</th>
+<th>過去的方式</th>
+<th>Bos Toys 展示的方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>設計方式</td>
+<td>人工 CAD 操作</td>
+<td>AI Agent 自動建模</td>
+</tr>
+<tr>
+<td>工程計算</td>
+<td>人工計算</td>
+<td>物理模型與程式計算</td>
+</tr>
+<tr>
+<td>品質檢查</td>
+<td>人工逐項檢查</td>
+<td>自動化工程測試</td>
+</tr>
+<tr>
+<td>產品審查</td>
+<td>人類工程師</td>
+<td>獨立 AI Reviewer 輔助</td>
+</tr>
+<tr>
+<td>製造準備</td>
+<td>人工切片</td>
+<td>自動列印檢查與 3MF 生成</td>
+</tr>
+</tbody>
+</table>
+<p>但最重要的並不是它完成了多少個玩具，而是它建立了一種新的工作方法：</p>
+<p><strong>AI 不再只負責提出設計構想，而是必須交付一個可以被檢查、可以被修改、可以被製造，而且有工程證據支持的產品。</strong></p>
+<p>這種思維可能會延伸到：</p>
+<ul>
+<li>機械零件設計。</li>
+<li>家電替換零件。</li>
+<li>機器人機構。</li>
+<li>自動化設備。</li>
+<li>教育機械教具。</li>
+<li>3D 列印產品。</li>
+<li>小型工業設備。</li>
+<li>個人化製造。</li>
+</ul>
+<p>尤其當 SolidCraft 這類參數化 CAD 工具、FieldCraft 這類 CAE 系統，以及多 Agent AI 結合後，將有機會形成一套新的開源工程開發生態系。</p>
+<p><strong>過去：人類使用 CAD 設計零件，再使用 CAE 驗證零件。</strong></p>
+<p><strong>未來：人類定義工程目標，AI Agent 自動設計、模擬、檢查、修正，再由人類審核並透過實物測試確認。</strong></p>
+<p>這才是 Bos Toys 最值得關注的技術意義。</p>
+<h1 id="h000041">FieldCraft</h1>
+<!-- MathJax Configuration -->
+<p>
+<script>
+window.MathJax = {
+    tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true
+    },
+    startup: {
+        typeset: true
+    }
+};
+</script>
+</p>
+<!-- MathJax Loader -->
+<p>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js">
+
+</script>
+</p>
+<p><a href="https://github.com/tangency-labs/fieldcraft">https://github.com/tangency-labs/fieldcraft</a> </p>
+<h4><strong>FieldCraft：開源 AI 工程模擬平台的架構、功能、應用與未來產業影響</strong></h4>
+<p>FieldCraft 是一個非常值得注意的開源工程軟體專案。它不是一般的 3D CAD 建模工具，也不只是將既有 FEA（有限元素分析）軟體包裝成圖形介面的程式。</p>
+<p>它真正想建立的是一套以 Rust 從頭開發的開源 CAE（Computer-Aided Engineering，電腦輔助工程）系統，將以下能力整合在同一個平台：</p>
+<ol>
+<li>CAD 幾何模型匯入。</li>
+<li>自動化有限元素網格生成。</li>
+<li>結構力學分析。</li>
+<li>非線性材料及大變形分析。</li>
+<li>熱傳導與熱應力分析。</li>
+<li>顯式動態碰撞分析。</li>
+<li>CFD 流體分析。</li>
+<li>AI Agent 透過 MCP 自動執行工程模擬。</li>
+<li>與 Abaqus、Nastran、LS-DYNA 等工業分析系統交換資料。</li>
+</ol>
+<p>最值得注意的是，它將傳統上需要工程師花費大量時間操作的 CAE 工作，轉換成可以由桌面程式、命令列及 AI Agent 使用同一套命令執行的工程流程。</p>
+<p>這代表 AI 未來可能不只是協助工程師建立 3D 零件，而是進一步參與工程分析、性能評估及設計最佳化。</p>
+<h4><strong>一、FieldCraft 究竟要解決什麼問題？</strong></h4>
+<p>要理解 FieldCraft 的價值，必須先了解 CAD 與 CAE 的差異。</p>
+<h4><strong>1.1 CAD 與 CAE 是兩個不同的工程領域</strong></h4>
+<p>CAD 主要處理的是：</p>
+<ul>
+<li>零件的形狀。</li>
+<li>幾何尺寸。</li>
+<li>孔洞及曲面。</li>
+<li>零件組立。</li>
+<li>工程圖。</li>
+<li>設計參數。</li>
+</ul>
+<p>CAE 則進一步研究：</p>
+<ul>
+<li>零件受到外力時是否會變形？</li>
+<li>材料是否會產生永久變形？</li>
+<li>零件是否會因為溫度升高而損壞？</li>
+<li>機構受到衝擊時是否會斷裂？</li>
+<li>空氣或水流經零件時會產生多大阻力？</li>
+<li>機械結構是否會發生共振？</li>
+</ul>
+<p>舉例來說，使用 CAD 畫出一個鋁合金支架，只能知道它的幾何形狀。</p>
+<p>但工程師真正關心的是：</p>
+<blockquote>
+<p>如果支架末端承受 1000 N 的力量，支架會彎曲多少？最大應力在哪裡？是否超過材料的降伏強度？</p>
+</blockquote>
+<p>這就是 CAE 的工作。</p>
+<p><strong>CAD：建立幾何模型</strong></p>
+<p>描述零件的形狀與尺寸。</p>
+<p><strong>CAE：計算工程性能</strong></p>
+<p>分析應力、變形及安全性。</p>
+<h4><strong>1.2 傳統 CAE 軟體的問題</strong></h4>
+<p>目前工業界常見的 CAE 軟體包括：</p>
+<ul>
+<li>Abaqus</li>
+<li>ANSYS Mechanical</li>
+<li>MSC Nastran</li>
+<li>LS-DYNA</li>
+<li>COMSOL Multiphysics</li>
+</ul>
+<p>這些工具具有成熟的分析能力，但也有一些共同的使用門檻：</p>
+<ol>
+<li>必須熟悉複雜的操作介面。</li>
+<li>必須知道如何建立有限元素網格。</li>
+<li>必須理解材料模型及邊界條件。</li>
+<li>必須正確設定載荷與約束。</li>
+<li>必須了解求解器的收斂條件。</li>
+<li>必須具備解讀分析結果的工程知識。</li>
+</ol>
+<p>因此，CAE 並不像一般 CAD 建模一樣，只要會操作軟體就能得到有用的成果。</p>
+<p>FieldCraft 的企圖，就是讓這些工程分析能力有一個更容易自動化、可程式化及可供 AI 使用的開源入口。</p>
+<h4><strong>二、FieldCraft 的整體技術架構</strong></h4>
+<p>FieldCraft 最重要的特色，是它並沒有把桌面 GUI 當作唯一的操作方式。</p>
+<p>根據 GitHub README 的架構說明，它採用同一套底層工程命令，讓三種不同的操作介面共同使用：</p>
+<ul>
+<li>Desktop Application。</li>
+<li>Command Line Interface（CLI）。</li>
+<li>Model Context Protocol（MCP）。</li>
+</ul>
+<p>這是它與傳統 CAE 軟體非常值得比較的地方。</p>
+<h4><strong>FieldCraft 整體架構</strong></h4>
+<p><strong>使用者 / AI Agent</strong></p>
+<p>工程師、Claude、GPT、Local LLM</p>
+<p><strong>Desktop</strong></p>
+<p>GUI 操作</p>
+<p><strong>CLI</strong></p>
+<p>命令執行</p>
+<p><strong>MCP</strong></p>
+<p>AI 工具介面</p>
+<p><strong>Shared Command / Application Layer</strong></p>
+<p>共同使用同一套工程命令、模型狀態與求解流程</p>
+<p><strong>Geometry / Meshing</strong></p>
+<p>幾何解析及網格生成</p>
+<p><strong>Material / Model</strong></p>
+<p>材料及物理模型</p>
+<p><strong>FEA Solvers</strong></p>
+<p>結構、熱、動態求解</p>
+<p><strong>CFD Solver</strong></p>
+<p>流體計算</p>
+<p><strong>工程分析結果</strong></p>
+<p>Stress、Strain、Displacement、Temperature、Flow、Reaction Forces</p>
+<p>這個架構有一個重要意義：</p>
+<p><strong>AI 不需要另外開發一套 CAE 軟體，只要能透過 MCP 呼叫 FieldCraft 所提供的工程命令，就能執行與 GUI 使用者相同的分析流程。</strong></p>
+<p>這也讓 FieldCraft 有機會成為不同 AI 模型共同使用的工程計算平台。</p>
+<p>原始專案目前採用 MIT 或 Apache-2.0 雙授權，並提供 Windows、macOS、Linux、瀏覽器版本及 CLI。README 所列的正式發布版本為 0.8.1。</p>
+<h4><strong>三、第一個核心技術：自動化 Mesh Generation（有限元素網格生成）</strong></h4>
+<p>如果說 CAD 幾何模型是工程分析的原料，那麼 Mesh（網格）就是有限元素分析真正計算的基礎。</p>
+<p>這是 FieldCraft 最值得研究的技術之一。</p>
+<h4><strong>3.1 為什麼需要 Mesh？</strong></h4>
+<p>假設有一個實心鋁合金支架：</p>
+<p>電腦不能直接用一個簡單公式計算所有複雜幾何形狀的應力，因此必須把零件切分成大量小型元素。</p>
+<p>例如：</p>
+<ul>
+<li>一個大型零件可能有數萬個元素。</li>
+<li>每個元素包含數個節點。</li>
+<li>每個節點有位移自由度。</li>
+<li>每個元素根據材料與幾何計算剛度。</li>
+<li>最後組合成整體結構的方程式。</li>
+</ul>
+<p>在線性靜態結構分析中，最基本的方程式為：</p>
+<p>\[ [K]\{u\}=\{F\} \]</p>
+<p>其中：</p>
+<ul>
+<li>\(K\)：整體剛度矩陣。</li>
+<li>\(u\)：節點位移向量。</li>
+<li>\(F\)：外力向量。</li>
+</ul>
+<p>因此，網格品質會直接影響計算結果的精確性與穩定性。</p>
+<h4><strong>3.2 四面體網格（Tetrahedral Mesh）</strong></h4>
+<p>四面體（Tetrahedron）具有四個角落節點，是自動網格生成常用的元素。</p>
+<p>FieldCraft 支援：</p>
+<table border="1">
+<thead>
+<tr>
+<th>元素</th>
+<th>節點數</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tet4</td>
+<td>4</td>
+<td>線性四面體</td>
+</tr>
+<tr>
+<td>Tet10</td>
+<td>10</td>
+<td>二次四面體</td>
+</tr>
+</tbody>
+</table>
+<p>Tet4 的優點是容易自動填滿複雜幾何。</p>
+<p>Tet10 則增加邊中間節點，能更好地描述曲面及彎曲變形。</p>
+<p>FieldCraft 使用 Constrained Delaunay Tetrahedralization（受限 Delaunay 四面體剖分），並結合：</p>
+<ul>
+<li>精確幾何判斷。</li>
+<li>Delaunay Refinement。</li>
+<li>網格平滑。</li>
+<li>Sliver Removal（消除扁薄四面體）。</li>
+<li>網格有效性檢查。</li>
+</ul>
+<p>這裡的 Exact Predicates 很重要。</p>
+<p>一般幾何計算可能因為浮點數誤差，把原本位於同一平面的點誤判為不共面，或把相交關係判斷錯誤。</p>
+<p>在網格生成時，這種錯誤可能造成：</p>
+<ul>
+<li>元素翻轉。</li>
+<li>網格破裂。</li>
+<li>非流形結構。</li>
+<li>不合法的體積元素。</li>
+</ul>
+<p>FieldCraft 將精確幾何判斷與網格有效性檢查納入網格生成流程，降低這些問題。</p>
+<h4><strong>3.3 六面體網格（Hexahedral Mesh）：FieldCraft 的重要技術特色</strong></h4>
+<p>六面體（Hexahedron）通常具有八個角落節點。</p>
+<p>FieldCraft 支援：</p>
+<table border="1">
+<thead>
+<tr>
+<th>元素</th>
+<th>節點數</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hex8</td>
+<td>8</td>
+<td>線性六面體</td>
+</tr>
+<tr>
+<td>Hex20</td>
+<td>20</td>
+<td>二次六面體</td>
+</tr>
+</tbody>
+</table>
+<p>Hex20 額外具有十二個邊中間節點，適合分析彎曲、應力梯度及曲面結構。</p>
+<p>為什麼 Hex Mesh 如此重要？</p>
+<p>在許多工程問題中，品質良好的六面體網格可以比同等規模的四面體網格更有效率地描述變形與應力分布。</p>
+<p>但 Hex Mesh 的最大困難，是複雜幾何很難自動切割成規則的六面體區域。</p>
+<p>例如：</p>
+<p>一個有圓孔、圓角及彎曲面的 L 型支架，很難直接用一個簡單的 Sweep 操作完成全六面體網格。</p>
+<p>FieldCraft 採取了幾種不同的方式。</p>
+<p><strong>A. Sweep Mesh</strong></p>
+<p>沿著指定方向將截面掃掠成三維網格。</p>
+<p>適合：</p>
+<ul>
+<li>長方形支架。</li>
+<li>軸類零件。</li>
+<li>管狀零件。</li>
+<li>等截面結構。</li>
+</ul>
+<p><strong>B. Mapped Mesh</strong></p>
+<p>利用已知的幾何區域及對應關係，建立規則的六面體網格。</p>
+<p>適合：</p>
+<ul>
+<li>規則幾何。</li>
+<li>可分割成六面體區塊的零件。</li>
+<li>對網格方向有要求的結構。</li>
+</ul>
+<p><strong>C. Multi-block Hex Mesh</strong></p>
+<p>先把複雜零件分割成不同區塊，再讓每個區塊分別生成六面體網格。</p>
+<p>例如一個具有兩個孔洞的 L 型支架，可以先分成 30 個 Cell，再將各個區塊的網格接合成一個連續網格。</p>
+<p><strong>D. Octree All-Hex Mesh</strong></p>
+<p>這是 FieldCraft 特別值得關注的技術。</p>
+<p>Octree 是一種空間分割方法。</p>
+<p>它會將三維空間逐層細分成較小的立方體，再根據幾何表面、曲率、厚度及狹窄區域進行細化。</p>
+<p>它的價值在於：</p>
+<p>傳統 Sweep Mesh 通常要求零件幾何具有適合掃掠的拓樸結構，而 Octree 可以採取更一般化的方式處理複雜零件。</p>
+<p>FieldCraft 的 README 已展示使用 Octree 對一般零件生成全六面體網格的能力。</p>
+<h4><strong>3.4 O-grid：圓孔附近的網格技術</strong></h4>
+<p>在機械零件中，圓孔周圍通常是應力集中區域。</p>
+<p>如果直接使用不規則網格，可能無法充分描述孔洞周圍的應力變化。</p>
+<p>O-grid 的概念是在圓孔周圍建立環狀網格，再向外延伸。</p>
+<p>它可以：</p>
+<ul>
+<li>保持圓孔周圍網格規則。</li>
+<li>改善元素形狀。</li>
+<li>控制孔洞周圍的網格密度。</li>
+<li>更好地描述應力集中。</li>
+</ul>
+<p>FieldCraft 在其 L 型支架案例中，展示了圓孔周圍的 O-grid 與圓角區域的漸變網格。</p>
+<h4><strong>3.5 為什麼這個功能具有產業價值？</strong></h4>
+<p>傳統 CAE 工程師常常必須花費大量時間處理網格。</p>
+<p>一個零件幾何設計完成後，仍可能需要：</p>
+<ol>
+<li>移除不必要的小孔。</li>
+<li>合併過度分割的曲面。</li>
+<li>修補幾何缺口。</li>
+<li>分割幾何區域。</li>
+<li>設定網格尺寸。</li>
+<li>生成網格。</li>
+<li>檢查網格品質。</li>
+<li>重新調整失敗區域。</li>
+</ol>
+<p>FieldCraft 將這些操作提供為可以由命令呼叫的功能。</p>
+<p>尤其是：</p>
+<ul>
+<li><code>geometry.defeature</code></li>
+<li><code>geometry.partition</code></li>
+<li><code>mesh.hex.generate</code></li>
+<li><code>mesh.hex.blocks</code></li>
+<li><code>mesh.hex.octree</code></li>
+<li><code>mesh.tet.generate</code></li>
+<li><code>mesh.verify</code></li>
+</ul>
+<p>這些命令對 AI Agent 非常重要，因為它們讓網格生成不再只是 GUI 操作，而成為可以自動執行的工程流程。</p>
+<h4><strong>四、第二個核心技術：有限元素分析 FEA</strong></h4>
+<p>Structural Analysis</p>
+<p>FieldCraft 並非只負責生成網格，它還有自己的有限元素求解器。</p>
+<p>這是它與單純的前處理器（Preprocessor）最大的差異。</p>
+<h4><strong>4.1 線性靜態分析（Linear Static Analysis）</strong></h4>
+<p>這是最基本的結構分析。</p>
+<p>例如：</p>
+<p>一個固定在牆上的支架，末端受到 1000 N 的垂直力量。</p>
+<p>FieldCraft 可以設定：</p>
+<ul>
+<li>材料。</li>
+<li>固定面。</li>
+<li>施力位置。</li>
+<li>網格。</li>
+<li>分析步驟。</li>
+</ul>
+<p>然後計算：</p>
+<ul>
+<li>X、Y、Z 方向位移。</li>
+<li>von Mises 應力。</li>
+<li>主應力。</li>
+<li>反作用力。</li>
+<li>結構變形。</li>
+</ul>
+<p>最基本的線性彈性關係是：</p>
+<p>\[ \sigma=E\varepsilon \]</p>
+<p>其中：</p>
+<ul>
+<li>\(\sigma\)：應力。</li>
+<li>\(E\)：楊氏係數。</li>
+<li>\(\varepsilon\)：應變。</li>
+</ul>
+<p>這個關係適用於小變形、線性彈性材料的情況。</p>
+<p>FieldCraft 的線性求解器使用稀疏矩陣方法，包括：</p>
+<ul>
+<li>Sparse Cholesky。</li>
+<li>Nested Dissection。</li>
+<li>Block Lanczos。</li>
+</ul>
+<p>這些方法分別用於求解大型稀疏結構方程式與模態問題。</p>
+<h4><strong>4.2 Modal Analysis（模態分析）</strong></h4>
+<p>機械設備不只是要承受靜態力量，也可能因為週期性震動而發生共振。</p>
+<p>模態分析的基本方程式為：</p>
+<p>\[ [K]\phi=\omega^2[M]\phi \]</p>
+<p>其中：</p>
+<ul>
+<li>\(K\)：剛度矩陣。</li>
+<li>\(M\)：質量矩陣。</li>
+<li>\(\phi\)：振動模態。</li>
+<li>\(\omega\)：自然角頻率。</li>
+</ul>
+<p>自然頻率：</p>
+<p>\[ f=\frac{\omega}{2\pi} \]</p>
+<p>例如：</p>
+<ul>
+<li>馬達支架。</li>
+<li>風扇葉片。</li>
+<li>機械手臂。</li>
+<li>自行車曲柄。</li>
+<li>機械設備底座。</li>
+</ul>
+<p>都可能需要模態分析。</p>
+<p>如果設備的運轉頻率接近結構自然頻率，就可能產生振幅放大的共振問題。</p>
+<p>FieldCraft 已具備線性頻率分析能力，並能顯示模態形狀及頻率。</p>
+<h4><strong>4.3 Nonlinear FEA（非線性有限元素分析）</strong></h4>
+<p>這是 FieldCraft 非常重要的發展。</p>
+<p>一般線性分析假設：</p>
+<ul>
+<li>材料遵循線性應力應變關係。</li>
+<li>變形不大。</li>
+<li>幾何關係可以近似不變。</li>
+</ul>
+<p>但真實機械零件不一定符合這些假設。</p>
+<p>例如：</p>
+<ul>
+<li>橡膠密封圈。</li>
+<li>塑膠卡扣。</li>
+<li>金屬彎折。</li>
+<li>大變形薄板。</li>
+<li>彈性體墊片。</li>
+</ul>
+<p>這些情況可能需要非線性分析。</p>
+<p>FieldCraft 已具備 Newton–Raphson 非線性靜態求解器，支援大變形、塑性與橡膠材料模型。</p>
+<p>Newton–Raphson 的基本迭代概念為：</p>
+<p>\[ K_T(u_i)\Delta u_i=R(u_i) \]</p>
+<p>其中：</p>
+<ul>
+<li>\(K_T\)：切線剛度矩陣。</li>
+<li>\(u_i\)：目前的位移狀態。</li>
+<li>\(R\)：不平衡力。</li>
+<li>\(\Delta u_i\)：下一次迭代的修正量。</li>
+</ul>
+<p>透過反覆計算，使外力與內部反力逐漸達到平衡。</p>
+<h4><strong>4.4 塑性材料模型</strong></h4>
+<p>FieldCraft 支援 J2 Plasticity，並包含：</p>
+<ul>
+<li>Isotropic Hardening。</li>
+<li>Kinematic Hardening。</li>
+<li>Johnson–Cook Plasticity。</li>
+<li>Johnson–Cook Damage。</li>
+</ul>
+<p>塑性分析可以描述材料超過降伏條件後，產生永久變形的情況。</p>
+<p>例如鋁合金支架受到過大力量，卸載後仍然無法完全回復原來形狀。</p>
+<p>這就不能只用線性彈性分析處理。</p>
+<h4><strong>4.5 橡膠及超彈性材料</strong></h4>
+<p>FieldCraft 支援：</p>
+<table border="1">
+<thead>
+<tr>
+<th>材料模型</th>
+<th>主要應用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Neo-Hookean</td>
+<td>基本橡膠材料</td>
+</tr>
+<tr>
+<td>Mooney–Rivlin</td>
+<td>橡膠及彈性體</td>
+</tr>
+<tr>
+<td>Yeoh</td>
+<td>大變形橡膠</td>
+</tr>
+<tr>
+<td>J2 Plasticity</td>
+<td>金屬塑性變形</td>
+</tr>
+<tr>
+<td>Johnson–Cook</td>
+<td>高應變率及溫度相關塑性</td>
+</tr>
+<tr>
+<td>Orthotropic Elasticity</td>
+<td>具有方向性材料</td>
+</tr>
+</tbody>
+</table>
+<p>例如橡膠密封圈被壓縮 25%，它的變形與內部應力並不是線性關係。</p>
+<p>FieldCraft 的 <code>rubber-seal</code> 範例就是用 Mooney–Rivlin 材料模型分析橡膠密封圈的大變形。</p>
+<p>README 的範例顯示，其計算壓縮力與理論解析值相差約 3%。這是一個比單純展示彩色應力圖更有意義的驗證方式。</p>
+<h4><strong>五、第三個核心技術：Explicit Dynamics（顯式動態分析）</strong></h4>
+<p>Impact / Collision / Transient Dynamics</p>
+<p>這是 FieldCraft 可以進一步應用於衝擊、碰撞及快速變形問題的能力。</p>
+<h4><strong>5.1 Implicit 與 Explicit 的差異</strong></h4>
+<p>傳統結構分析通常使用 Implicit Method。</p>
+<p>它在每個時間步驟中，需要解決整體平衡方程式。</p>
+<p>Explicit Method 則使用顯式時間積分方法，通常不需要在每個時間步進行大型全域剛度矩陣求解。</p>
+<p>FieldCraft 的顯式動力學使用中央差分法（Central Difference Method），並採用集中質量矩陣及穩定時間步長。</p>
+<p>其概念式為：</p>
+<p>\[ M\ddot{u}=F_{\text{external}}-F_{\text{internal}} \]</p>
+<p>其中：</p>
+<ul>
+<li>\(M\)：質量矩陣。</li>
+<li>\(\ddot{u}\)：加速度。</li>
+<li>\(F_{\text{external}}\)：外部力量。</li>
+<li>\(F_{\text{internal}}\)：內部結構力量。</li>
+</ul>
+<h4><strong>5.2 實際案例：支架從高處掉落</strong></h4>
+<p>FieldCraft 的 <code>drop-test</code> 範例：</p>
+<ul>
+<li>鋁合金 L 型支架。</li>
+<li>高度 2 公尺。</li>
+<li>地面傾斜 15 度。</li>
+<li>使用顯式動態分析。</li>
+<li>考慮重力及剛性地面。</li>
+<li>材料包含塑性行為。</li>
+</ul>
+<p>README 記載，這個案例使用約 1,911 個 Hex8 元素，進行 1 ms 的衝擊分析。</p>
+<p>分析結果包括：</p>
+<ul>
+<li>撞擊瞬間的應力波傳遞。</li>
+<li>支架彎曲。</li>
+<li>圓角附近的 von Mises 應力。</li>
+<li>動能轉換。</li>
+<li>系統能量平衡。</li>
+</ul>
+<p>這個案例的價值在於，它不只是計算一個零件受力後變形多少，而是模擬一個隨時間變化的物理事件。</p>
+<h4><strong>5.3 可能的實際應用</strong></h4>
+<p><strong>汽車碰撞</strong></p>
+<p>車體結構、碰撞吸能及塑性變形。</p>
+<p><strong>產品落摔</strong></p>
+<p>家電、電子產品及外殼耐衝擊性。</p>
+<p><strong>金屬成形</strong></p>
+<p>塑性變形及快速載入。</p>
+<p><strong>機械衝擊</strong></p>
+<p>設備振動及衝擊負載。</p>
+<p>但要注意，FieldCraft 目前的顯式求解器不能直接等同於成熟汽車碰撞分析系統。完整汽車碰撞還需要複雜接觸、材料失效、焊點、乘員約束系統及大量驗證。</p>
+<h4><strong>六、第四個核心技術：Heat Transfer（熱傳導與熱應力）</strong></h4>
+<p>Thermal Analysis</p>
+<p>熱分析是另一個很有價值的工程功能。</p>
+<p>例如一個鋁合金支架的一端接近高溫設備，另一端固定在低溫機架上。</p>
+<p>溫度不均勻可能導致熱膨脹，進而產生額外應力。</p>
+<h4><strong>6.1 熱傳導的基本原理</strong></h4>
+<p>Fourier's Law：</p>
+<p>\[ \vec q=-k\nabla T \]</p>
+<p>其中：</p>
+<ul>
+<li>\(q\)：熱通量。</li>
+<li>\(k\)：熱傳導係數。</li>
+<li>\(T\)：溫度。</li>
+</ul>
+<p>對於一個穩態熱傳導問題，可以求出零件各位置的溫度分布。</p>
+<h4><strong>6.2 FieldCraft 的熱分析能力</strong></h4>
+<p>目前支援：</p>
+<ul>
+<li>Steady-state Heat Transfer。</li>
+<li>Transient Heat Transfer。</li>
+<li>Heat Flux。</li>
+<li>Convection。</li>
+<li>Radiation。</li>
+<li>Internal Heat Sources。</li>
+<li>Thermal Strain。</li>
+<li>Coupled Temperature–Displacement。</li>
+</ul>
+<h4><strong>6.3 熱膨脹造成的變形</strong></h4>
+<p>最簡單的一維熱膨脹公式：</p>
+<p>\[ \Delta L=\alpha L\Delta T \]</p>
+<p>其中：</p>
+<ul>
+<li>\(\alpha\)：熱膨脹係數。</li>
+<li>\(L\)：原始長度。</li>
+<li>\(\Delta T\)：溫度變化。</li>
+</ul>
+<p>假設鋁合金零件長度為 100 mm，熱膨脹係數取 \(23\times10^{-6}/K\)，溫度上升 100 K：</p>
+<p>\[ \Delta L=0.23\text{ mm} \]</p>
+<p>這個變形對一般大型結構可能不大，但對精密機械、光學平台及高精度定位機構可能相當重要。</p>
+<h4><strong>6.4 電子設備散熱</strong></h4>
+<p>可能的應用包括：</p>
+<ul>
+<li>PCB 散熱。</li>
+<li>CPU 散熱器。</li>
+<li>馬達外殼。</li>
+<li>電池模組。</li>
+<li>LED 燈具。</li>
+<li>工業電源。</li>
+</ul>
+<p>更重要的是，FieldCraft 已經具備熱應力耦合的基礎能力。</p>
+<p>也就是說，不只是計算溫度，而是將溫度變化對結構造成的變形與應力納入分析。</p>
+<h4><strong>七、第五個核心技術：CFD 與 Lattice Boltzmann Method</strong></h4>
+<p>Computational Fluid Dynamics</p>
+<p>這是 FieldCraft 最有意思的功能之一。</p>
+<p>傳統 CFD 常使用 Finite Volume Method（FVM），例如 OpenFOAM 所採用的數值計算架構。</p>
+<p>FieldCraft 則已經實作 Lattice Boltzmann Method（LBM）。</p>
+<h4><strong>7.1 LBM 是什麼？</strong></h4>
+<p>LBM 與傳統 CFD 的數學表達方式不同。</p>
+<p>傳統 CFD 通常直接求解：</p>
+<ul>
+<li>Navier–Stokes 方程式。</li>
+<li>質量守恆。</li>
+<li>動量守恆。</li>
+<li>能量守恆。</li>
+</ul>
+<p>LBM 則使用格點上的粒子分布函數，模擬流體在離散速度方向上的運動與碰撞。</p>
+<p>其基本方程式可以表示為：</p>
+<p>\[ f_i(\mathbf{x}+\mathbf{c}_i\Delta t,t+\Delta t) = f_i(\mathbf{x},t)+\Omega_i \]</p>
+<p>其中：</p>
+<ul>
+<li>\(f_i\)：第 \(i\) 個離散方向的分布函數。</li>
+<li>\(\mathbf{c}_i\)：離散速度方向。</li>
+<li>\(\Omega_i\)：碰撞運算項。</li>
+</ul>
+<p>透過大量格點的局部運算，可以重建流體的宏觀速度、密度及壓力分布。</p>
+<h4><strong>7.2 D3Q19 是什麼？</strong></h4>
+<p>FieldCraft 使用 D3Q19 Lattice Boltzmann 架構。</p>
+<p>D3Q19 的意義是：</p>
+<ul>
+<li>D3：三維空間。</li>
+<li>Q19：每個格點使用 19 個離散速度方向。</li>
+</ul>
+<p>這種方法適合處理許多流體流動問題。</p>
+<p>FieldCraft 的流體分析包括：</p>
+<ul>
+<li>D3Q19 LBM。</li>
+<li>Two-Relaxation-Time（TRT）。</li>
+<li>Guo Forcing。</li>
+<li>固定及移動壁面。</li>
+<li>速度及壓力邊界條件。</li>
+<li>障礙物表面作用力。</li>
+<li>流體質量監測。</li>
+</ul>
+<h4><strong>7.3 實際案例：空氣流經 L 型支架</strong></h4>
+<p>FieldCraft 的 <code>flow-past</code> 範例：</p>
+<ul>
+<li>空氣密度：1.2 kg/m³。</li>
+<li>動力黏度：\(1.8\times10^{-5}\) Pa·s。</li>
+<li>入口速度：25 mm/s。</li>
+<li>使用 D3Q19 Lattice Boltzmann。</li>
+<li>計算支架周圍的流場。</li>
+</ul>
+<p>可以分析：</p>
+<ol>
+<li>空氣流速分布。</li>
+<li>壓力分布。</li>
+<li>尾流（Wake）。</li>
+<li>支架表面受到的流體作用力。</li>
+<li>阻力（Drag）。</li>
+<li>流體質量變化。</li>
+</ol>
+<p>這讓 FieldCraft 不只可以分析結構，也能開始處理流體與結構之間的工程問題。</p>
+<h4><strong>7.4 LBM 的優勢與限制</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>LBM</th>
+<th>傳統 FVM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>基本計算</td>
+<td>格點分布函數</td>
+<td>控制體積守恆方程</td>
+</tr>
+<tr>
+<td>平行化</td>
+<td>局部計算，容易平行化</td>
+<td>依離散及求解器而定</td>
+</tr>
+<tr>
+<td>複雜幾何</td>
+<td>需要處理邊界 voxelization</td>
+<td>可使用非結構網格</td>
+</tr>
+<tr>
+<td>可壓縮流</td>
+<td>需選擇適當模型</td>
+<td>可使用專門可壓縮求解器</td>
+</tr>
+<tr>
+<td>多相流</td>
+<td>可使用特定 LBM 模型</td>
+<td>有成熟多相模型</td>
+</tr>
+<tr>
+<td>高雷諾數湍流</td>
+<td>需要 LES 等模型</td>
+<td>有成熟 RANS、LES、DNS 方法</td>
+</tr>
+</tbody>
+</table>
+<p>FieldCraft 的 LBM 並不代表可以取代所有 OpenFOAM 或 ANSYS Fluent 的 CFD 功能。</p>
+<p>例如航空器高速可壓縮流、複雜燃燒、多相化學反應及大型湍流問題，都需要更多專門模型。</p>
+<h4><strong>7.5 流體與熱傳導的結合</strong></h4>
+<p>這是值得特別注意的方向。</p>
+<p>FieldCraft 已經支援流體與固體之間的共軛熱傳（Conjugate Heat Transfer）。</p>
+<p>例如：</p>
+<p>一個散熱器：</p>
+<ul>
+<li>固體散熱片具有熱傳導係數。</li>
+<li>空氣具有流速與黏度。</li>
+<li>固體內部產生熱源。</li>
+<li>空氣帶走熱量。</li>
+<li>固體與流體界面交換熱量。</li>
+</ul>
+<p>這種分析比單純的熱傳導更接近實際產品的散熱環境。</p>
+<p>FieldCraft 的 Roadmap 亦將 LBM 延伸到非牛頓流體、多相流、自由液面、熱流及更複雜的流固耦合。必須區分已完成項目與仍在規劃的功能。</p>
+<h4><strong>八、第六個核心技術：材料、元素與工程模型</strong></h4>
+<p>FieldCraft 的價值不只是求解器數量，而是它已建立相當廣泛的有限元素模型。</p>
+<h4><strong>8.1 元素類型</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>元素分類</th>
+<th>FieldCraft 支援的代表項目</th>
+<th>主要用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3D Solid</td>
+<td>Tet4、Tet10、Hex8、Hex20、Wedge6</td>
+<td>三維實體</td>
+</tr>
+<tr>
+<td>2D</td>
+<td>Plane Stress、Plane Strain、Axisymmetric</td>
+<td>二維結構</td>
+</tr>
+<tr>
+<td>Beam</td>
+<td>Euler–Bernoulli、Timoshenko</td>
+<td>梁與桿件</td>
+</tr>
+<tr>
+<td>Shell</td>
+<td>MITC3、MITC4</td>
+<td>薄板及殼體</td>
+</tr>
+<tr>
+<td>Truss</td>
+<td>Rod、Truss</td>
+<td>軸向受力結構</td>
+</tr>
+<tr>
+<td>Spring</td>
+<td>Spring、Dashpot</td>
+<td>彈簧及阻尼</td>
+</tr>
+<tr>
+<td>Mass</td>
+<td>Point Mass</td>
+<td>集中質量</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>8.2 為什麼 Shell Element 很重要？</strong></h4>
+<p>很多機械零件其實不是實心的。</p>
+<p>例如：</p>
+<ul>
+<li>汽車車體。</li>
+<li>金屬外殼。</li>
+<li>機械護罩。</li>
+<li>薄板支架。</li>
+<li>水箱外殼。</li>
+</ul>
+<p>如果把每一片薄板都用三維實體網格切分，可能產生大量元素。</p>
+<p>Shell Element 可以將薄壁結構簡化成中間曲面，再保留厚度參數。</p>
+<p>這對計算效率非常重要。</p>
+<p>FieldCraft 已有中面抽取及三角形、四邊形殼網格相關能力，但完整複合材料層疊及材料方向等功能仍應參照其 Roadmap。</p>
+<h4><strong>九、FieldCraft 最重要的創新：每一個分析功能都可以透過 MCP 執行</strong></h4>
+<p>這是 FieldCraft 未來可能產生最大影響的部分。</p>
+<p>傳統 CAE 工具的自動化通常依靠：</p>
+<ul>
+<li>Python API。</li>
+<li>巨集。</li>
+<li>批次命令。</li>
+<li>專用 Script。</li>
+<li>軟體廠商的自動化介面。</li>
+</ul>
+<p>FieldCraft 則直接將工程操作命令暴露給 MCP Server。</p>
+<h4><strong>9.1 MCP 的角色</strong></h4>
+<p>MCP 是 Model Context Protocol，目的是讓 AI 模型透過標準化介面存取外部工具及資料。</p>
+<p>FieldCraft 的 MCP Server 使用：</p>
+<ul>
+<li>JSON-RPC 2.0。</li>
+<li>Standard Input / Output（stdio）。</li>
+<li>工具命令及 JSON Schema。</li>
+<li>Headless 執行模式。</li>
+<li>可選擇連接正在執行的桌面程式。</li>
+</ul>
+<p>它不是單純讓 AI 截圖辨識 GUI，再模仿滑鼠點擊，而是直接呼叫工程命令。</p>
+<p>這是兩者非常重要的差別。</p>
+<h4><strong>9.2 FieldCraft MCP 提供哪些工具？</strong></h4>
+<p>根據官方 <code>docs/mcp.md</code>，主要工具包括：</p>
+<table border="1">
+<thead>
+<tr>
+<th>MCP Tool</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>list_commands</code></td>
+<td>列出全部可用命令及參數 Schema</td>
+</tr>
+<tr>
+<td><code>execute</code></td>
+<td>執行單一工程命令</td>
+</tr>
+<tr>
+<td><code>batch</code></td>
+<td>依序執行多個工程命令</td>
+</tr>
+<tr>
+<td><code>inspect_model</code></td>
+<td>讀取模型、幾何及分析步驟狀態</td>
+</tr>
+<tr>
+<td><code>check_model</code></td>
+<td>檢查模型缺漏與警告</td>
+</tr>
+<tr>
+<td><code>open</code></td>
+<td>開啟 CAD 或工程模型</td>
+</tr>
+<tr>
+<td><code>save</code></td>
+<td>儲存工程模型</td>
+</tr>
+<tr>
+<td><code>mesh</code></td>
+<td>建立有限元素網格</td>
+</tr>
+<tr>
+<td><code>solve</code></td>
+<td>執行結構、熱或流體分析</td>
+</tr>
+<tr>
+<td><code>write_deck</code></td>
+<td>輸出 Abaqus、Nastran 或 LS-DYNA 輸入檔</td>
+</tr>
+</tbody>
+</table>
+<p>這些工具可以讓 AI Agent 完成完整的工程流程。</p>
+<h4><strong>9.3 實際操作：讓 Claude 自動分析一個支架</strong></h4>
+<p>官方 README 已經展示 Claude 透過 MCP 執行 I-beam（工字梁）分析的實際案例。</p>
+<p>其流程包括：</p>
+<h4><strong>AI 自動 FEA 工作流程</strong></h4>
+<ol>
+<li>
+<p><strong>開啟 CAD 模型</strong></p>
+<p>讀取 SolidCraft 建立的 I-beam 零件。</p>
+</li>
+<li>
+<p><strong>建立 Hex Mesh</strong></p>
+<p>生成六面體有限元素網格。</p>
+</li>
+<li>
+<p><strong>設定材料</strong></p>
+<p>指定材料彈性係數、泊松比及其他必要參數。</p>
+</li>
+<li>
+<p><strong>設定邊界條件</strong></p>
+<p>將一端固定，另一端施加 1000 N 負載。</p>
+</li>
+<li>
+<p><strong>執行求解</strong></p>
+<p>執行靜態結構分析。</p>
+</li>
+<li>
+<p><strong>檢查結果</strong></p>
+<p>顯示 von Mises 應力、變形形狀及末端位移。</p>
+</li>
+<li>
+<p><strong>與理論比較</strong></p>
+<p>將有限元素結果與梁理論計算比較。</p>
+</li>
+</ol>
+<p><strong>官方展示結果</strong></p>
+<h4><strong>0.176 mm</strong></h4>
+<p>FEA 模擬的梁末端位移</p>
+<h4><strong>0.177 mm</strong></h4>
+<p>包含剪切變形的梁理論結果</p>
+<p>兩者相差約 0.56%</p>
+<p>這是一個很有意義的示範。</p>
+<p>因為 AI 不只是把命令執行完，而是還能將計算結果與工程理論進行比較。</p>
+<p>這種方式讓 AI 從一般的程式碼生成器，逐漸變成能夠執行工程實驗的 Agent。</p>
+<h4><strong>十、FieldCraft 如何確保工程結果可信？</strong></h4>
+<p>這是評估開源 CAE 軟體時最重要的問題之一。</p>
+<p>因為能畫出漂亮的彩色應力圖，並不代表數值一定正確。</p>
+<h4><strong>10.1 Verification 與 Validation 的差別</strong></h4>
+<p>工程模擬有兩個重要概念。</p>
+<p><strong>Verification（數值驗證）</strong></p>
+<p>檢查數值程式是否正確求解它所設定的數學模型。</p>
+<p>例如：</p>
+<ul>
+<li>網格是否有效？</li>
+<li>求解器是否收斂？</li>
+<li>是否符合解析解？</li>
+<li>是否符合已知數值基準？</li>
+</ul>
+<p><strong>Validation（實驗驗證）</strong></p>
+<p>檢查數學模型是否能正確描述真實世界。</p>
+<p>例如：</p>
+<ul>
+<li>實際支架是否真的彎曲這麼多？</li>
+<li>實際橡膠的受力是否符合材料模型？</li>
+<li>實際流場是否符合模擬結果？</li>
+</ul>
+<p>這兩者不能混為一談。</p>
+<h4><strong>10.2 FieldCraft 的 Oracle 測試系統</strong></h4>
+<p>FieldCraft 建立了 <code>tests/oracle</code> 測試資料。</p>
+<p>README 所列的基準包括：</p>
+<ul>
+<li>NAFEMS。</li>
+<li>MacNeal–Harder。</li>
+<li>Scordelis–Lo。</li>
+<li>Elastica。</li>
+<li>Hill's Plastic Cylinder。</li>
+<li>Rivlin's Tube。</li>
+</ul>
+<p>這些都是工程計算領域的重要測試案例。</p>
+<p>例如：</p>
+<p>Scordelis–Lo 是經典薄殼分析基準，用來檢查殼元素及結構求解能力。</p>
+<p>FieldCraft 的 README 記載：</p>
+<h4><strong>FieldCraft 公開驗證統計</strong></h4>
+<h4><strong>170</strong></h4>
+<p>通過的數值項目</p>
+<h4><strong>6</strong></h4>
+<p>已記錄的已知失敗項目</p>
+<p>共 176 個數值項目，涵蓋 50 個測試案例；通過比例約 96.6%。</p>
+<p>這項數字來自專案 README，並不是獨立第三方對整個軟體的認證。</p>
+<p>六個未通過的項目也不是可以忽略的問題，必須進一步閱讀 <code>docs/oracle.md</code> 了解各自的限制。</p>
+<h4><strong>10.3 為什麼這對 AI 特別重要？</strong></h4>
+<p>AI 很容易產生看起來合理、實際卻錯誤的工程結果。</p>
+<p>例如：</p>
+<ul>
+<li>材料參數錯誤。</li>
+<li>邊界條件設錯。</li>
+<li>單位不一致。</li>
+<li>固定面選錯。</li>
+<li>載荷方向錯誤。</li>
+<li>網格品質不良。</li>
+<li>求解器沒有收斂。</li>
+</ul>
+<p>如果 AI 只回覆一張應力圖，工程師很難判斷結果是否可靠。</p>
+<p>FieldCraft 的模型檢查、網格品質報告及 Oracle 測試，讓自動化工程分析有機會建立一套可追溯的品質控制流程。</p>
+<p>但即使通過 Oracle，也不代表任何新設計都已經通過實際工程驗證。</p>
+<h4><strong>十一、實際應用：FieldCraft 可以用在哪些產業？</strong></h4>
+<p>FieldCraft 的特色是結構、熱、流體及動態分析集中在同一個系統，因此應用範圍比單純的機械零件應力分析更廣。</p>
+<p>以下從八個產業方向分析。</p>
+<h4><strong>11.1 機械設計與製造業</strong></h4>
+<p>可能應用：</p>
+<ul>
+<li>機械支架。</li>
+<li>傳動軸。</li>
+<li>機械底座。</li>
+<li>齒輪箱外殼。</li>
+<li>軸承座。</li>
+<li>機械手臂。</li>
+<li>CNC 設備結構。</li>
+</ul>
+<p>例如一個馬達固定支架：</p>
+<ol>
+<li>從 SolidCraft 匯入 CAD。</li>
+<li>生成 Hex Mesh。</li>
+<li>設定鋼材或鋁合金。</li>
+<li>設定螺絲固定位置。</li>
+<li>設定馬達重量及運轉負載。</li>
+<li>計算應力及變形。</li>
+<li>修改支架厚度。</li>
+<li>再次分析。</li>
+</ol>
+<p>這樣就能逐步找出重量、成本及結構剛度之間的平衡。</p>
+<h4><strong>11.2 汽車與交通工具</strong></h4>
+<p>FieldCraft 的官方範例中有 Bicycle Crank Arm。</p>
+<p>這個案例將自行車曲柄分割成半部，生成 Hex20 網格，再鏡射完成整體分析模型。</p>
+<p>分析包含：</p>
+<ul>
+<li>鋁合金材料。</li>
+<li>腳踏板施力。</li>
+<li>曲柄根部彎曲應力。</li>
+<li>與理論彎曲公式比較。</li>
+</ul>
+<p>官方 README 表示根部彎曲結果與 \(M/Z\) 理論計算相差約 0.3%。</p>
+<p>這種能力可以延伸到：</p>
+<ul>
+<li>自行車曲柄。</li>
+<li>車架。</li>
+<li>懸吊零件。</li>
+<li>輪圈。</li>
+<li>車體支架。</li>
+</ul>
+<p>但完整車輛安全分析仍需要更廣泛的碰撞、疲勞、接觸及實驗驗證。</p>
+<h4><strong>11.3 家電及消費性產品</strong></h4>
+<p>這個方向非常適合 DIY 與產品逆向工程。</p>
+<p>例如微波爐爐門開啟機構：</p>
+<ul>
+<li>塑膠操作槓桿。</li>
+<li>金屬旋轉軸。</li>
+<li>彈簧。</li>
+<li>門鎖連桿。</li>
+<li>爐門支撐結構。</li>
+</ul>
+<p>可以分別建立零件，再利用 FieldCraft 分析：</p>
+<ol>
+<li>槓桿受力。</li>
+<li>旋轉軸應力。</li>
+<li>塑膠零件變形。</li>
+<li>彈簧受力。</li>
+<li>組立接觸及運動。</li>
+</ol>
+<p>這裡要注意：FieldCraft 目前的組立與接觸能力仍在持續發展，不能假設已能完整取代成熟的機構運動學與多體動力學軟體。</p>
+<h4><strong>11.4 3D 列印與 Maker</strong></h4>
+<p>對 3D 列印而言，FieldCraft 有很直接的價值。</p>
+<p>例如：</p>
+<p>一個使用 PLA 製作的支架，工程師可以比較：</p>
+<table border="1">
+<thead>
+<tr>
+<th>設計方案</th>
+<th>主要變化</th>
+<th>分析目的</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>厚度 3 mm</td>
+<td>最輕量化</td>
+</tr>
+<tr>
+<td>B</td>
+<td>厚度 5 mm</td>
+<td>提高剛度</td>
+</tr>
+<tr>
+<td>C</td>
+<td>增加圓角</td>
+<td>改善應力集中</td>
+</tr>
+<tr>
+<td>D</td>
+<td>增加肋骨</td>
+<td>提高彎曲強度</td>
+</tr>
+<tr>
+<td>E</td>
+<td>改變材料</td>
+<td>比較不同材料</td>
+</tr>
+</tbody>
+</table>
+<p>AI 可以自動產生多種模型、執行模擬，再整理結果。</p>
+<p>不過，FDM 列印件的實際強度還受到：</p>
+<ul>
+<li>列印方向。</li>
+<li>層間黏著。</li>
+<li>填充率。</li>
+<li>外殼厚度。</li>
+<li>列印溫度。</li>
+<li>材料含水率。</li>
+</ul>
+<p>等因素影響。</p>
+<p>FieldCraft 的均質材料模型不能直接代表所有 3D 列印件的實際各向異性。</p>
+<h4><strong>11.5 電子及半導體設備</strong></h4>
+<p>可能應用：</p>
+<ul>
+<li>半導體設備底座。</li>
+<li>精密平台。</li>
+<li>晶圓載台。</li>
+<li>散熱器。</li>
+<li>電子機箱。</li>
+<li>高精度定位機構。</li>
+</ul>
+<p>這類設備尤其重視熱變形。</p>
+<p>例如晶圓載台在溫度變化下產生微小變形，就可能影響定位精度。</p>
+<p>透過熱傳導與熱應力分析，可以在設計階段預先比較不同材料、厚度及散熱方式。</p>
+<h4><strong>11.6 水利、流體與散熱工程</strong></h4>
+<p>可能應用：</p>
+<ul>
+<li>散熱器。</li>
+<li>風道。</li>
+<li>水泵外殼。</li>
+<li>流體阻力。</li>
+<li>管道周圍流場。</li>
+<li>小型風扇。</li>
+<li>流體與固體熱交換。</li>
+</ul>
+<p>LBM 的局部計算架構也具有發展 GPU 加速的潛力。</p>
+<p>但大型工業 CFD 還涉及更複雜的湍流模型、邊界層處理、多相流及網格獨立性研究。</p>
+<h4><strong>11.7 教育與研究</strong></h4>
+<p>FieldCraft 對學校與研究單位也很有吸引力。</p>
+<p>因為它不只提供圖形介面，也開放了程式碼及數值計算流程。</p>
+<p>學生可以研究：</p>
+<ul>
+<li>有限元素法。</li>
+<li>材料力學。</li>
+<li>熱力學。</li>
+<li>流體力學。</li>
+<li>數值分析。</li>
+<li>Rust 工程程式設計。</li>
+<li>GPU 運算。</li>
+<li>AI Agent。</li>
+</ul>
+<p>這種跨領域教學價值相當高。</p>
+<h4><strong>11.8 小型企業與個人研發工作室</strong></h4>
+<p>過去小型工作室可能因為 CAE 軟體授權費用、硬體需求及操作門檻，無法經常執行工程模擬。</p>
+<p>FieldCraft 採 MIT / Apache-2.0 雙授權，降低了取得及整合軟體的授權障礙。</p>
+<p>這不代表商業使用完全沒有成本：企業仍須考慮工程師時間、硬體、維護、品質管理及驗證責任。</p>
+<p>但它確實讓更多開發者可以建立自己的工程自動化工具。</p>
+<h4><strong>十二、與 Abaqus、ANSYS、Nastran、OpenFOAM 的比較</strong></h4>
+<p>這裡必須客觀評估 FieldCraft 的技術位置。</p>
+<p>它目前的優勢不是已經全面超越工業 CAE，而是以開源、Rust、可程式化及 AI 整合為主要發展方向。</p>
+<h4><strong>12.1 功能比較</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>比較項目</th>
+<th>FieldCraft</th>
+<th>Abaqus</th>
+<th>ANSYS</th>
+<th>Nastran</th>
+<th>OpenFOAM</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>主要定位</td>
+<td>開源 CAE</td>
+<td>工業 FEA</td>
+<td>工業多物理場</td>
+<td>結構分析</td>
+<td>開源 CFD</td>
+</tr>
+<tr>
+<td>開源</td>
+<td>是</td>
+<td>否</td>
+<td>否</td>
+<td>否</td>
+<td>是</td>
+</tr>
+<tr>
+<td>Rust 核心</td>
+<td>是</td>
+<td>否</td>
+<td>否</td>
+<td>否</td>
+<td>否</td>
+</tr>
+<tr>
+<td>線性靜態</td>
+<td>支援</td>
+<td>支援</td>
+<td>支援</td>
+<td>支援</td>
+<td>非主要用途</td>
+</tr>
+<tr>
+<td>非線性靜態</td>
+<td>支援</td>
+<td>成熟</td>
+<td>成熟</td>
+<td>依產品模組</td>
+<td>非主要用途</td>
+</tr>
+<tr>
+<td>Explicit Dynamics</td>
+<td>支援</td>
+<td>成熟</td>
+<td>成熟</td>
+<td>依產品模組</td>
+<td>非主要用途</td>
+</tr>
+<tr>
+<td>Modal Analysis</td>
+<td>支援</td>
+<td>支援</td>
+<td>支援</td>
+<td>支援</td>
+<td>非主要用途</td>
+</tr>
+<tr>
+<td>熱傳導</td>
+<td>支援</td>
+<td>支援</td>
+<td>支援</td>
+<td>依產品模組</td>
+<td>可用相關模組</td>
+</tr>
+<tr>
+<td>Lattice Boltzmann</td>
+<td>支援</td>
+<td>非主要功能</td>
+<td>依相關工具</td>
+<td>非主要功能</td>
+<td>非核心方式</td>
+</tr>
+<tr>
+<td>Hex Mesh</td>
+<td>支援</td>
+<td>依前處理器</td>
+<td>成熟</td>
+<td>依前處理器</td>
+<td>不適用於結構 FEA</td>
+</tr>
+<tr>
+<td>MCP</td>
+<td>原生提供</td>
+<td>需自行整合</td>
+<td>需自行整合</td>
+<td>需自行整合</td>
+<td>需自行整合</td>
+</tr>
+<tr>
+<td>AI Agent 自動化</td>
+<td>原生工具介面</td>
+<td>可整合</td>
+<td>可整合</td>
+<td>可整合</td>
+<td>可整合</td>
+</tr>
+</tbody>
+</table>
+<h4><strong>12.2 與 Abaqus 的關係</strong></h4>
+<p>Abaqus 的優勢在於成熟的非線性分析、接觸、材料模型、工程驗證及工業應用經驗。</p>
+<p>FieldCraft 的優勢則是：</p>
+<ul>
+<li>開源。</li>
+<li>Rust 原生。</li>
+<li>參數化 SolidCraft 幾何整合。</li>
+<li>CLI。</li>
+<li>MCP。</li>
+<li>AI Agent 操作。</li>
+<li>可檢視及修改底層程式碼。</li>
+</ul>
+<p>因此，短期內 FieldCraft 更適合作為研究、教育、開發及部分工程分析的補充工具，而非直接替換 Abaqus。</p>
+<h4><strong>12.3 與 ANSYS 的關係</strong></h4>
+<p>ANSYS 的產品範圍涵蓋結構、流體、熱、電磁及多物理場。</p>
+<p>FieldCraft 正在建立自己的多物理場分析架構，但功能完整度及工業驗證仍有很大差距。</p>
+<p>尤其是：</p>
+<ul>
+<li>高度複雜的接觸問題。</li>
+<li>大型組立。</li>
+<li>複合材料失效。</li>
+<li>工業湍流。</li>
+<li>電磁耦合。</li>
+<li>可靠度分析。</li>
+</ul>
+<p>這些都是成熟工業 CAE 軟體長期累積的優勢。</p>
+<h4><strong>12.4 與 OpenFOAM 的關係</strong></h4>
+<p>OpenFOAM 是開源 CFD 的重要代表。</p>
+<p>FieldCraft 的 LBM 適合某些格點式流體計算，但 OpenFOAM 的 FVM 生態系在工業 CFD、湍流、複雜邊界及多種物理模型上更加成熟。</p>
+<p>兩者不是簡單的取代關係，而是可以互補的工具。</p>
+<h4><strong>十三、最值得關注的未來架構：SolidCraft + FieldCraft + AI Agent</strong></h4>
+<p>這一部分是整個專案對未來機械工程產業最有啟發性的地方。</p>
+<p>前面提到的 CAD 與 CAE，如果再加上 AI Agent，就有機會形成一套完整的智慧工程流程。</p>
+<h4><strong>AI 自動化機械工程平台</strong></h4>
+<p><strong>AI Agent</strong></p>
+<p>Claude / GPT / Local LLM</p>
+<p>理解需求、規劃設計、執行分析及比較結果</p>
+<p><strong>SolidCraft</strong></p>
+<p>CAD 幾何及參數化設計</p>
+<p><strong>FieldCraft</strong></p>
+<p>CAE、FEA、CFD、熱分析</p>
+<p><strong>MCP / CLI / JSON</strong></p>
+<p>標準化工具呼叫、參數傳遞、結果回傳</p>
+<p><strong>Engineering Verification</strong></p>
+<p>工程計算、理論比較、材料驗證、結果檢查</p>
+<p><strong>製造與實驗</strong></p>
+<p>STEP / STL / 3MF / CNC / 3D Printing / 實物測試</p>
+<p>這個架構與單純的 AI 3D 建模有很大的差異。</p>
+<p>AI 不只需要知道零件長什麼樣子，還必須知道零件是否能夠承受實際工作負載。</p>
+<h4><strong>13.1 實際範例：AI 自動設計一個馬達支架</strong></h4>
+<p>假設使用者提出：</p>
+<blockquote>
+<p>請設計一個固定 750 W 馬達的鋁合金支架，底部有四個 M8 固定孔，馬達重量 8 kg，要求末端受到 300 N 的額外負載，並且在不增加太多重量的情況下，提高結構剛度。</p>
+</blockquote>
+<p>AI 可以自動規劃：</p>
+<table border="1">
+<thead>
+<tr>
+<th>步驟</th>
+<th>使用工具</th>
+<th>工作內容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>SolidCraft MCP</td>
+<td>建立支架幾何</td>
+</tr>
+<tr>
+<td>2</td>
+<td>SolidCraft CLI</td>
+<td>產生參數化零件</td>
+</tr>
+<tr>
+<td>3</td>
+<td>FieldCraft MCP</td>
+<td>匯入 CAD</td>
+</tr>
+<tr>
+<td>4</td>
+<td>FieldCraft Mesh</td>
+<td>建立 Hex / Tet Mesh</td>
+</tr>
+<tr>
+<td>5</td>
+<td>FieldCraft Model</td>
+<td>設定材料與固定條件</td>
+</tr>
+<tr>
+<td>6</td>
+<td>FieldCraft Solve</td>
+<td>執行結構分析</td>
+</tr>
+<tr>
+<td>7</td>
+<td>FieldCraft Results</td>
+<td>取得應力及位移</td>
+</tr>
+<tr>
+<td>8</td>
+<td>AI Agent</td>
+<td>判斷是否符合設計要求</td>
+</tr>
+<tr>
+<td>9</td>
+<td>SolidCraft MCP</td>
+<td>修改支架厚度或肋骨</td>
+</tr>
+<tr>
+<td>10</td>
+<td>FieldCraft MCP</td>
+<td>再次執行分析</td>
+</tr>
+<tr>
+<td>11</td>
+<td>AI Agent</td>
+<td>比較重量、剛度及安全係數</td>
+</tr>
+</tbody>
+</table>
+<p>這裡真正重要的是形成設計與分析之間的循環：</p>
+<p>\[ \text{Design} \rightarrow \text{Mesh} \rightarrow \text{Solve} \rightarrow \text{Evaluate} \rightarrow \text{Redesign} \]</p>
+<p>而不是 AI 只建立一次模型就結束。</p>
+<h4><strong>13.2 進一步加入最佳化演算法</strong></h4>
+<p>假設支架的設計參數為：</p>
+<p>\[ X=[t,h,r,w] \]</p>
+<p>其中：</p>
+<ul>
+<li>\(t\)：板材厚度。</li>
+<li>\(h\)：肋骨高度。</li>
+<li>\(r\)：圓角半徑。</li>
+<li>\(w\)：支架寬度。</li>
+</ul>
+<p>希望最小化：</p>
+<p>\[ \min_X m(X) \]</p>
+<p>並滿足：</p>
+<p>\[ \sigma_{\max}(X)\leq \sigma_{\text{allow}} \]</p>
+<p>\[ \delta_{\max}(X)\leq \delta_{\text{allow}} \]</p>
+<p>這就形成一個真正的工程最佳化問題。</p>
+<p>AI 可以協助：</p>
+<ol>
+<li>產生不同設計參數。</li>
+<li>呼叫 SolidCraft 建立模型。</li>
+<li>呼叫 FieldCraft 分析。</li>
+<li>取得應力、變形及質量。</li>
+<li>使用最佳化演算法選擇下一組參數。</li>
+<li>重複執行直到滿足條件。</li>
+</ol>
+<p>這個過程可以結合：</p>
+<ul>
+<li>Genetic Algorithm。</li>
+<li>Bayesian Optimization。</li>
+<li>Particle Swarm Optimization。</li>
+<li>Gradient-based Optimization。</li>
+</ul>
+<p>FieldCraft 本身並不因此就自動成為完整的最佳化軟體；需要額外建立外部最佳化控制器，並處理網格變動、收斂及計算成本。</p>
+<h4><strong>十四、FieldCraft 對工程產業可能造成的重大影響</strong></h4>
+<p>可以從六個層面分析。</p>
+<h4><strong>14.1 CAE 將從專業軟體操作轉變成 AI 工具服務</strong></h4>
+<p>過去要執行有限元素分析，工程師必須熟悉整個軟體介面。</p>
+<p>未來只要 AI 能正確理解工程命令，就可以自動完成：</p>
+<ul>
+<li>匯入模型。</li>
+<li>建立網格。</li>
+<li>指定材料。</li>
+<li>設定邊界條件。</li>
+<li>執行求解。</li>
+<li>匯出結果。</li>
+</ul>
+<p>這會大幅降低 CAE 的操作門檻。</p>
+<p>但工程知識不會因此消失，反而會更集中在如何正確定義問題與審核結果。</p>
+<h4><strong>14.2 工程設計迭代速度大幅提高</strong></h4>
+<p>傳統工程師可能需要花費大量時間修改幾何、重新建網格、設定分析。</p>
+<p>如果這些工作都能透過 MCP 自動化，便可以在相同時間內測試更多設計方案。</p>
+<p>這可能改變企業研發流程。</p>
+<p>例如原本只能仔細分析三個設計方案，未來可能可以先讓 AI 批次分析數十個方案，再由工程師挑選少數值得深入驗證的設計。</p>
+<h4><strong>14.3 CAE 開源化將改變中小企業的研發能力</strong></h4>
+<p>過去專業 CAE 軟體的成本可能讓小型企業望之卻步。</p>
+<p>FieldCraft 以 MIT / Apache-2.0 授權開放，讓更多人可以：</p>
+<ul>
+<li>修改程式碼。</li>
+<li>建立自己的工程分析系統。</li>
+<li>整合內部 CAD 工具。</li>
+<li>開發專屬 MCP Server。</li>
+<li>將 CAE 整合到產品研發流程。</li>
+</ul>
+<p>這可能使 CAE 不再只是大型製造企業的專屬能力。</p>
+<h4><strong>14.4 AI 將成為工程分析的協作者，而不是單純的顧問</strong></h4>
+<p>以前工程師問 AI：</p>
+<p>「這個支架的厚度應該是多少？」</p>
+<p>AI 可能根據一般力學知識給出一個估算值。</p>
+<p>未來 AI 可以：</p>
+<ol>
+<li>建立三維模型。</li>
+<li>產生網格。</li>
+<li>設定材料。</li>
+<li>執行求解。</li>
+<li>取得結果。</li>
+<li>對照理論。</li>
+<li>修正模型。</li>
+<li>再次求解。</li>
+</ol>
+<p>這是從語言生成走向工程實驗的重大轉變。</p>
+<h4><strong>14.5 工程軟體的競爭模式可能改變</strong></h4>
+<p>未來的競爭不一定只在於哪套軟體有最多的 GUI 功能。</p>
+<p>也可能取決於：</p>
+<ul>
+<li>是否提供完整 API。</li>
+<li>是否支援 MCP。</li>
+<li>是否能被 AI Agent 控制。</li>
+<li>是否能提供可信的驗證資料。</li>
+<li>是否能與其他 CAD、CAE 系統交換模型。</li>
+<li>是否能讓使用者自行擴充。</li>
+</ul>
+<p>FieldCraft 的設計方向，正好符合這種發展趨勢。</p>
+<h4><strong>14.6 Digital Twin 與智慧製造的基礎</strong></h4>
+<p>當 CAE、IoT、AI 與 CAD 整合後，可以形成更完整的數位孿生。</p>
+<p>例如一台工業馬達：</p>
+<ul>
+<li>CAD 描述馬達結構。</li>
+<li>FEA 計算結構應力。</li>
+<li>Thermal Solver 計算溫度。</li>
+<li>CFD 計算散熱氣流。</li>
+<li>IoT 取得實際震動與溫度。</li>
+<li>AI 比較模擬與實際資料。</li>
+<li>AI 預測異常及維護需求。</li>
+</ul>
+<p>這樣的系統才真正接近智慧製造的完整概念。</p>
+<h4><strong>十五、目前 FieldCraft 的成熟度與技術限制</strong></h4>
+<p>雖然 FieldCraft 的架構相當有前景，但必須清楚區分已完成能力、正在發展的能力及未來計畫。</p>
+<p>根據目前公開的 README、Features 及 Roadmap：</p>
+<h4><strong>功能成熟度概覽</strong></h4>
+<p>依專案文件標示整理；不是第三方產品認證。</p>
+<p><strong>CAD 幾何匯入及檢查</strong></p>
+<p>ready</p>
+<p><strong>Tet / Hex 網格生成</strong></p>
+<p>ready</p>
+<p><strong>線性靜態及模態分析</strong></p>
+<p>ready</p>
+<p><strong>非線性靜態及材料塑性</strong></p>
+<p>已實作，持續擴充</p>
+<p><strong>熱傳及熱應力</strong></p>
+<p>已實作，持續擴充</p>
+<p><strong>顯式動態分析</strong></p>
+<p>已實作，持續擴充</p>
+<p><strong>LBM 流體分析</strong></p>
+<p>已有 CPU 核心及部分 GPU 能力</p>
+<p><strong>組立接觸與摩擦</strong></p>
+<p>部分能力已完成</p>
+<p><strong>屈曲及 Arc-length</strong></p>
+<p>後續開發方向</p>
+<p><strong>完整多物理場及工業級驗證</strong></p>
+<p>尚不能視為全面完成</p>
+<h4><strong>15.1 最重要的限制</strong></h4>
+<p><strong>第一，幾何與網格品質仍然是工程分析的瓶頸。</strong></p>
+<p>即使可以自動生成 Hex Mesh，也不代表所有複雜零件都能在最理想的網格品質下完成。</p>
+<p><strong>第二，材料模型仍需要實際材料資料。</strong></p>
+<p>例如塑膠、橡膠及複合材料，不能只輸入材料名稱就得到可信的分析結果。</p>
+<p>必須提供：</p>
+<ul>
+<li>彈性模數。</li>
+<li>泊松比。</li>
+<li>降伏強度。</li>
+<li>塑性曲線。</li>
+<li>應變率資料。</li>
+<li>溫度相關參數。</li>
+</ul>
+<p><strong>第三，接觸及組立仍是很大的工程挑戰。</strong></p>
+<p>兩個零件互相接觸時，需要處理：</p>
+<ul>
+<li>接觸面。</li>
+<li>摩擦。</li>
+<li>滑動。</li>
+<li>穿透。</li>
+<li>接觸壓力。</li>
+<li>接觸狀態變化。</li>
+</ul>
+<p>FieldCraft 的 Roadmap 已經有相關接觸與摩擦能力，但完整組立工作流程仍需繼續發展。</p>
+<p><strong>第四，計算結果不能取代實物測試。</strong></p>
+<p>工程模擬是一種數學模型，實際產品仍受到製造公差、材料批次差異、環境及使用條件影響。</p>
+<p><strong>第五，AI Agent 需要嚴格的操作權限。</strong></p>
+<p>FieldCraft 的 MCP 文件已提供 <code>--automation-read-root</code> 及 <code>--automation-write-root</code>，讓 AI 的讀寫範圍受到資料夾限制。</p>
+<p>這是一項值得肯定的安全設計，但並不代表所有本機操作風險都已完全消除。</p>
+<h4><strong>十六、如何開始使用 FieldCraft？</strong></h4>
+<p>對想要實際測試的人，建議先從官方已提供的瀏覽器版及 Windows 版本開始。</p>
+<p><strong>FieldCraft 0.8.1</strong></p>
+<p>官方公開版本</p>
+<p>MIT / Apache-2.0 · Rust · Windows / Linux / macOS</p>
+<p><strong>三種使用方式</strong></p>
+<p><strong>1. 瀏覽器版本</strong></p>
+<p>不必安裝，適合先測試功能。</p>
+<p><a href="https://tangency-labs.github.io/fieldcraft/app?utm_source=chatgpt.com">開啟 FieldCraft Web App</a></p>
+<p><strong>2. Windows 桌面版</strong></p>
+<p>下載 ZIP，解壓縮後執行 fieldcraft.exe。</p>
+<p><a href="https://github.com/tangency-labs/fieldcraft/releases?utm_source=chatgpt.com">下載 Windows 及其他版本</a></p>
+<p><strong>3. 原始碼建置</strong></p>
+<p>適合 Rust 開發者及想自行修改核心的人。</p>
+<p><a href="https://github.com/tangency-labs/fieldcraft?utm_source=chatgpt.com">GitHub 原始碼</a></p>
+<h4><strong>16.1 Windows 環境建議</strong></h4>
+<p>如果要在 Windows 上測試，建議先下載官方預編譯版本，而不是一開始就自行編譯。</p>
+<p>官方 README 指定 Rust 1.95 或更新版本可以建置，專案目前的 <code>rust-toolchain.toml</code> 則指定較新的工具鏈。</p>
+<p>若要從原始碼建置：</p>
+<pre><code class="language-bash">git clone https://github.com/tangency-labs/fieldcraft.git
+
+cd fieldcraft
+
+cargo build --release -p fieldcraft-cli
+</code></pre>
+<p>執行 CLI：</p>
+<pre><code class="language-bash">cargo run -p fieldcraft-cli -- commands
+</code></pre>
+<p>執行 MCP Server：</p>
+<pre><code class="language-bash">cargo run -p fieldcraft-cli -- mcp
+</code></pre>
+<p>執行 JSON 命令腳本：</p>
+<pre><code class="language-bash">cargo run -p fieldcraft-cli -- run script.json
+</code></pre>
+<p>產生無視窗的 PNG 截圖：</p>
+<pre><code class="language-bash">cargo run -p fieldcraft-cli -- snapshot script.json --out shot.png
+</code></pre>
+<h4><strong>16.2 與 Claude Code 整合</strong></h4>
+<p>官方 MCP 文件提供的設定方式：</p>
+<pre><code class="language-bash">claude mcp add fieldcraft -- "C:\FieldCraft\fieldcraft-cli.exe" mcp
+</code></pre>
+<p>實際路徑要依解壓縮位置修改。</p>
+<p>若要限制 AI Agent 的讀寫範圍：</p>
+<pre><code class="language-bash">claude mcp add fieldcraft -- "C:\FieldCraft\fieldcraft-cli.exe" mcp --automation-read-root "C:\CAD\input" --automation-write-root "C:\CAD\output"
+</code></pre>
+<p>如此可以讓 AI 讀取指定的 CAD 資料夾，並且只能將輸出寫入指定的資料夾。</p>
+<p>這比直接授予 AI 整個電腦的檔案存取權限安全得多。</p>
+<p>注意，MCP Server 預設以 stdio 通訊，不需要另外架設網路服務；若要連接正在執行的 GUI，則可以使用文件所述的 <code>--control</code> 與 <code>--connect</code> 模式。</p>
+<h4><strong>十七、FieldCraft 未來 Roadmap：哪些功能值得特別關注？</strong></h4>
+<p>FieldCraft 的 Roadmap 不只是增加 GUI 按鈕，而是逐步擴充整套 CAE 能力。</p>
+<p>以下是最值得追蹤的發展方向。</p>
+<table border="1">
+<thead>
+<tr>
+<th>未來技術</th>
+<th>工程價值</th>
+<th>可能帶來的影響</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Buckling Analysis</td>
+<td>結構屈曲</td>
+<td>薄板、支架及壓縮結構安全分析</td>
+</tr>
+<tr>
+<td>Arc-length Method</td>
+<td>非線性極限點分析</td>
+<td>結構失穩及後屈曲研究</td>
+</tr>
+<tr>
+<td>Contact / Friction</td>
+<td>接觸與摩擦</td>
+<td>更完整的機械組立分析</td>
+</tr>
+<tr>
+<td>Composite Materials</td>
+<td>複合材料</td>
+<td>航空、汽車及高性能零件</td>
+</tr>
+<tr>
+<td>Advanced CFD</td>
+<td>進階流體模型</td>
+<td>工業流場及散熱分析</td>
+</tr>
+<tr>
+<td>Multiphysics</td>
+<td>多物理場耦合</td>
+<td>熱、流體及結構整合</td>
+</tr>
+<tr>
+<td>GPU Acceleration</td>
+<td>GPU 運算</td>
+<td>更大型的工程計算</td>
+</tr>
+<tr>
+<td>AI Agent Automation</td>
+<td>AI 自動操作</td>
+<td>工程設計自動化</td>
+</tr>
+</tbody>
+</table>
+<p>這些項目的實際完成狀態會隨 develop 分支更新，不能把 Roadmap 上的所有功能都視為正式版本已經具備。</p>
+<p>建議持續追蹤：</p>
+<p><a href="https://github.com/tangency-labs/fieldcraft/blob/develop/ROADMAP.md?utm_source=chatgpt.com">FieldCraft 官方 ROADMAP.md</a><a href="https://github.com/tangency-labs/fieldcraft/blob/develop/docs/features.md?utm_source=chatgpt.com">FieldCraft 完整功能清單</a></p>
+<h4><strong>十八、整體技術評估：FieldCraft 可能帶來的真正革命</strong></h4>
+<p>FieldCraft 的重要性，可以從三個不同層次理解。</p>
+<h4><strong>第一層：它正在降低 CAE 的使用門檻</strong></h4>
+<p>這是最直接的價值。</p>
+<p>過去，工程師需要學習複雜的 CAE 軟體，才能進行有限元素分析。</p>
+<p>現在，FieldCraft 將大量工程功能變成結構化命令，讓 AI Agent 能夠直接操作。</p>
+<p>這可能讓更多 CAD 使用者開始接觸 CAE。</p>
+<h4><strong>第二層：它讓 CAD 與 CAE 有機會形成自動化閉環</strong></h4>
+<p>傳統流程：</p>
+<p>\[ CAD\rightarrow CAE\rightarrow Engineer \]</p>
+<p>未來可能變成：</p>
+<p>\[ AI\rightarrow CAD\rightarrow CAE \rightarrow AI\rightarrow CAD \]</p>
+<p>AI 可以根據 CAE 結果反覆修改 CAD 模型。</p>
+<p>這種能力將使工程設計從一次性建模，轉變成持續性的計算與最佳化。</p>
+<h4><strong>第三層：它讓工程計算成為 AI Agent 可以呼叫的標準服務</strong></h4>
+<p>這是最深遠的影響。</p>
+<p>過去 AI 可以寫 Python、Rust、JavaScript，卻不一定能直接操作專業 CAE 系統。</p>
+<p>現在 FieldCraft 透過 MCP，讓 AI 能夠執行真實的工程計算。</p>
+<p>這代表未來可能出現專門負責不同工作的 AI Agent：</p>
+<ul>
+<li>CAD Agent：負責建立零件。</li>
+<li>Meshing Agent：負責網格生成。</li>
+<li>FEA Agent：負責結構分析。</li>
+<li>CFD Agent：負責流體分析。</li>
+<li>Thermal Agent：負責熱分析。</li>
+<li>Optimization Agent：負責設計最佳化。</li>
+<li>Verification Agent：負責理論及數值驗證。</li>
+</ul>
+<p>這些 Agent 可以共同完成一個產品的工程開發。</p>
+<p><strong>最終的重大改變，可能不是工程師不再需要 CAD 或 CAE，而是工程師不再需要親自操作每一個 CAD 與 CAE 指令。</strong></p>
+<p>工程師將更多時間投入問題定義、設計判斷、工程安全及實驗驗證。</p>
+<h4><strong>十九、特別值得研究的下一步：SolidCraft × FieldCraft × Local AI</strong></h4>
+<p>考量這兩個專案的架構，有一個很值得實際開發的方向：</p>
+<p>建立一套完全可以在本機執行的 AI 機械工程工作站。</p>
+<h4><strong>Local AI Engineering Workstation</strong></h4>
+<p><strong>Local LLM / Claude / GPT</strong></p>
+<p>工程需求理解、設計規劃、結果分析</p>
+<p><strong>MCP Hub</strong></p>
+<p>統一管理不同 CAD、CAE、檔案及工程工具</p>
+<p><strong>SolidCraft</strong></p>
+<p>幾何建模、參數化設計、零件生成</p>
+<p><strong>FieldCraft</strong></p>
+<p>FEA、CFD、熱分析及工程驗證</p>
+<p><strong>Python / Rust</strong></p>
+<p>最佳化、資料處理及自動化</p>
+<p><strong>Knowledge Base</strong></p>
+<p>材料、標準、公式及歷史設計</p>
+<p><strong>Engineering Results</strong></p>
+<p>可修改 CAD、分析報告、工程圖及製造檔案</p>
+<p>這種系統可以讓工程師使用自然語言提出需求，AI 自動完成建模、分析及設計修改。</p>
+<p>而且不必把 CAD 模型、尺寸及材料資料傳送到雲端 AI。</p>
+<p>FieldCraft 官方文件也說明，它在使用者同意前不會傳送遙測資料；即使啟用匿名使用統計，也不會傳送模型幾何、檔案路徑及設計參數。</p>
+<h4><strong>建議優先實驗的三個專案</strong></h4>
+<p><a href="https://images.openai.com/static-rsc-4/_SYany256MbOIwFxExsgo-35RzHojZ64XuR-OkhnO0bWgK7S9L9UlZ0U0liUIxeg_BwLdaDiQl8h2VtJNFANIq-rec9qW-r0Qs4VCICNQCWwPgWyDshIDyFxSDy7ERxP-Iw7h4rYhX8eC2ud7nxCEb7I7GXovLrhKbTHyKqz8Aw?purpose=inline">Topology Optimization Design and Experimental Research of a 3D-Printed Metal Aerospace Bracket Considering Fatigue Performance</a></p>
+<p><strong>專案 A：AI 自動支架設計與強度最佳化</strong></p>
+<p>SolidCraft 建模 → FieldCraft FEA → AI 調整厚度及肋骨 → 重複分析 → 輸出 STL。</p>
+<p>最適合第一個實驗</p>
+<p><a href="https://images.openai.com/static-rsc-4/jglQcAMgQGj3Jk3liPekQNTnCtSDUgsKZrweWHz7v885LujMQ2mw8xCXUAvvvPrMxrwFyJgiXI-6welySkNbleoPBKhdveF7Qy-mlg4AcIe5MP32MVP-KaAW6Lo07s7uhrpO1bkpbGWej5QO1UYTuzWzcMFiZq-f2nnTMLlma-Q?purpose=inline">OEM Panasonic Microwave Door Release Lever Originally Shipped With NN- – Parts-Distribution.com</a></p>
+<p><strong>專案 B：家電替換零件逆向工程</strong></p>
+<p>STL / STEP → 參數化零件 → 結構分析 → 修改材料及幾何 → 3D 列印。</p>
+<p><a href="https://images.openai.com/static-rsc-4/y6Gr_D7pFXVPSScChQd-78fuSTQkI7B7ytIIIg_zjmC3xTQUlY--DCSnqQiOl040c3HFlxo4rNJLV9ECgLvSX6GO0zLGqEAm4uuUhKh_ZQmxiBwyHtyizCgc71Sq5K_NvS852HnhqVphEPW4aBiccWWIDrFfqI-HsUpRtj9cR-4?purpose=inline">E-Motor Thermal Load: How Simulation Helps to Overcome Challenges</a></p>
+<p><strong>專案 C：馬達結構、熱及流體整合分析</strong></p>
+<p>SolidCraft 建立馬達外殼 → FieldCraft 結構分析、熱傳及 LBM 流體分析 → AI 比較不同散熱設計。</p>
+<h4><strong>結論</strong></h4>
+<p>FieldCraft 是一個值得長期關注的開源工程軟體專案。</p>
+<p>它最有價值的地方，不是單獨開發了一個有限元素求解器，也不是單純支援 Hex Mesh 或 CFD，而是將：</p>
+<ul>
+<li>CAD 幾何。</li>
+<li>Mesh Generation。</li>
+<li>FEA。</li>
+<li>Explicit Dynamics。</li>
+<li>Thermal Analysis。</li>
+<li>Lattice Boltzmann CFD。</li>
+<li>Rust。</li>
+<li>CLI。</li>
+<li>MCP。</li>
+<li>AI Agent。</li>
+</ul>
+<p>整合成一個可以被程式與 AI 控制的工程平台。</p>
+<p>它目前仍是持續發展中的早期 CAE 系統，不能視為已經全面取代 Abaqus、ANSYS 或 OpenFOAM 的成熟工業產品。</p>
+<p>但它展示的發展方向非常值得重視：</p>
+<p><strong>未來的工程軟體可能不再只是讓人操作的工具，而會成為 AI Agent 可以直接呼叫、執行、驗證及反覆最佳化的工程能力平台。</strong></p>
+<p>這將是 AI 對機械設計、製造、工程教育及產品研發所帶來的重大改變之一。</p>
+<h4><strong>官方技術資料索引</strong></h4>
+<table border="1">
+<thead>
+<tr>
+<th>資料</th>
+<th>研究重點</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/tangency-labs/fieldcraft?utm_source=chatgpt.com">GitHub Repository</a></td>
+<td>原始碼、版本、安裝及整體功能</td>
+</tr>
+<tr>
+<td><a href="https://tangency-labs.github.io/fieldcraft/?utm_source=chatgpt.com">官方技術文件</a></td>
+<td>使用手冊與架構</td>
+</tr>
+<tr>
+<td><a href="https://github.com/tangency-labs/fieldcraft/blob/develop/docs/mcp.md?utm_source=chatgpt.com">MCP 文件</a></td>
+<td>AI Agent 整合與工具規格</td>
+</tr>
+<tr>
+<td><a href="https://github.com/tangency-labs/fieldcraft/blob/develop/docs/features.md?utm_source=chatgpt.com">Features</a></td>
+<td>完整命令及功能狀態</td>
+</tr>
+<tr>
+<td><a href="https://github.com/tangency-labs/fieldcraft/blob/develop/docs/examples.md?utm_source=chatgpt.com">Examples</a></td>
+<td>可執行工程案例</td>
+</tr>
+<tr>
+<td><a href="https://github.com/tangency-labs/fieldcraft/blob/develop/ROADMAP.md?utm_source=chatgpt.com">Roadmap</a></td>
+<td>後續技術發展</td>
+</tr>
+<tr>
+<td><a href="https://github.com/tangency-labs/fieldcraft/blob/develop/docs/oracle.md?utm_source=chatgpt.com">Oracle Verification</a></td>
+<td>數值驗證及已知限制</td>
+</tr>
+</tbody>
+</table>
+<p><strong>最後一個值得深入研究的問題：</strong> FieldCraft 已經讓 AI 可以直接執行 CAE，那麼如果進一步讓它與 SolidCraft 的 CLI、MCP 及近端 LLM 結合，是否就能建立一套不依賴商用 CAD/CAE 授權、由 AI 自動完成「設計 → 模擬 → 驗證 → 修改 → 製造」的開源機械工程平台？這是這兩個專案結合後，最值得投入實際開發的方向。</p>
